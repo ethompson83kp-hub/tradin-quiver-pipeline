@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-08",
-  "generated_at": "2026-12-08T07:53:02.793685+00:00",
+  "generated": "2026-12-09",
+  "generated_at": "2026-12-09T07:11:33.943889+00:00",
   "open_positions_watched": [],
   "exit_signals": [],
   "top_signals": [],
@@ -17,8 +17,8 @@
       "is_aschenbrenner": false,
       "has_trump_signal": false,
       "signals": [
-        "Congressional buy: Gilbert Cisneros $1,001 (filed 2026-11-10, 28d ago)",
-        "Congressional buy: Gilbert Cisneros $1,001 (filed 2026-11-10, 28d ago)"
+        "Congressional buy: Gilbert Cisneros $1,001 (filed 2026-11-10, 29d ago)",
+        "Congressional buy: Gilbert Cisneros $1,001 (filed 2026-11-10, 29d ago)"
       ],
       "congress_entries": [
         {
@@ -30,10 +30,10 @@
           "amount_float": 1001.0,
           "traded": "2026-11-02",
           "filed": "2026-11-10",
-          "days_old": 28,
+          "days_old": 29,
           "is_vip": false,
           "is_aschenbrenner": false,
-          "excess_return": 23.85373869955426,
+          "excess_return": 21.834460317374162,
           "is_cluster": true,
           "cluster_count": 2
         },
@@ -46,10 +46,10 @@
           "amount_float": 1001.0,
           "traded": "2026-10-27",
           "filed": "2026-11-10",
-          "days_old": 28,
+          "days_old": 29,
           "is_vip": false,
           "is_aschenbrenner": false,
-          "excess_return": 35.758720118659184,
+          "excess_return": 33.62067827348637,
           "is_cluster": true,
           "cluster_count": 2
         }
@@ -70,9 +70,9 @@
       "is_aschenbrenner": false,
       "has_trump_signal": false,
       "signals": [
-        "Congressional buy: Gilbert Cisneros $1,001 (filed 2026-11-10, 28d ago)",
-        "Congressional buy: Gilbert Cisneros $1,001 (filed 2026-11-10, 28d ago)",
-        "Congressional buy: Gilbert Cisneros $15,001 (filed 2026-11-10, 28d ago)"
+        "Congressional buy: Gilbert Cisneros $1,001 (filed 2026-11-10, 29d ago)",
+        "Congressional buy: Gilbert Cisneros $1,001 (filed 2026-11-10, 29d ago)",
+        "Congressional buy: Gilbert Cisneros $15,001 (filed 2026-11-10, 29d ago)"
       ],
       "congress_entries": [
         {
@@ -84,10 +84,10 @@
           "amount_float": 1001.0,
           "traded": "2026-10-27",
           "filed": "2026-11-10",
-          "days_old": 28,
+          "days_old": 29,
           "is_vip": false,
           "is_aschenbrenner": false,
-          "excess_return": 41.717249952551384,
+          "excess_return": 40.28725878851101,
           "is_cluster": true,
           "cluster_count": 3
         },
@@ -100,10 +100,10 @@
           "amount_float": 1001.0,
           "traded": "2026-10-15",
           "filed": "2026-11-10",
-          "days_old": 28,
+          "days_old": 29,
           "is_vip": false,
           "is_aschenbrenner": false,
-          "excess_return": 47.76335832524473,
+          "excess_return": 46.29140104564712,
           "is_cluster": true,
           "cluster_count": 3
         },
@@ -116,10 +116,10 @@
           "amount_float": 15001.0,
           "traded": "2026-10-14",
           "filed": "2026-11-10",
-          "days_old": 28,
+          "days_old": 29,
           "is_vip": false,
           "is_aschenbrenner": false,
-          "excess_return": 52.32560279516608,
+          "excess_return": 50.81654750524792,
           "is_cluster": true,
           "cluster_count": 3
         }
@@ -132,6 +132,42 @@
   ],
   "vip_congressional": [
     {
+      "ticker": "SPGI",
+      "tier": 4,
+      "tier_label": "CONGRESSIONAL BUY",
+      "datasets": 1,
+      "quiver_score": 25,
+      "is_cluster": false,
+      "is_vip": false,
+      "is_aschenbrenner": false,
+      "has_trump_signal": false,
+      "signals": [
+        "Congressional buy: Carol Devine Miller $15,001 (filed 2026-12-07, 2d ago)"
+      ],
+      "congress_entries": [
+        {
+          "ticker": "SPGI",
+          "politician": "Carol Devine Miller",
+          "chamber": "Representatives",
+          "party": "R",
+          "amount": "15001.0",
+          "amount_float": 15001.0,
+          "traded": "2026-11-02",
+          "filed": "2026-12-07",
+          "days_old": 2,
+          "is_vip": false,
+          "is_aschenbrenner": false,
+          "excess_return": 4.403868109041766,
+          "is_cluster": false,
+          "cluster_count": 1
+        }
+      ],
+      "trump_entries": [],
+      "contract_entries": [],
+      "lobbying_entries": [],
+      "dark_pool_entries": []
+    },
+    {
       "ticker": "PG",
       "tier": 4,
       "tier_label": "CONGRESSIONAL BUY",
@@ -142,7 +178,7 @@
       "is_aschenbrenner": false,
       "has_trump_signal": false,
       "signals": [
-        "Congressional buy: Lloyd Doggett $1,001 (filed 2026-12-04, 4d ago)"
+        "Congressional buy: Lloyd Doggett $1,001 (filed 2026-12-04, 5d ago)"
       ],
       "congress_entries": [
         {
@@ -154,10 +190,10 @@
           "amount_float": 1001.0,
           "traded": "2026-11-16",
           "filed": "2026-12-04",
-          "days_old": 4,
+          "days_old": 5,
           "is_vip": false,
           "is_aschenbrenner": false,
-          "excess_return": 4.720814944851181,
+          "excess_return": 4.460447159223797,
           "is_cluster": false,
           "cluster_count": 1
         }
@@ -178,8 +214,8 @@
       "is_aschenbrenner": false,
       "has_trump_signal": false,
       "signals": [
-        "Congressional buy: Harriet Hageman $1,001 (filed 2026-12-03, 5d ago)",
-        "Congressional buy: Gilbert Cisneros $1,001 (filed 2026-11-10, 28d ago)"
+        "Congressional buy: Harriet Hageman $1,001 (filed 2026-12-03, 6d ago)",
+        "Congressional buy: Gilbert Cisneros $1,001 (filed 2026-11-10, 29d ago)"
       ],
       "congress_entries": [
         {
@@ -191,10 +227,10 @@
           "amount_float": 1001.0,
           "traded": "2026-11-17",
           "filed": "2026-12-03",
-          "days_old": 5,
+          "days_old": 6,
           "is_vip": false,
           "is_aschenbrenner": false,
-          "excess_return": 2.447693181496381,
+          "excess_return": 1.6898802261305836,
           "is_cluster": false,
           "cluster_count": 1
         },
@@ -207,10 +243,10 @@
           "amount_float": 1001.0,
           "traded": "2026-10-20",
           "filed": "2026-11-10",
-          "days_old": 28,
+          "days_old": 29,
           "is_vip": false,
           "is_aschenbrenner": false,
-          "excess_return": 17.498984801884163,
+          "excess_return": 16.73006542968828,
           "is_cluster": false,
           "cluster_count": 1
         }
@@ -231,7 +267,7 @@
       "is_aschenbrenner": false,
       "has_trump_signal": false,
       "signals": [
-        "Congressional buy: Harriet Hageman $1,001 (filed 2026-12-03, 5d ago)"
+        "Congressional buy: Harriet Hageman $1,001 (filed 2026-12-03, 6d ago)"
       ],
       "congress_entries": [
         {
@@ -243,10 +279,10 @@
           "amount_float": 1001.0,
           "traded": "2026-11-09",
           "filed": "2026-12-03",
-          "days_old": 5,
+          "days_old": 6,
           "is_vip": false,
           "is_aschenbrenner": false,
-          "excess_return": 1.2072554301980518,
+          "excess_return": 0.38744178230900994,
           "is_cluster": false,
           "cluster_count": 1
         }
@@ -267,8 +303,8 @@
       "is_aschenbrenner": false,
       "has_trump_signal": false,
       "signals": [
-        "Congressional buy: David J. Taylor $1,001 (filed 2026-11-29, 9d ago)",
-        "Congressional buy: David J. Taylor $1,001 (filed 2026-11-12, 26d ago)"
+        "Congressional buy: David J. Taylor $1,001 (filed 2026-11-29, 10d ago)",
+        "Congressional buy: David J. Taylor $1,001 (filed 2026-11-12, 27d ago)"
       ],
       "congress_entries": [
         {
@@ -280,10 +316,10 @@
           "amount_float": 1001.0,
           "traded": "2026-11-24",
           "filed": "2026-11-29",
-          "days_old": 9,
+          "days_old": 10,
           "is_vip": false,
           "is_aschenbrenner": false,
-          "excess_return": -3.2561307941432203,
+          "excess_return": -4.450415705663701,
           "is_cluster": false,
           "cluster_count": 1
         },
@@ -296,10 +332,10 @@
           "amount_float": 1001.0,
           "traded": "2026-11-05",
           "filed": "2026-11-12",
-          "days_old": 26,
+          "days_old": 27,
           "is_vip": false,
           "is_aschenbrenner": false,
-          "excess_return": 4.462564602618492,
+          "excess_return": 3.233287528964697,
           "is_cluster": false,
           "cluster_count": 1
         }
@@ -320,8 +356,8 @@
       "is_aschenbrenner": false,
       "has_trump_signal": false,
       "signals": [
-        "Congressional buy: Harriet Hageman $1,001 (filed 2026-11-23, 15d ago)",
-        "Congressional buy: Gilbert Cisneros $1,001 (filed 2026-11-10, 28d ago)"
+        "Congressional buy: Harriet Hageman $1,001 (filed 2026-11-23, 16d ago)",
+        "Congressional buy: Gilbert Cisneros $1,001 (filed 2026-11-10, 29d ago)"
       ],
       "congress_entries": [
         {
@@ -333,10 +369,10 @@
           "amount_float": 1001.0,
           "traded": "2026-10-20",
           "filed": "2026-11-23",
-          "days_old": 15,
+          "days_old": 16,
           "is_vip": false,
           "is_aschenbrenner": false,
-          "excess_return": -37.9562771976298,
+          "excess_return": -36.58714795548454,
           "is_cluster": false,
           "cluster_count": 1
         },
@@ -349,10 +385,10 @@
           "amount_float": 1001.0,
           "traded": "2026-10-21",
           "filed": "2026-11-10",
-          "days_old": 28,
+          "days_old": 29,
           "is_vip": false,
           "is_aschenbrenner": false,
-          "excess_return": -38.74434279370895,
+          "excess_return": -37.41478169576339,
           "is_cluster": false,
           "cluster_count": 1
         }
@@ -373,7 +409,7 @@
       "is_aschenbrenner": false,
       "has_trump_signal": false,
       "signals": [
-        "Congressional buy: Harriet Hageman $1,001 (filed 2026-11-23, 15d ago)"
+        "Congressional buy: Harriet Hageman $1,001 (filed 2026-11-23, 16d ago)"
       ],
       "congress_entries": [
         {
@@ -385,46 +421,10 @@
           "amount_float": 1001.0,
           "traded": "2026-10-14",
           "filed": "2026-11-23",
-          "days_old": 15,
+          "days_old": 16,
           "is_vip": false,
           "is_aschenbrenner": false,
-          "excess_return": 4.036987778338399,
-          "is_cluster": false,
-          "cluster_count": 1
-        }
-      ],
-      "trump_entries": [],
-      "contract_entries": [],
-      "lobbying_entries": [],
-      "dark_pool_entries": []
-    },
-    {
-      "ticker": "MRVL",
-      "tier": 4,
-      "tier_label": "CONGRESSIONAL BUY",
-      "datasets": 1,
-      "quiver_score": 22,
-      "is_cluster": false,
-      "is_vip": false,
-      "is_aschenbrenner": false,
-      "has_trump_signal": false,
-      "signals": [
-        "Congressional buy: Harriet Hageman $1,001 (filed 2026-11-23, 15d ago)"
-      ],
-      "congress_entries": [
-        {
-          "ticker": "MRVL",
-          "politician": "Harriet Hageman",
-          "chamber": "Representatives",
-          "party": "R",
-          "amount": "1001.0",
-          "amount_float": 1001.0,
-          "traded": "2026-09-16",
-          "filed": "2026-11-23",
-          "days_old": 15,
-          "is_vip": false,
-          "is_aschenbrenner": false,
-          "excess_return": -31.75452171871289,
+          "excess_return": 4.277078313742966,
           "is_cluster": false,
           "cluster_count": 1
         }
@@ -445,7 +445,7 @@
       "is_aschenbrenner": false,
       "has_trump_signal": false,
       "signals": [
-        "Congressional buy: Harriet Hageman $1,001 (filed 2026-11-23, 15d ago)"
+        "Congressional buy: Harriet Hageman $1,001 (filed 2026-11-23, 16d ago)"
       ],
       "congress_entries": [
         {
@@ -457,10 +457,46 @@
           "amount_float": 1001.0,
           "traded": "2026-09-16",
           "filed": "2026-11-23",
-          "days_old": 15,
+          "days_old": 16,
           "is_vip": false,
           "is_aschenbrenner": false,
-          "excess_return": 17.505109227094444,
+          "excess_return": 20.020861800435195,
+          "is_cluster": false,
+          "cluster_count": 1
+        }
+      ],
+      "trump_entries": [],
+      "contract_entries": [],
+      "lobbying_entries": [],
+      "dark_pool_entries": []
+    },
+    {
+      "ticker": "MRVL",
+      "tier": 4,
+      "tier_label": "CONGRESSIONAL BUY",
+      "datasets": 1,
+      "quiver_score": 22,
+      "is_cluster": false,
+      "is_vip": false,
+      "is_aschenbrenner": false,
+      "has_trump_signal": false,
+      "signals": [
+        "Congressional buy: Harriet Hageman $1,001 (filed 2026-11-23, 16d ago)"
+      ],
+      "congress_entries": [
+        {
+          "ticker": "MRVL",
+          "politician": "Harriet Hageman",
+          "chamber": "Representatives",
+          "party": "R",
+          "amount": "1001.0",
+          "amount_float": 1001.0,
+          "traded": "2026-09-16",
+          "filed": "2026-11-23",
+          "days_old": 16,
+          "is_vip": false,
+          "is_aschenbrenner": false,
+          "excess_return": -32.1510032590181,
           "is_cluster": false,
           "cluster_count": 1
         }
@@ -481,7 +517,7 @@
       "is_aschenbrenner": false,
       "has_trump_signal": false,
       "signals": [
-        "Congressional buy: Harriet Hageman $1,001 (filed 2026-11-23, 15d ago)"
+        "Congressional buy: Harriet Hageman $1,001 (filed 2026-11-23, 16d ago)"
       ],
       "congress_entries": [
         {
@@ -493,10 +529,10 @@
           "amount_float": 1001.0,
           "traded": "2026-09-16",
           "filed": "2026-11-23",
-          "days_old": 15,
+          "days_old": 16,
           "is_vip": false,
           "is_aschenbrenner": false,
-          "excess_return": 14.066972761874283,
+          "excess_return": 14.640137745197983,
           "is_cluster": false,
           "cluster_count": 1
         }
@@ -517,7 +553,7 @@
       "is_aschenbrenner": false,
       "has_trump_signal": false,
       "signals": [
-        "Congressional buy: Harriet Hageman $1,001 (filed 2026-11-23, 15d ago)"
+        "Congressional buy: Harriet Hageman $1,001 (filed 2026-11-23, 16d ago)"
       ],
       "congress_entries": [
         {
@@ -529,10 +565,10 @@
           "amount_float": 1001.0,
           "traded": "2026-09-08",
           "filed": "2026-11-23",
-          "days_old": 15,
+          "days_old": 16,
           "is_vip": false,
           "is_aschenbrenner": false,
-          "excess_return": 6.749153516412055,
+          "excess_return": 7.461705003981359,
           "is_cluster": false,
           "cluster_count": 1
         }
@@ -553,7 +589,7 @@
       "is_aschenbrenner": false,
       "has_trump_signal": false,
       "signals": [
-        "Congressional buy: Ed Case $1,001 (filed 2026-11-21, 17d ago)"
+        "Congressional buy: Ed Case $1,001 (filed 2026-11-21, 18d ago)"
       ],
       "congress_entries": [
         {
@@ -565,10 +601,10 @@
           "amount_float": 1001.0,
           "traded": "2026-11-16",
           "filed": "2026-11-21",
-          "days_old": 17,
+          "days_old": 18,
           "is_vip": false,
           "is_aschenbrenner": false,
-          "excess_return": 1.6123390171128222,
+          "excess_return": 2.473895359675527,
           "is_cluster": false,
           "cluster_count": 1
         }
@@ -589,7 +625,7 @@
       "is_aschenbrenner": false,
       "has_trump_signal": false,
       "signals": [
-        "Congressional buy: Michael Rulli $1,001 (filed 2026-11-18, 20d ago)"
+        "Congressional buy: Michael Rulli $1,001 (filed 2026-11-18, 21d ago)"
       ],
       "congress_entries": [
         {
@@ -601,10 +637,10 @@
           "amount_float": 1001.0,
           "traded": "2026-11-04",
           "filed": "2026-11-18",
-          "days_old": 20,
+          "days_old": 21,
           "is_vip": false,
           "is_aschenbrenner": false,
-          "excess_return": -11.550004027910735,
+          "excess_return": -8.679899406082031,
           "is_cluster": false,
           "cluster_count": 1
         }
@@ -625,7 +661,7 @@
       "is_aschenbrenner": false,
       "has_trump_signal": false,
       "signals": [
-        "Congressional buy: John Boozman $1,001 (filed 2026-11-17, 21d ago)"
+        "Congressional buy: John Boozman $1,001 (filed 2026-11-17, 22d ago)"
       ],
       "congress_entries": [
         {
@@ -637,10 +673,10 @@
           "amount_float": 1001.0,
           "traded": "2026-10-21",
           "filed": "2026-11-17",
-          "days_old": 21,
+          "days_old": 22,
           "is_vip": false,
           "is_aschenbrenner": false,
-          "excess_return": 6.174979336171519,
+          "excess_return": 5.709893937004898,
           "is_cluster": false,
           "cluster_count": 1
         }
@@ -661,7 +697,7 @@
       "is_aschenbrenner": false,
       "has_trump_signal": false,
       "signals": [
-        "Congressional buy: John Boozman $1,001 (filed 2026-11-17, 21d ago)"
+        "Congressional buy: John Boozman $1,001 (filed 2026-11-17, 22d ago)"
       ],
       "congress_entries": [
         {
@@ -673,10 +709,10 @@
           "amount_float": 1001.0,
           "traded": "2026-10-21",
           "filed": "2026-11-17",
-          "days_old": 21,
+          "days_old": 22,
           "is_vip": false,
           "is_aschenbrenner": false,
-          "excess_return": 7.248902714087186,
+          "excess_return": 6.684619632249022,
           "is_cluster": false,
           "cluster_count": 1
         }
@@ -697,7 +733,7 @@
       "is_aschenbrenner": false,
       "has_trump_signal": false,
       "signals": [
-        "Congressional buy: Byron Donalds $1,001 (filed 2026-11-16, 22d ago)"
+        "Congressional buy: Byron Donalds $1,001 (filed 2026-11-16, 23d ago)"
       ],
       "congress_entries": [
         {
@@ -709,10 +745,10 @@
           "amount_float": 1001.0,
           "traded": "2026-10-02",
           "filed": "2026-11-16",
-          "days_old": 22,
+          "days_old": 23,
           "is_vip": false,
           "is_aschenbrenner": false,
-          "excess_return": -7.8909882232446416,
+          "excess_return": -5.799422886775547,
           "is_cluster": false,
           "cluster_count": 1
         }
@@ -733,7 +769,7 @@
       "is_aschenbrenner": false,
       "has_trump_signal": false,
       "signals": [
-        "Congressional buy: Jonathan Jackson $1,001 (filed 2026-11-13, 25d ago)"
+        "Congressional buy: Jonathan Jackson $1,001 (filed 2026-11-13, 26d ago)"
       ],
       "congress_entries": [
         {
@@ -745,10 +781,10 @@
           "amount_float": 1001.0,
           "traded": "2026-10-22",
           "filed": "2026-11-13",
-          "days_old": 25,
+          "days_old": 26,
           "is_vip": false,
           "is_aschenbrenner": false,
-          "excess_return": -26.632860879860875,
+          "excess_return": -21.533871595242083,
           "is_cluster": false,
           "cluster_count": 1
         }
@@ -769,7 +805,7 @@
       "is_aschenbrenner": false,
       "has_trump_signal": false,
       "signals": [
-        "Congressional buy: Jonathan Jackson $1,001 (filed 2026-11-13, 25d ago)"
+        "Congressional buy: Jonathan Jackson $1,001 (filed 2026-11-13, 26d ago)"
       ],
       "congress_entries": [
         {
@@ -781,10 +817,10 @@
           "amount_float": 1001.0,
           "traded": "2026-10-12",
           "filed": "2026-11-13",
-          "days_old": 25,
+          "days_old": 26,
           "is_vip": false,
           "is_aschenbrenner": false,
-          "excess_return": 20.699607673885396,
+          "excess_return": 22.020806153228442,
           "is_cluster": false,
           "cluster_count": 1
         }
@@ -805,7 +841,7 @@
       "is_aschenbrenner": false,
       "has_trump_signal": false,
       "signals": [
-        "Congressional buy: David J. Taylor $1,001 (filed 2026-11-12, 26d ago)"
+        "Congressional buy: David J. Taylor $1,001 (filed 2026-11-12, 27d ago)"
       ],
       "congress_entries": [
         {
@@ -817,10 +853,10 @@
           "amount_float": 1001.0,
           "traded": "2026-11-05",
           "filed": "2026-11-12",
-          "days_old": 26,
+          "days_old": 27,
           "is_vip": false,
           "is_aschenbrenner": false,
-          "excess_return": 8.05499410188873,
+          "excess_return": 8.235646702903587,
           "is_cluster": false,
           "cluster_count": 1
         }
@@ -841,7 +877,7 @@
       "is_aschenbrenner": false,
       "has_trump_signal": false,
       "signals": [
-        "Congressional buy: David J. Taylor $1,001 (filed 2026-11-12, 26d ago)"
+        "Congressional buy: David J. Taylor $1,001 (filed 2026-11-12, 27d ago)"
       ],
       "congress_entries": [
         {
@@ -853,10 +889,10 @@
           "amount_float": 1001.0,
           "traded": "2026-11-03",
           "filed": "2026-11-12",
-          "days_old": 26,
+          "days_old": 27,
           "is_vip": false,
           "is_aschenbrenner": false,
-          "excess_return": -11.789477521830284,
+          "excess_return": -12.01380810305049,
           "is_cluster": false,
           "cluster_count": 1
         }
@@ -877,7 +913,7 @@
       "is_aschenbrenner": false,
       "has_trump_signal": false,
       "signals": [
-        "Congressional buy: David J. Taylor $1,001 (filed 2026-11-12, 26d ago)"
+        "Congressional buy: David J. Taylor $1,001 (filed 2026-11-12, 27d ago)"
       ],
       "congress_entries": [
         {
@@ -889,10 +925,10 @@
           "amount_float": 1001.0,
           "traded": "2026-11-03",
           "filed": "2026-11-12",
-          "days_old": 26,
+          "days_old": 27,
           "is_vip": false,
           "is_aschenbrenner": false,
-          "excess_return": 18.41728479088701,
+          "excess_return": 17.063636705013938,
           "is_cluster": false,
           "cluster_count": 1
         }
@@ -913,7 +949,7 @@
       "is_aschenbrenner": false,
       "has_trump_signal": false,
       "signals": [
-        "Congressional buy: David J. Taylor $1,001 (filed 2026-11-12, 26d ago)"
+        "Congressional buy: David J. Taylor $1,001 (filed 2026-11-12, 27d ago)"
       ],
       "congress_entries": [
         {
@@ -925,10 +961,10 @@
           "amount_float": 1001.0,
           "traded": "2026-11-03",
           "filed": "2026-11-12",
-          "days_old": 26,
+          "days_old": 27,
           "is_vip": false,
           "is_aschenbrenner": false,
-          "excess_return": 11.852735853104953,
+          "excess_return": 11.000856997219092,
           "is_cluster": false,
           "cluster_count": 1
         }
@@ -949,7 +985,7 @@
       "is_aschenbrenner": false,
       "has_trump_signal": false,
       "signals": [
-        "Congressional buy: David J. Taylor $1,001 (filed 2026-11-12, 26d ago)"
+        "Congressional buy: David J. Taylor $1,001 (filed 2026-11-12, 27d ago)"
       ],
       "congress_entries": [
         {
@@ -961,10 +997,10 @@
           "amount_float": 1001.0,
           "traded": "2026-11-03",
           "filed": "2026-11-12",
-          "days_old": 26,
+          "days_old": 27,
           "is_vip": false,
           "is_aschenbrenner": false,
-          "excess_return": 7.176203249580567,
+          "excess_return": 5.602347049952888,
           "is_cluster": false,
           "cluster_count": 1
         }
@@ -985,7 +1021,7 @@
       "is_aschenbrenner": false,
       "has_trump_signal": false,
       "signals": [
-        "Congressional buy: Lloyd Doggett $1,001 (filed 2026-11-11, 27d ago)"
+        "Congressional buy: Lloyd Doggett $1,001 (filed 2026-11-11, 28d ago)"
       ],
       "congress_entries": [
         {
@@ -997,10 +1033,10 @@
           "amount_float": 1001.0,
           "traded": "2026-10-01",
           "filed": "2026-11-11",
-          "days_old": 27,
+          "days_old": 28,
           "is_vip": false,
           "is_aschenbrenner": false,
-          "excess_return": 17.51142898649442,
+          "excess_return": 17.91033784291611,
           "is_cluster": false,
           "cluster_count": 1
         }
@@ -1021,7 +1057,7 @@
       "is_aschenbrenner": false,
       "has_trump_signal": false,
       "signals": [
-        "Congressional buy: Gilbert Cisneros $1,001 (filed 2026-11-10, 28d ago)"
+        "Congressional buy: Gilbert Cisneros $1,001 (filed 2026-11-10, 29d ago)"
       ],
       "congress_entries": [
         {
@@ -1033,10 +1069,10 @@
           "amount_float": 1001.0,
           "traded": "2026-10-27",
           "filed": "2026-11-10",
-          "days_old": 28,
+          "days_old": 29,
           "is_vip": false,
           "is_aschenbrenner": false,
-          "excess_return": -7.650905926619038,
+          "excess_return": -8.022664015229351,
           "is_cluster": false,
           "cluster_count": 1
         }
@@ -1057,7 +1093,7 @@
       "is_aschenbrenner": false,
       "has_trump_signal": false,
       "signals": [
-        "Congressional buy: Gilbert Cisneros $1,001 (filed 2026-11-10, 28d ago)"
+        "Congressional buy: Gilbert Cisneros $1,001 (filed 2026-11-10, 29d ago)"
       ],
       "congress_entries": [
         {
@@ -1069,334 +1105,10 @@
           "amount_float": 1001.0,
           "traded": "2026-10-20",
           "filed": "2026-11-10",
-          "days_old": 28,
+          "days_old": 29,
           "is_vip": false,
           "is_aschenbrenner": false,
-          "excess_return": 0.4217050550679726,
-          "is_cluster": false,
-          "cluster_count": 1
-        }
-      ],
-      "trump_entries": [],
-      "contract_entries": [],
-      "lobbying_entries": [],
-      "dark_pool_entries": []
-    },
-    {
-      "ticker": "LITE",
-      "tier": 4,
-      "tier_label": "CONGRESSIONAL BUY",
-      "datasets": 1,
-      "quiver_score": 22,
-      "is_cluster": false,
-      "is_vip": false,
-      "is_aschenbrenner": false,
-      "has_trump_signal": false,
-      "signals": [
-        "Congressional buy: Gilbert Cisneros $1,001 (filed 2026-11-10, 28d ago)"
-      ],
-      "congress_entries": [
-        {
-          "ticker": "LITE",
-          "politician": "Gilbert Cisneros",
-          "chamber": "Representatives",
-          "party": "D",
-          "amount": "1001.0",
-          "amount_float": 1001.0,
-          "traded": "2026-10-20",
-          "filed": "2026-11-10",
-          "days_old": 28,
-          "is_vip": false,
-          "is_aschenbrenner": false,
-          "excess_return": -26.640588936853803,
-          "is_cluster": false,
-          "cluster_count": 1
-        }
-      ],
-      "trump_entries": [],
-      "contract_entries": [],
-      "lobbying_entries": [],
-      "dark_pool_entries": []
-    },
-    {
-      "ticker": "CMS",
-      "tier": 4,
-      "tier_label": "CONGRESSIONAL BUY",
-      "datasets": 1,
-      "quiver_score": 22,
-      "is_cluster": false,
-      "is_vip": false,
-      "is_aschenbrenner": false,
-      "has_trump_signal": false,
-      "signals": [
-        "Congressional buy: Gilbert Cisneros $1,001 (filed 2026-11-10, 28d ago)"
-      ],
-      "congress_entries": [
-        {
-          "ticker": "CMS",
-          "politician": "Gilbert Cisneros",
-          "chamber": "Representatives",
-          "party": "D",
-          "amount": "1001.0",
-          "amount_float": 1001.0,
-          "traded": "2026-10-20",
-          "filed": "2026-11-10",
-          "days_old": 28,
-          "is_vip": false,
-          "is_aschenbrenner": false,
-          "excess_return": 10.962580152184305,
-          "is_cluster": false,
-          "cluster_count": 1
-        }
-      ],
-      "trump_entries": [],
-      "contract_entries": [],
-      "lobbying_entries": [],
-      "dark_pool_entries": []
-    },
-    {
-      "ticker": "FOXA",
-      "tier": 4,
-      "tier_label": "CONGRESSIONAL BUY",
-      "datasets": 1,
-      "quiver_score": 22,
-      "is_cluster": false,
-      "is_vip": false,
-      "is_aschenbrenner": false,
-      "has_trump_signal": false,
-      "signals": [
-        "Congressional buy: Gilbert Cisneros $1,001 (filed 2026-11-10, 28d ago)"
-      ],
-      "congress_entries": [
-        {
-          "ticker": "FOXA",
-          "politician": "Gilbert Cisneros",
-          "chamber": "Representatives",
-          "party": "D",
-          "amount": "1001.0",
-          "amount_float": 1001.0,
-          "traded": "2026-10-20",
-          "filed": "2026-11-10",
-          "days_old": 28,
-          "is_vip": false,
-          "is_aschenbrenner": false,
-          "excess_return": 10.391611551748888,
-          "is_cluster": false,
-          "cluster_count": 1
-        }
-      ],
-      "trump_entries": [],
-      "contract_entries": [],
-      "lobbying_entries": [],
-      "dark_pool_entries": []
-    },
-    {
-      "ticker": "WFC",
-      "tier": 4,
-      "tier_label": "CONGRESSIONAL BUY",
-      "datasets": 1,
-      "quiver_score": 22,
-      "is_cluster": false,
-      "is_vip": false,
-      "is_aschenbrenner": false,
-      "has_trump_signal": false,
-      "signals": [
-        "Congressional buy: Gilbert Cisneros $1,001 (filed 2026-11-10, 28d ago)"
-      ],
-      "congress_entries": [
-        {
-          "ticker": "WFC",
-          "politician": "Gilbert Cisneros",
-          "chamber": "Representatives",
-          "party": "D",
-          "amount": "1001.0",
-          "amount_float": 1001.0,
-          "traded": "2026-10-20",
-          "filed": "2026-11-10",
-          "days_old": 28,
-          "is_vip": false,
-          "is_aschenbrenner": false,
-          "excess_return": 3.353626295548133,
-          "is_cluster": false,
-          "cluster_count": 1
-        }
-      ],
-      "trump_entries": [],
-      "contract_entries": [],
-      "lobbying_entries": [],
-      "dark_pool_entries": []
-    },
-    {
-      "ticker": "CMCSA",
-      "tier": 4,
-      "tier_label": "CONGRESSIONAL BUY",
-      "datasets": 1,
-      "quiver_score": 22,
-      "is_cluster": false,
-      "is_vip": false,
-      "is_aschenbrenner": false,
-      "has_trump_signal": false,
-      "signals": [
-        "Congressional buy: Gilbert Cisneros $1,001 (filed 2026-11-10, 28d ago)"
-      ],
-      "congress_entries": [
-        {
-          "ticker": "CMCSA",
-          "politician": "Gilbert Cisneros",
-          "chamber": "Representatives",
-          "party": "D",
-          "amount": "1001.0",
-          "amount_float": 1001.0,
-          "traded": "2026-10-20",
-          "filed": "2026-11-10",
-          "days_old": 28,
-          "is_vip": false,
-          "is_aschenbrenner": false,
-          "excess_return": 18.734868433707618,
-          "is_cluster": false,
-          "cluster_count": 1
-        }
-      ],
-      "trump_entries": [],
-      "contract_entries": [],
-      "lobbying_entries": [],
-      "dark_pool_entries": []
-    },
-    {
-      "ticker": "MRNA",
-      "tier": 4,
-      "tier_label": "CONGRESSIONAL BUY",
-      "datasets": 1,
-      "quiver_score": 22,
-      "is_cluster": false,
-      "is_vip": false,
-      "is_aschenbrenner": false,
-      "has_trump_signal": false,
-      "signals": [
-        "Congressional buy: Gilbert Cisneros $1,001 (filed 2026-11-10, 28d ago)"
-      ],
-      "congress_entries": [
-        {
-          "ticker": "MRNA",
-          "politician": "Gilbert Cisneros",
-          "chamber": "Representatives",
-          "party": "D",
-          "amount": "1001.0",
-          "amount_float": 1001.0,
-          "traded": "2026-10-20",
-          "filed": "2026-11-10",
-          "days_old": 28,
-          "is_vip": false,
-          "is_aschenbrenner": false,
-          "excess_return": 12.949949242015327,
-          "is_cluster": false,
-          "cluster_count": 1
-        }
-      ],
-      "trump_entries": [],
-      "contract_entries": [],
-      "lobbying_entries": [],
-      "dark_pool_entries": []
-    },
-    {
-      "ticker": "EIX",
-      "tier": 4,
-      "tier_label": "CONGRESSIONAL BUY",
-      "datasets": 1,
-      "quiver_score": 22,
-      "is_cluster": false,
-      "is_vip": false,
-      "is_aschenbrenner": false,
-      "has_trump_signal": false,
-      "signals": [
-        "Congressional buy: Gilbert Cisneros $1,001 (filed 2026-11-10, 28d ago)"
-      ],
-      "congress_entries": [
-        {
-          "ticker": "EIX",
-          "politician": "Gilbert Cisneros",
-          "chamber": "Representatives",
-          "party": "D",
-          "amount": "1001.0",
-          "amount_float": 1001.0,
-          "traded": "2026-10-20",
-          "filed": "2026-11-10",
-          "days_old": 28,
-          "is_vip": false,
-          "is_aschenbrenner": false,
-          "excess_return": 19.214452943586803,
-          "is_cluster": false,
-          "cluster_count": 1
-        }
-      ],
-      "trump_entries": [],
-      "contract_entries": [],
-      "lobbying_entries": [],
-      "dark_pool_entries": []
-    },
-    {
-      "ticker": "CF",
-      "tier": 4,
-      "tier_label": "CONGRESSIONAL BUY",
-      "datasets": 1,
-      "quiver_score": 22,
-      "is_cluster": false,
-      "is_vip": false,
-      "is_aschenbrenner": false,
-      "has_trump_signal": false,
-      "signals": [
-        "Congressional buy: Gilbert Cisneros $1,001 (filed 2026-11-10, 28d ago)"
-      ],
-      "congress_entries": [
-        {
-          "ticker": "CF",
-          "politician": "Gilbert Cisneros",
-          "chamber": "Representatives",
-          "party": "D",
-          "amount": "1001.0",
-          "amount_float": 1001.0,
-          "traded": "2026-10-20",
-          "filed": "2026-11-10",
-          "days_old": 28,
-          "is_vip": false,
-          "is_aschenbrenner": false,
-          "excess_return": 6.0683537628505935,
-          "is_cluster": false,
-          "cluster_count": 1
-        }
-      ],
-      "trump_entries": [],
-      "contract_entries": [],
-      "lobbying_entries": [],
-      "dark_pool_entries": []
-    },
-    {
-      "ticker": "LNT",
-      "tier": 4,
-      "tier_label": "CONGRESSIONAL BUY",
-      "datasets": 1,
-      "quiver_score": 22,
-      "is_cluster": false,
-      "is_vip": false,
-      "is_aschenbrenner": false,
-      "has_trump_signal": false,
-      "signals": [
-        "Congressional buy: Gilbert Cisneros $1,001 (filed 2026-11-10, 28d ago)"
-      ],
-      "congress_entries": [
-        {
-          "ticker": "LNT",
-          "politician": "Gilbert Cisneros",
-          "chamber": "Representatives",
-          "party": "D",
-          "amount": "1001.0",
-          "amount_float": 1001.0,
-          "traded": "2026-10-20",
-          "filed": "2026-11-10",
-          "days_old": 28,
-          "is_vip": false,
-          "is_aschenbrenner": false,
-          "excess_return": 13.536368213729745,
+          "excess_return": 2.256102960710806,
           "is_cluster": false,
           "cluster_count": 1
         }
@@ -1417,7 +1129,7 @@
       "is_aschenbrenner": false,
       "has_trump_signal": false,
       "signals": [
-        "Congressional buy: Gilbert Cisneros $1,001 (filed 2026-11-10, 28d ago)"
+        "Congressional buy: Gilbert Cisneros $1,001 (filed 2026-11-10, 29d ago)"
       ],
       "congress_entries": [
         {
@@ -1429,10 +1141,10 @@
           "amount_float": 1001.0,
           "traded": "2026-10-20",
           "filed": "2026-11-10",
-          "days_old": 28,
+          "days_old": 29,
           "is_vip": false,
           "is_aschenbrenner": false,
-          "excess_return": -4.057129502650845,
+          "excess_return": -2.3699635959770458,
           "is_cluster": false,
           "cluster_count": 1
         }
@@ -1443,7 +1155,7 @@
       "dark_pool_entries": []
     },
     {
-      "ticker": "FIS",
+      "ticker": "EIX",
       "tier": 4,
       "tier_label": "CONGRESSIONAL BUY",
       "datasets": 1,
@@ -1453,11 +1165,11 @@
       "is_aschenbrenner": false,
       "has_trump_signal": false,
       "signals": [
-        "Congressional buy: Gilbert Cisneros $1,001 (filed 2026-11-10, 28d ago)"
+        "Congressional buy: Gilbert Cisneros $1,001 (filed 2026-11-10, 29d ago)"
       ],
       "congress_entries": [
         {
-          "ticker": "FIS",
+          "ticker": "EIX",
           "politician": "Gilbert Cisneros",
           "chamber": "Representatives",
           "party": "D",
@@ -1465,10 +1177,46 @@
           "amount_float": 1001.0,
           "traded": "2026-10-20",
           "filed": "2026-11-10",
-          "days_old": 28,
+          "days_old": 29,
           "is_vip": false,
           "is_aschenbrenner": false,
-          "excess_return": -23.02164060634616,
+          "excess_return": 18.03076149599188,
+          "is_cluster": false,
+          "cluster_count": 1
+        }
+      ],
+      "trump_entries": [],
+      "contract_entries": [],
+      "lobbying_entries": [],
+      "dark_pool_entries": []
+    },
+    {
+      "ticker": "MRNA",
+      "tier": 4,
+      "tier_label": "CONGRESSIONAL BUY",
+      "datasets": 1,
+      "quiver_score": 22,
+      "is_cluster": false,
+      "is_vip": false,
+      "is_aschenbrenner": false,
+      "has_trump_signal": false,
+      "signals": [
+        "Congressional buy: Gilbert Cisneros $1,001 (filed 2026-11-10, 29d ago)"
+      ],
+      "congress_entries": [
+        {
+          "ticker": "MRNA",
+          "politician": "Gilbert Cisneros",
+          "chamber": "Representatives",
+          "party": "D",
+          "amount": "1001.0",
+          "amount_float": 1001.0,
+          "traded": "2026-10-20",
+          "filed": "2026-11-10",
+          "days_old": 29,
+          "is_vip": false,
+          "is_aschenbrenner": false,
+          "excess_return": 11.82053779524819,
           "is_cluster": false,
           "cluster_count": 1
         }
@@ -1489,7 +1237,7 @@
       "is_aschenbrenner": false,
       "has_trump_signal": false,
       "signals": [
-        "Congressional buy: Gilbert Cisneros $1,001 (filed 2026-11-10, 28d ago)"
+        "Congressional buy: Gilbert Cisneros $1,001 (filed 2026-11-10, 29d ago)"
       ],
       "congress_entries": [
         {
@@ -1501,10 +1249,298 @@
           "amount_float": 1001.0,
           "traded": "2026-10-20",
           "filed": "2026-11-10",
-          "days_old": 28,
+          "days_old": 29,
           "is_vip": false,
           "is_aschenbrenner": false,
-          "excess_return": 9.895385904612077,
+          "excess_return": 15.441802425659317,
+          "is_cluster": false,
+          "cluster_count": 1
+        }
+      ],
+      "trump_entries": [],
+      "contract_entries": [],
+      "lobbying_entries": [],
+      "dark_pool_entries": []
+    },
+    {
+      "ticker": "FOXA",
+      "tier": 4,
+      "tier_label": "CONGRESSIONAL BUY",
+      "datasets": 1,
+      "quiver_score": 22,
+      "is_cluster": false,
+      "is_vip": false,
+      "is_aschenbrenner": false,
+      "has_trump_signal": false,
+      "signals": [
+        "Congressional buy: Gilbert Cisneros $1,001 (filed 2026-11-10, 29d ago)"
+      ],
+      "congress_entries": [
+        {
+          "ticker": "FOXA",
+          "politician": "Gilbert Cisneros",
+          "chamber": "Representatives",
+          "party": "D",
+          "amount": "1001.0",
+          "amount_float": 1001.0,
+          "traded": "2026-10-20",
+          "filed": "2026-11-10",
+          "days_old": 29,
+          "is_vip": false,
+          "is_aschenbrenner": false,
+          "excess_return": 11.804399057344849,
+          "is_cluster": false,
+          "cluster_count": 1
+        }
+      ],
+      "trump_entries": [],
+      "contract_entries": [],
+      "lobbying_entries": [],
+      "dark_pool_entries": []
+    },
+    {
+      "ticker": "LITE",
+      "tier": 4,
+      "tier_label": "CONGRESSIONAL BUY",
+      "datasets": 1,
+      "quiver_score": 22,
+      "is_cluster": false,
+      "is_vip": false,
+      "is_aschenbrenner": false,
+      "has_trump_signal": false,
+      "signals": [
+        "Congressional buy: Gilbert Cisneros $1,001 (filed 2026-11-10, 29d ago)"
+      ],
+      "congress_entries": [
+        {
+          "ticker": "LITE",
+          "politician": "Gilbert Cisneros",
+          "chamber": "Representatives",
+          "party": "D",
+          "amount": "1001.0",
+          "amount_float": 1001.0,
+          "traded": "2026-10-20",
+          "filed": "2026-11-10",
+          "days_old": 29,
+          "is_vip": false,
+          "is_aschenbrenner": false,
+          "excess_return": -26.464237516869098,
+          "is_cluster": false,
+          "cluster_count": 1
+        }
+      ],
+      "trump_entries": [],
+      "contract_entries": [],
+      "lobbying_entries": [],
+      "dark_pool_entries": []
+    },
+    {
+      "ticker": "CF",
+      "tier": 4,
+      "tier_label": "CONGRESSIONAL BUY",
+      "datasets": 1,
+      "quiver_score": 22,
+      "is_cluster": false,
+      "is_vip": false,
+      "is_aschenbrenner": false,
+      "has_trump_signal": false,
+      "signals": [
+        "Congressional buy: Gilbert Cisneros $1,001 (filed 2026-11-10, 29d ago)"
+      ],
+      "congress_entries": [
+        {
+          "ticker": "CF",
+          "politician": "Gilbert Cisneros",
+          "chamber": "Representatives",
+          "party": "D",
+          "amount": "1001.0",
+          "amount_float": 1001.0,
+          "traded": "2026-10-20",
+          "filed": "2026-11-10",
+          "days_old": 29,
+          "is_vip": false,
+          "is_aschenbrenner": false,
+          "excess_return": 4.644726800465919,
+          "is_cluster": false,
+          "cluster_count": 1
+        }
+      ],
+      "trump_entries": [],
+      "contract_entries": [],
+      "lobbying_entries": [],
+      "dark_pool_entries": []
+    },
+    {
+      "ticker": "LNT",
+      "tier": 4,
+      "tier_label": "CONGRESSIONAL BUY",
+      "datasets": 1,
+      "quiver_score": 22,
+      "is_cluster": false,
+      "is_vip": false,
+      "is_aschenbrenner": false,
+      "has_trump_signal": false,
+      "signals": [
+        "Congressional buy: Gilbert Cisneros $1,001 (filed 2026-11-10, 29d ago)"
+      ],
+      "congress_entries": [
+        {
+          "ticker": "LNT",
+          "politician": "Gilbert Cisneros",
+          "chamber": "Representatives",
+          "party": "D",
+          "amount": "1001.0",
+          "amount_float": 1001.0,
+          "traded": "2026-10-20",
+          "filed": "2026-11-10",
+          "days_old": 29,
+          "is_vip": false,
+          "is_aschenbrenner": false,
+          "excess_return": 11.941517041468472,
+          "is_cluster": false,
+          "cluster_count": 1
+        }
+      ],
+      "trump_entries": [],
+      "contract_entries": [],
+      "lobbying_entries": [],
+      "dark_pool_entries": []
+    },
+    {
+      "ticker": "CMS",
+      "tier": 4,
+      "tier_label": "CONGRESSIONAL BUY",
+      "datasets": 1,
+      "quiver_score": 22,
+      "is_cluster": false,
+      "is_vip": false,
+      "is_aschenbrenner": false,
+      "has_trump_signal": false,
+      "signals": [
+        "Congressional buy: Gilbert Cisneros $1,001 (filed 2026-11-10, 29d ago)"
+      ],
+      "congress_entries": [
+        {
+          "ticker": "CMS",
+          "politician": "Gilbert Cisneros",
+          "chamber": "Representatives",
+          "party": "D",
+          "amount": "1001.0",
+          "amount_float": 1001.0,
+          "traded": "2026-10-20",
+          "filed": "2026-11-10",
+          "days_old": 29,
+          "is_vip": false,
+          "is_aschenbrenner": false,
+          "excess_return": 9.136448253050029,
+          "is_cluster": false,
+          "cluster_count": 1
+        }
+      ],
+      "trump_entries": [],
+      "contract_entries": [],
+      "lobbying_entries": [],
+      "dark_pool_entries": []
+    },
+    {
+      "ticker": "WFC",
+      "tier": 4,
+      "tier_label": "CONGRESSIONAL BUY",
+      "datasets": 1,
+      "quiver_score": 22,
+      "is_cluster": false,
+      "is_vip": false,
+      "is_aschenbrenner": false,
+      "has_trump_signal": false,
+      "signals": [
+        "Congressional buy: Gilbert Cisneros $1,001 (filed 2026-11-10, 29d ago)"
+      ],
+      "congress_entries": [
+        {
+          "ticker": "WFC",
+          "politician": "Gilbert Cisneros",
+          "chamber": "Representatives",
+          "party": "D",
+          "amount": "1001.0",
+          "amount_float": 1001.0,
+          "traded": "2026-10-20",
+          "filed": "2026-11-10",
+          "days_old": 29,
+          "is_vip": false,
+          "is_aschenbrenner": false,
+          "excess_return": 2.3831476501472633,
+          "is_cluster": false,
+          "cluster_count": 1
+        }
+      ],
+      "trump_entries": [],
+      "contract_entries": [],
+      "lobbying_entries": [],
+      "dark_pool_entries": []
+    },
+    {
+      "ticker": "CMCSA",
+      "tier": 4,
+      "tier_label": "CONGRESSIONAL BUY",
+      "datasets": 1,
+      "quiver_score": 22,
+      "is_cluster": false,
+      "is_vip": false,
+      "is_aschenbrenner": false,
+      "has_trump_signal": false,
+      "signals": [
+        "Congressional buy: Gilbert Cisneros $1,001 (filed 2026-11-10, 29d ago)"
+      ],
+      "congress_entries": [
+        {
+          "ticker": "CMCSA",
+          "politician": "Gilbert Cisneros",
+          "chamber": "Representatives",
+          "party": "D",
+          "amount": "1001.0",
+          "amount_float": 1001.0,
+          "traded": "2026-10-20",
+          "filed": "2026-11-10",
+          "days_old": 29,
+          "is_vip": false,
+          "is_aschenbrenner": false,
+          "excess_return": 27.927219659165797,
+          "is_cluster": false,
+          "cluster_count": 1
+        }
+      ],
+      "trump_entries": [],
+      "contract_entries": [],
+      "lobbying_entries": [],
+      "dark_pool_entries": []
+    },
+    {
+      "ticker": "FIS",
+      "tier": 4,
+      "tier_label": "CONGRESSIONAL BUY",
+      "datasets": 1,
+      "quiver_score": 22,
+      "is_cluster": false,
+      "is_vip": false,
+      "is_aschenbrenner": false,
+      "has_trump_signal": false,
+      "signals": [
+        "Congressional buy: Gilbert Cisneros $1,001 (filed 2026-11-10, 29d ago)"
+      ],
+      "congress_entries": [
+        {
+          "ticker": "FIS",
+          "politician": "Gilbert Cisneros",
+          "chamber": "Representatives",
+          "party": "D",
+          "amount": "1001.0",
+          "amount_float": 1001.0,
+          "traded": "2026-10-20",
+          "filed": "2026-11-10",
+          "days_old": 29,
+          "is_vip": false,
+          "is_aschenbrenner": false,
+          "excess_return": -25.064218327867433,
           "is_cluster": false,
           "cluster_count": 1
         }
@@ -1525,7 +1561,7 @@
       "is_aschenbrenner": false,
       "has_trump_signal": false,
       "signals": [
-        "Congressional buy: Gilbert Cisneros $1,001 (filed 2026-11-10, 28d ago)"
+        "Congressional buy: Gilbert Cisneros $1,001 (filed 2026-11-10, 29d ago)"
       ],
       "congress_entries": [
         {
@@ -1537,10 +1573,10 @@
           "amount_float": 1001.0,
           "traded": "2026-10-16",
           "filed": "2026-11-10",
-          "days_old": 28,
+          "days_old": 29,
           "is_vip": false,
           "is_aschenbrenner": false,
-          "excess_return": 18.903533579587442,
+          "excess_return": 18.287347143646304,
           "is_cluster": false,
           "cluster_count": 1
         }
@@ -1561,7 +1597,7 @@
       "is_aschenbrenner": false,
       "has_trump_signal": false,
       "signals": [
-        "Congressional buy: Gilbert Cisneros $50,001 (filed 2026-11-10, 28d ago)"
+        "Congressional buy: Gilbert Cisneros $50,001 (filed 2026-11-10, 29d ago)"
       ],
       "congress_entries": [
         {
@@ -1573,10 +1609,10 @@
           "amount_float": 50001.0,
           "traded": "2026-10-15",
           "filed": "2026-11-10",
-          "days_old": 28,
+          "days_old": 29,
           "is_vip": false,
           "is_aschenbrenner": false,
-          "excess_return": 40.00036715403278,
+          "excess_return": 40.75411570936147,
           "is_cluster": false,
           "cluster_count": 1
         }
@@ -1597,7 +1633,7 @@
       "is_aschenbrenner": false,
       "has_trump_signal": false,
       "signals": [
-        "Congressional buy: Gilbert Cisneros $1,001 (filed 2026-11-10, 28d ago)"
+        "Congressional buy: Gilbert Cisneros $1,001 (filed 2026-11-10, 29d ago)"
       ],
       "congress_entries": [
         {
@@ -1609,46 +1645,10 @@
           "amount_float": 1001.0,
           "traded": "2026-10-14",
           "filed": "2026-11-10",
-          "days_old": 28,
+          "days_old": 29,
           "is_vip": false,
           "is_aschenbrenner": false,
-          "excess_return": 18.663445496159788,
-          "is_cluster": false,
-          "cluster_count": 1
-        }
-      ],
-      "trump_entries": [],
-      "contract_entries": [],
-      "lobbying_entries": [],
-      "dark_pool_entries": []
-    },
-    {
-      "ticker": "ON",
-      "tier": 4,
-      "tier_label": "CONGRESSIONAL BUY",
-      "datasets": 1,
-      "quiver_score": 22,
-      "is_cluster": false,
-      "is_vip": false,
-      "is_aschenbrenner": false,
-      "has_trump_signal": false,
-      "signals": [
-        "Congressional buy: Gilbert Cisneros $1,001 (filed 2026-11-10, 28d ago)"
-      ],
-      "congress_entries": [
-        {
-          "ticker": "ON",
-          "politician": "Gilbert Cisneros",
-          "chamber": "Representatives",
-          "party": "D",
-          "amount": "1001.0",
-          "amount_float": 1001.0,
-          "traded": "2026-10-14",
-          "filed": "2026-11-10",
-          "days_old": 28,
-          "is_vip": false,
-          "is_aschenbrenner": false,
-          "excess_return": -6.544755879912505,
+          "excess_return": 16.183088370855504,
           "is_cluster": false,
           "cluster_count": 1
         }
@@ -1669,7 +1669,7 @@
       "is_aschenbrenner": false,
       "has_trump_signal": false,
       "signals": [
-        "Congressional buy: Gilbert Cisneros $1,001 (filed 2026-11-10, 28d ago)"
+        "Congressional buy: Gilbert Cisneros $1,001 (filed 2026-11-10, 29d ago)"
       ],
       "congress_entries": [
         {
@@ -1681,10 +1681,10 @@
           "amount_float": 1001.0,
           "traded": "2026-10-14",
           "filed": "2026-11-10",
-          "days_old": 28,
+          "days_old": 29,
           "is_vip": false,
           "is_aschenbrenner": false,
-          "excess_return": 54.524774228388175,
+          "excess_return": 54.60819044427278,
           "is_cluster": false,
           "cluster_count": 1
         }
@@ -1705,7 +1705,7 @@
       "is_aschenbrenner": false,
       "has_trump_signal": false,
       "signals": [
-        "Congressional buy: Gilbert Cisneros $1,001 (filed 2026-11-10, 28d ago)"
+        "Congressional buy: Gilbert Cisneros $1,001 (filed 2026-11-10, 29d ago)"
       ],
       "congress_entries": [
         {
@@ -1717,10 +1717,10 @@
           "amount_float": 1001.0,
           "traded": "2026-10-14",
           "filed": "2026-11-10",
-          "days_old": 28,
+          "days_old": 29,
           "is_vip": false,
           "is_aschenbrenner": false,
-          "excess_return": 18.85069401214901,
+          "excess_return": 15.0934892485834,
           "is_cluster": false,
           "cluster_count": 1
         }
@@ -1731,7 +1731,7 @@
       "dark_pool_entries": []
     },
     {
-      "ticker": "BNS",
+      "ticker": "ON",
       "tier": 4,
       "tier_label": "CONGRESSIONAL BUY",
       "datasets": 1,
@@ -1741,22 +1741,22 @@
       "is_aschenbrenner": false,
       "has_trump_signal": false,
       "signals": [
-        "Congressional buy: Gilbert Cisneros $1,001 (filed 2026-11-10, 28d ago)"
+        "Congressional buy: Gilbert Cisneros $1,001 (filed 2026-11-10, 29d ago)"
       ],
       "congress_entries": [
         {
-          "ticker": "BNS",
+          "ticker": "ON",
           "politician": "Gilbert Cisneros",
           "chamber": "Representatives",
           "party": "D",
           "amount": "1001.0",
           "amount_float": 1001.0,
-          "traded": "2026-10-09",
+          "traded": "2026-10-14",
           "filed": "2026-11-10",
-          "days_old": 28,
+          "days_old": 29,
           "is_vip": false,
           "is_aschenbrenner": false,
-          "excess_return": 1.1576557757259334,
+          "excess_return": -9.312014501444413,
           "is_cluster": false,
           "cluster_count": 1
         }
@@ -1777,7 +1777,7 @@
       "is_aschenbrenner": false,
       "has_trump_signal": false,
       "signals": [
-        "Congressional buy: Gilbert Cisneros $1,001 (filed 2026-11-10, 28d ago)"
+        "Congressional buy: Gilbert Cisneros $1,001 (filed 2026-11-10, 29d ago)"
       ],
       "congress_entries": [
         {
@@ -1789,10 +1789,46 @@
           "amount_float": 1001.0,
           "traded": "2026-10-09",
           "filed": "2026-11-10",
-          "days_old": 28,
+          "days_old": 29,
           "is_vip": false,
           "is_aschenbrenner": false,
-          "excess_return": -2.1071106054676614,
+          "excess_return": -1.1307054933176053,
+          "is_cluster": false,
+          "cluster_count": 1
+        }
+      ],
+      "trump_entries": [],
+      "contract_entries": [],
+      "lobbying_entries": [],
+      "dark_pool_entries": []
+    },
+    {
+      "ticker": "BNS",
+      "tier": 4,
+      "tier_label": "CONGRESSIONAL BUY",
+      "datasets": 1,
+      "quiver_score": 22,
+      "is_cluster": false,
+      "is_vip": false,
+      "is_aschenbrenner": false,
+      "has_trump_signal": false,
+      "signals": [
+        "Congressional buy: Gilbert Cisneros $1,001 (filed 2026-11-10, 29d ago)"
+      ],
+      "congress_entries": [
+        {
+          "ticker": "BNS",
+          "politician": "Gilbert Cisneros",
+          "chamber": "Representatives",
+          "party": "D",
+          "amount": "1001.0",
+          "amount_float": 1001.0,
+          "traded": "2026-10-09",
+          "filed": "2026-11-10",
+          "days_old": 29,
+          "is_vip": false,
+          "is_aschenbrenner": false,
+          "excess_return": 1.4520855635529317,
           "is_cluster": false,
           "cluster_count": 1
         }
@@ -1813,7 +1849,7 @@
       "is_aschenbrenner": false,
       "has_trump_signal": false,
       "signals": [
-        "Congressional buy: Gilbert Cisneros $1,001 (filed 2026-11-10, 28d ago)"
+        "Congressional buy: Gilbert Cisneros $1,001 (filed 2026-11-10, 29d ago)"
       ],
       "congress_entries": [
         {
@@ -1825,10 +1861,10 @@
           "amount_float": 1001.0,
           "traded": "2026-10-08",
           "filed": "2026-11-10",
-          "days_old": 28,
+          "days_old": 29,
           "is_vip": false,
           "is_aschenbrenner": false,
-          "excess_return": -30.909793042097913,
+          "excess_return": -30.714153101659385,
           "is_cluster": false,
           "cluster_count": 1
         }
@@ -1851,8 +1887,8 @@
       "is_aschenbrenner": false,
       "has_trump_signal": false,
       "signals": [
-        "Congressional buy: Gilbert Cisneros $1,001 (filed 2026-11-10, 28d ago)",
-        "Congressional buy: Gilbert Cisneros $1,001 (filed 2026-11-10, 28d ago)"
+        "Congressional buy: Gilbert Cisneros $1,001 (filed 2026-11-10, 29d ago)",
+        "Congressional buy: Gilbert Cisneros $1,001 (filed 2026-11-10, 29d ago)"
       ],
       "congress_entries": [
         {
@@ -1864,10 +1900,10 @@
           "amount_float": 1001.0,
           "traded": "2026-11-02",
           "filed": "2026-11-10",
-          "days_old": 28,
+          "days_old": 29,
           "is_vip": false,
           "is_aschenbrenner": false,
-          "excess_return": 23.85373869955426,
+          "excess_return": 21.834460317374162,
           "is_cluster": true,
           "cluster_count": 2
         },
@@ -1880,10 +1916,10 @@
           "amount_float": 1001.0,
           "traded": "2026-10-27",
           "filed": "2026-11-10",
-          "days_old": 28,
+          "days_old": 29,
           "is_vip": false,
           "is_aschenbrenner": false,
-          "excess_return": 35.758720118659184,
+          "excess_return": 33.62067827348637,
           "is_cluster": true,
           "cluster_count": 2
         }
@@ -1904,9 +1940,9 @@
       "is_aschenbrenner": false,
       "has_trump_signal": false,
       "signals": [
-        "Congressional buy: Gilbert Cisneros $1,001 (filed 2026-11-10, 28d ago)",
-        "Congressional buy: Gilbert Cisneros $1,001 (filed 2026-11-10, 28d ago)",
-        "Congressional buy: Gilbert Cisneros $15,001 (filed 2026-11-10, 28d ago)"
+        "Congressional buy: Gilbert Cisneros $1,001 (filed 2026-11-10, 29d ago)",
+        "Congressional buy: Gilbert Cisneros $1,001 (filed 2026-11-10, 29d ago)",
+        "Congressional buy: Gilbert Cisneros $15,001 (filed 2026-11-10, 29d ago)"
       ],
       "congress_entries": [
         {
@@ -1918,10 +1954,10 @@
           "amount_float": 1001.0,
           "traded": "2026-10-27",
           "filed": "2026-11-10",
-          "days_old": 28,
+          "days_old": 29,
           "is_vip": false,
           "is_aschenbrenner": false,
-          "excess_return": 41.717249952551384,
+          "excess_return": 40.28725878851101,
           "is_cluster": true,
           "cluster_count": 3
         },
@@ -1934,10 +1970,10 @@
           "amount_float": 1001.0,
           "traded": "2026-10-15",
           "filed": "2026-11-10",
-          "days_old": 28,
+          "days_old": 29,
           "is_vip": false,
           "is_aschenbrenner": false,
-          "excess_return": 47.76335832524473,
+          "excess_return": 46.29140104564712,
           "is_cluster": true,
           "cluster_count": 3
         },
@@ -1950,12 +1986,48 @@
           "amount_float": 15001.0,
           "traded": "2026-10-14",
           "filed": "2026-11-10",
-          "days_old": 28,
+          "days_old": 29,
           "is_vip": false,
           "is_aschenbrenner": false,
-          "excess_return": 52.32560279516608,
+          "excess_return": 50.81654750524792,
           "is_cluster": true,
           "cluster_count": 3
+        }
+      ],
+      "trump_entries": [],
+      "contract_entries": [],
+      "lobbying_entries": [],
+      "dark_pool_entries": []
+    },
+    {
+      "ticker": "SPGI",
+      "tier": 4,
+      "tier_label": "CONGRESSIONAL BUY",
+      "datasets": 1,
+      "quiver_score": 25,
+      "is_cluster": false,
+      "is_vip": false,
+      "is_aschenbrenner": false,
+      "has_trump_signal": false,
+      "signals": [
+        "Congressional buy: Carol Devine Miller $15,001 (filed 2026-12-07, 2d ago)"
+      ],
+      "congress_entries": [
+        {
+          "ticker": "SPGI",
+          "politician": "Carol Devine Miller",
+          "chamber": "Representatives",
+          "party": "R",
+          "amount": "15001.0",
+          "amount_float": 15001.0,
+          "traded": "2026-11-02",
+          "filed": "2026-12-07",
+          "days_old": 2,
+          "is_vip": false,
+          "is_aschenbrenner": false,
+          "excess_return": 4.403868109041766,
+          "is_cluster": false,
+          "cluster_count": 1
         }
       ],
       "trump_entries": [],
@@ -1974,7 +2046,7 @@
       "is_aschenbrenner": false,
       "has_trump_signal": false,
       "signals": [
-        "Congressional buy: Lloyd Doggett $1,001 (filed 2026-12-04, 4d ago)"
+        "Congressional buy: Lloyd Doggett $1,001 (filed 2026-12-04, 5d ago)"
       ],
       "congress_entries": [
         {
@@ -1986,10 +2058,10 @@
           "amount_float": 1001.0,
           "traded": "2026-11-16",
           "filed": "2026-12-04",
-          "days_old": 4,
+          "days_old": 5,
           "is_vip": false,
           "is_aschenbrenner": false,
-          "excess_return": 4.720814944851181,
+          "excess_return": 4.460447159223797,
           "is_cluster": false,
           "cluster_count": 1
         }
@@ -2010,8 +2082,8 @@
       "is_aschenbrenner": false,
       "has_trump_signal": false,
       "signals": [
-        "Congressional buy: Harriet Hageman $1,001 (filed 2026-12-03, 5d ago)",
-        "Congressional buy: Gilbert Cisneros $1,001 (filed 2026-11-10, 28d ago)"
+        "Congressional buy: Harriet Hageman $1,001 (filed 2026-12-03, 6d ago)",
+        "Congressional buy: Gilbert Cisneros $1,001 (filed 2026-11-10, 29d ago)"
       ],
       "congress_entries": [
         {
@@ -2023,10 +2095,10 @@
           "amount_float": 1001.0,
           "traded": "2026-11-17",
           "filed": "2026-12-03",
-          "days_old": 5,
+          "days_old": 6,
           "is_vip": false,
           "is_aschenbrenner": false,
-          "excess_return": 2.447693181496381,
+          "excess_return": 1.6898802261305836,
           "is_cluster": false,
           "cluster_count": 1
         },
@@ -2039,10 +2111,10 @@
           "amount_float": 1001.0,
           "traded": "2026-10-20",
           "filed": "2026-11-10",
-          "days_old": 28,
+          "days_old": 29,
           "is_vip": false,
           "is_aschenbrenner": false,
-          "excess_return": 17.498984801884163,
+          "excess_return": 16.73006542968828,
           "is_cluster": false,
           "cluster_count": 1
         }
@@ -2063,7 +2135,7 @@
       "is_aschenbrenner": false,
       "has_trump_signal": false,
       "signals": [
-        "Congressional buy: Harriet Hageman $1,001 (filed 2026-12-03, 5d ago)"
+        "Congressional buy: Harriet Hageman $1,001 (filed 2026-12-03, 6d ago)"
       ],
       "congress_entries": [
         {
@@ -2075,10 +2147,10 @@
           "amount_float": 1001.0,
           "traded": "2026-11-09",
           "filed": "2026-12-03",
-          "days_old": 5,
+          "days_old": 6,
           "is_vip": false,
           "is_aschenbrenner": false,
-          "excess_return": 1.2072554301980518,
+          "excess_return": 0.38744178230900994,
           "is_cluster": false,
           "cluster_count": 1
         }
@@ -2099,8 +2171,8 @@
       "is_aschenbrenner": false,
       "has_trump_signal": false,
       "signals": [
-        "Congressional buy: David J. Taylor $1,001 (filed 2026-11-29, 9d ago)",
-        "Congressional buy: David J. Taylor $1,001 (filed 2026-11-12, 26d ago)"
+        "Congressional buy: David J. Taylor $1,001 (filed 2026-11-29, 10d ago)",
+        "Congressional buy: David J. Taylor $1,001 (filed 2026-11-12, 27d ago)"
       ],
       "congress_entries": [
         {
@@ -2112,10 +2184,10 @@
           "amount_float": 1001.0,
           "traded": "2026-11-24",
           "filed": "2026-11-29",
-          "days_old": 9,
+          "days_old": 10,
           "is_vip": false,
           "is_aschenbrenner": false,
-          "excess_return": -3.2561307941432203,
+          "excess_return": -4.450415705663701,
           "is_cluster": false,
           "cluster_count": 1
         },
@@ -2128,10 +2200,10 @@
           "amount_float": 1001.0,
           "traded": "2026-11-05",
           "filed": "2026-11-12",
-          "days_old": 26,
+          "days_old": 27,
           "is_vip": false,
           "is_aschenbrenner": false,
-          "excess_return": 4.462564602618492,
+          "excess_return": 3.233287528964697,
           "is_cluster": false,
           "cluster_count": 1
         }
@@ -2152,8 +2224,8 @@
       "is_aschenbrenner": false,
       "has_trump_signal": false,
       "signals": [
-        "Congressional buy: Harriet Hageman $1,001 (filed 2026-11-23, 15d ago)",
-        "Congressional buy: Gilbert Cisneros $1,001 (filed 2026-11-10, 28d ago)"
+        "Congressional buy: Harriet Hageman $1,001 (filed 2026-11-23, 16d ago)",
+        "Congressional buy: Gilbert Cisneros $1,001 (filed 2026-11-10, 29d ago)"
       ],
       "congress_entries": [
         {
@@ -2165,10 +2237,10 @@
           "amount_float": 1001.0,
           "traded": "2026-10-20",
           "filed": "2026-11-23",
-          "days_old": 15,
+          "days_old": 16,
           "is_vip": false,
           "is_aschenbrenner": false,
-          "excess_return": -37.9562771976298,
+          "excess_return": -36.58714795548454,
           "is_cluster": false,
           "cluster_count": 1
         },
@@ -2181,10 +2253,10 @@
           "amount_float": 1001.0,
           "traded": "2026-10-21",
           "filed": "2026-11-10",
-          "days_old": 28,
+          "days_old": 29,
           "is_vip": false,
           "is_aschenbrenner": false,
-          "excess_return": -38.74434279370895,
+          "excess_return": -37.41478169576339,
           "is_cluster": false,
           "cluster_count": 1
         }
@@ -2205,7 +2277,7 @@
       "is_aschenbrenner": false,
       "has_trump_signal": false,
       "signals": [
-        "Congressional buy: Harriet Hageman $1,001 (filed 2026-11-23, 15d ago)"
+        "Congressional buy: Harriet Hageman $1,001 (filed 2026-11-23, 16d ago)"
       ],
       "congress_entries": [
         {
@@ -2217,46 +2289,10 @@
           "amount_float": 1001.0,
           "traded": "2026-10-14",
           "filed": "2026-11-23",
-          "days_old": 15,
+          "days_old": 16,
           "is_vip": false,
           "is_aschenbrenner": false,
-          "excess_return": 4.036987778338399,
-          "is_cluster": false,
-          "cluster_count": 1
-        }
-      ],
-      "trump_entries": [],
-      "contract_entries": [],
-      "lobbying_entries": [],
-      "dark_pool_entries": []
-    },
-    {
-      "ticker": "MRVL",
-      "tier": 4,
-      "tier_label": "CONGRESSIONAL BUY",
-      "datasets": 1,
-      "quiver_score": 22,
-      "is_cluster": false,
-      "is_vip": false,
-      "is_aschenbrenner": false,
-      "has_trump_signal": false,
-      "signals": [
-        "Congressional buy: Harriet Hageman $1,001 (filed 2026-11-23, 15d ago)"
-      ],
-      "congress_entries": [
-        {
-          "ticker": "MRVL",
-          "politician": "Harriet Hageman",
-          "chamber": "Representatives",
-          "party": "R",
-          "amount": "1001.0",
-          "amount_float": 1001.0,
-          "traded": "2026-09-16",
-          "filed": "2026-11-23",
-          "days_old": 15,
-          "is_vip": false,
-          "is_aschenbrenner": false,
-          "excess_return": -31.75452171871289,
+          "excess_return": 4.277078313742966,
           "is_cluster": false,
           "cluster_count": 1
         }
@@ -2277,7 +2313,7 @@
       "is_aschenbrenner": false,
       "has_trump_signal": false,
       "signals": [
-        "Congressional buy: Harriet Hageman $1,001 (filed 2026-11-23, 15d ago)"
+        "Congressional buy: Harriet Hageman $1,001 (filed 2026-11-23, 16d ago)"
       ],
       "congress_entries": [
         {
@@ -2289,10 +2325,46 @@
           "amount_float": 1001.0,
           "traded": "2026-09-16",
           "filed": "2026-11-23",
-          "days_old": 15,
+          "days_old": 16,
           "is_vip": false,
           "is_aschenbrenner": false,
-          "excess_return": 17.505109227094444,
+          "excess_return": 20.020861800435195,
+          "is_cluster": false,
+          "cluster_count": 1
+        }
+      ],
+      "trump_entries": [],
+      "contract_entries": [],
+      "lobbying_entries": [],
+      "dark_pool_entries": []
+    },
+    {
+      "ticker": "MRVL",
+      "tier": 4,
+      "tier_label": "CONGRESSIONAL BUY",
+      "datasets": 1,
+      "quiver_score": 22,
+      "is_cluster": false,
+      "is_vip": false,
+      "is_aschenbrenner": false,
+      "has_trump_signal": false,
+      "signals": [
+        "Congressional buy: Harriet Hageman $1,001 (filed 2026-11-23, 16d ago)"
+      ],
+      "congress_entries": [
+        {
+          "ticker": "MRVL",
+          "politician": "Harriet Hageman",
+          "chamber": "Representatives",
+          "party": "R",
+          "amount": "1001.0",
+          "amount_float": 1001.0,
+          "traded": "2026-09-16",
+          "filed": "2026-11-23",
+          "days_old": 16,
+          "is_vip": false,
+          "is_aschenbrenner": false,
+          "excess_return": -32.1510032590181,
           "is_cluster": false,
           "cluster_count": 1
         }
@@ -2313,7 +2385,7 @@
       "is_aschenbrenner": false,
       "has_trump_signal": false,
       "signals": [
-        "Congressional buy: Harriet Hageman $1,001 (filed 2026-11-23, 15d ago)"
+        "Congressional buy: Harriet Hageman $1,001 (filed 2026-11-23, 16d ago)"
       ],
       "congress_entries": [
         {
@@ -2325,10 +2397,10 @@
           "amount_float": 1001.0,
           "traded": "2026-09-16",
           "filed": "2026-11-23",
-          "days_old": 15,
+          "days_old": 16,
           "is_vip": false,
           "is_aschenbrenner": false,
-          "excess_return": 14.066972761874283,
+          "excess_return": 14.640137745197983,
           "is_cluster": false,
           "cluster_count": 1
         }
@@ -2349,7 +2421,7 @@
       "is_aschenbrenner": false,
       "has_trump_signal": false,
       "signals": [
-        "Congressional buy: Harriet Hageman $1,001 (filed 2026-11-23, 15d ago)"
+        "Congressional buy: Harriet Hageman $1,001 (filed 2026-11-23, 16d ago)"
       ],
       "congress_entries": [
         {
@@ -2361,10 +2433,10 @@
           "amount_float": 1001.0,
           "traded": "2026-09-08",
           "filed": "2026-11-23",
-          "days_old": 15,
+          "days_old": 16,
           "is_vip": false,
           "is_aschenbrenner": false,
-          "excess_return": 6.749153516412055,
+          "excess_return": 7.461705003981359,
           "is_cluster": false,
           "cluster_count": 1
         }
@@ -2385,7 +2457,7 @@
       "is_aschenbrenner": false,
       "has_trump_signal": false,
       "signals": [
-        "Congressional buy: Ed Case $1,001 (filed 2026-11-21, 17d ago)"
+        "Congressional buy: Ed Case $1,001 (filed 2026-11-21, 18d ago)"
       ],
       "congress_entries": [
         {
@@ -2397,10 +2469,10 @@
           "amount_float": 1001.0,
           "traded": "2026-11-16",
           "filed": "2026-11-21",
-          "days_old": 17,
+          "days_old": 18,
           "is_vip": false,
           "is_aschenbrenner": false,
-          "excess_return": 1.6123390171128222,
+          "excess_return": 2.473895359675527,
           "is_cluster": false,
           "cluster_count": 1
         }
@@ -2421,7 +2493,7 @@
       "is_aschenbrenner": false,
       "has_trump_signal": false,
       "signals": [
-        "Congressional buy: Michael Rulli $1,001 (filed 2026-11-18, 20d ago)"
+        "Congressional buy: Michael Rulli $1,001 (filed 2026-11-18, 21d ago)"
       ],
       "congress_entries": [
         {
@@ -2433,10 +2505,10 @@
           "amount_float": 1001.0,
           "traded": "2026-11-04",
           "filed": "2026-11-18",
-          "days_old": 20,
+          "days_old": 21,
           "is_vip": false,
           "is_aschenbrenner": false,
-          "excess_return": -11.550004027910735,
+          "excess_return": -8.679899406082031,
           "is_cluster": false,
           "cluster_count": 1
         }
@@ -2457,7 +2529,7 @@
       "is_aschenbrenner": false,
       "has_trump_signal": false,
       "signals": [
-        "Congressional buy: John Boozman $1,001 (filed 2026-11-17, 21d ago)"
+        "Congressional buy: John Boozman $1,001 (filed 2026-11-17, 22d ago)"
       ],
       "congress_entries": [
         {
@@ -2469,10 +2541,10 @@
           "amount_float": 1001.0,
           "traded": "2026-10-21",
           "filed": "2026-11-17",
-          "days_old": 21,
+          "days_old": 22,
           "is_vip": false,
           "is_aschenbrenner": false,
-          "excess_return": 6.174979336171519,
+          "excess_return": 5.709893937004898,
           "is_cluster": false,
           "cluster_count": 1
         }
@@ -2493,7 +2565,7 @@
       "is_aschenbrenner": false,
       "has_trump_signal": false,
       "signals": [
-        "Congressional buy: John Boozman $1,001 (filed 2026-11-17, 21d ago)"
+        "Congressional buy: John Boozman $1,001 (filed 2026-11-17, 22d ago)"
       ],
       "congress_entries": [
         {
@@ -2505,10 +2577,10 @@
           "amount_float": 1001.0,
           "traded": "2026-10-21",
           "filed": "2026-11-17",
-          "days_old": 21,
+          "days_old": 22,
           "is_vip": false,
           "is_aschenbrenner": false,
-          "excess_return": 7.248902714087186,
+          "excess_return": 6.684619632249022,
           "is_cluster": false,
           "cluster_count": 1
         }
@@ -2529,7 +2601,7 @@
       "is_aschenbrenner": false,
       "has_trump_signal": false,
       "signals": [
-        "Congressional buy: Byron Donalds $1,001 (filed 2026-11-16, 22d ago)"
+        "Congressional buy: Byron Donalds $1,001 (filed 2026-11-16, 23d ago)"
       ],
       "congress_entries": [
         {
@@ -2541,10 +2613,10 @@
           "amount_float": 1001.0,
           "traded": "2026-10-02",
           "filed": "2026-11-16",
-          "days_old": 22,
+          "days_old": 23,
           "is_vip": false,
           "is_aschenbrenner": false,
-          "excess_return": -7.8909882232446416,
+          "excess_return": -5.799422886775547,
           "is_cluster": false,
           "cluster_count": 1
         }
@@ -2565,7 +2637,7 @@
       "is_aschenbrenner": false,
       "has_trump_signal": false,
       "signals": [
-        "Congressional buy: Jonathan Jackson $1,001 (filed 2026-11-13, 25d ago)"
+        "Congressional buy: Jonathan Jackson $1,001 (filed 2026-11-13, 26d ago)"
       ],
       "congress_entries": [
         {
@@ -2577,10 +2649,10 @@
           "amount_float": 1001.0,
           "traded": "2026-10-22",
           "filed": "2026-11-13",
-          "days_old": 25,
+          "days_old": 26,
           "is_vip": false,
           "is_aschenbrenner": false,
-          "excess_return": -26.632860879860875,
+          "excess_return": -21.533871595242083,
           "is_cluster": false,
           "cluster_count": 1
         }
@@ -2601,7 +2673,7 @@
       "is_aschenbrenner": false,
       "has_trump_signal": false,
       "signals": [
-        "Congressional buy: Jonathan Jackson $1,001 (filed 2026-11-13, 25d ago)"
+        "Congressional buy: Jonathan Jackson $1,001 (filed 2026-11-13, 26d ago)"
       ],
       "congress_entries": [
         {
@@ -2613,10 +2685,10 @@
           "amount_float": 1001.0,
           "traded": "2026-10-12",
           "filed": "2026-11-13",
-          "days_old": 25,
+          "days_old": 26,
           "is_vip": false,
           "is_aschenbrenner": false,
-          "excess_return": 20.699607673885396,
+          "excess_return": 22.020806153228442,
           "is_cluster": false,
           "cluster_count": 1
         }
@@ -2637,7 +2709,7 @@
       "is_aschenbrenner": false,
       "has_trump_signal": false,
       "signals": [
-        "Congressional buy: David J. Taylor $1,001 (filed 2026-11-12, 26d ago)"
+        "Congressional buy: David J. Taylor $1,001 (filed 2026-11-12, 27d ago)"
       ],
       "congress_entries": [
         {
@@ -2649,10 +2721,10 @@
           "amount_float": 1001.0,
           "traded": "2026-11-05",
           "filed": "2026-11-12",
-          "days_old": 26,
+          "days_old": 27,
           "is_vip": false,
           "is_aschenbrenner": false,
-          "excess_return": 8.05499410188873,
+          "excess_return": 8.235646702903587,
           "is_cluster": false,
           "cluster_count": 1
         }
@@ -2673,7 +2745,7 @@
       "is_aschenbrenner": false,
       "has_trump_signal": false,
       "signals": [
-        "Congressional buy: David J. Taylor $1,001 (filed 2026-11-12, 26d ago)"
+        "Congressional buy: David J. Taylor $1,001 (filed 2026-11-12, 27d ago)"
       ],
       "congress_entries": [
         {
@@ -2685,10 +2757,10 @@
           "amount_float": 1001.0,
           "traded": "2026-11-03",
           "filed": "2026-11-12",
-          "days_old": 26,
+          "days_old": 27,
           "is_vip": false,
           "is_aschenbrenner": false,
-          "excess_return": -11.789477521830284,
+          "excess_return": -12.01380810305049,
           "is_cluster": false,
           "cluster_count": 1
         }
@@ -2709,7 +2781,7 @@
       "is_aschenbrenner": false,
       "has_trump_signal": false,
       "signals": [
-        "Congressional buy: David J. Taylor $1,001 (filed 2026-11-12, 26d ago)"
+        "Congressional buy: David J. Taylor $1,001 (filed 2026-11-12, 27d ago)"
       ],
       "congress_entries": [
         {
@@ -2721,10 +2793,10 @@
           "amount_float": 1001.0,
           "traded": "2026-11-03",
           "filed": "2026-11-12",
-          "days_old": 26,
+          "days_old": 27,
           "is_vip": false,
           "is_aschenbrenner": false,
-          "excess_return": 18.41728479088701,
+          "excess_return": 17.063636705013938,
           "is_cluster": false,
           "cluster_count": 1
         }
@@ -2745,7 +2817,7 @@
       "is_aschenbrenner": false,
       "has_trump_signal": false,
       "signals": [
-        "Congressional buy: David J. Taylor $1,001 (filed 2026-11-12, 26d ago)"
+        "Congressional buy: David J. Taylor $1,001 (filed 2026-11-12, 27d ago)"
       ],
       "congress_entries": [
         {
@@ -2757,10 +2829,10 @@
           "amount_float": 1001.0,
           "traded": "2026-11-03",
           "filed": "2026-11-12",
-          "days_old": 26,
+          "days_old": 27,
           "is_vip": false,
           "is_aschenbrenner": false,
-          "excess_return": 11.852735853104953,
+          "excess_return": 11.000856997219092,
           "is_cluster": false,
           "cluster_count": 1
         }
@@ -2781,7 +2853,7 @@
       "is_aschenbrenner": false,
       "has_trump_signal": false,
       "signals": [
-        "Congressional buy: David J. Taylor $1,001 (filed 2026-11-12, 26d ago)"
+        "Congressional buy: David J. Taylor $1,001 (filed 2026-11-12, 27d ago)"
       ],
       "congress_entries": [
         {
@@ -2793,10 +2865,10 @@
           "amount_float": 1001.0,
           "traded": "2026-11-03",
           "filed": "2026-11-12",
-          "days_old": 26,
+          "days_old": 27,
           "is_vip": false,
           "is_aschenbrenner": false,
-          "excess_return": 7.176203249580567,
+          "excess_return": 5.602347049952888,
           "is_cluster": false,
           "cluster_count": 1
         }
@@ -2817,7 +2889,7 @@
       "is_aschenbrenner": false,
       "has_trump_signal": false,
       "signals": [
-        "Congressional buy: Lloyd Doggett $1,001 (filed 2026-11-11, 27d ago)"
+        "Congressional buy: Lloyd Doggett $1,001 (filed 2026-11-11, 28d ago)"
       ],
       "congress_entries": [
         {
@@ -2829,10 +2901,10 @@
           "amount_float": 1001.0,
           "traded": "2026-10-01",
           "filed": "2026-11-11",
-          "days_old": 27,
+          "days_old": 28,
           "is_vip": false,
           "is_aschenbrenner": false,
-          "excess_return": 17.51142898649442,
+          "excess_return": 17.91033784291611,
           "is_cluster": false,
           "cluster_count": 1
         }
@@ -2853,7 +2925,7 @@
       "is_aschenbrenner": false,
       "has_trump_signal": false,
       "signals": [
-        "Congressional buy: Gilbert Cisneros $1,001 (filed 2026-11-10, 28d ago)"
+        "Congressional buy: Gilbert Cisneros $1,001 (filed 2026-11-10, 29d ago)"
       ],
       "congress_entries": [
         {
@@ -2865,10 +2937,10 @@
           "amount_float": 1001.0,
           "traded": "2026-10-27",
           "filed": "2026-11-10",
-          "days_old": 28,
+          "days_old": 29,
           "is_vip": false,
           "is_aschenbrenner": false,
-          "excess_return": -7.650905926619038,
+          "excess_return": -8.022664015229351,
           "is_cluster": false,
           "cluster_count": 1
         }
@@ -2889,7 +2961,7 @@
       "is_aschenbrenner": false,
       "has_trump_signal": false,
       "signals": [
-        "Congressional buy: Gilbert Cisneros $1,001 (filed 2026-11-10, 28d ago)"
+        "Congressional buy: Gilbert Cisneros $1,001 (filed 2026-11-10, 29d ago)"
       ],
       "congress_entries": [
         {
@@ -2901,334 +2973,10 @@
           "amount_float": 1001.0,
           "traded": "2026-10-20",
           "filed": "2026-11-10",
-          "days_old": 28,
+          "days_old": 29,
           "is_vip": false,
           "is_aschenbrenner": false,
-          "excess_return": 0.4217050550679726,
-          "is_cluster": false,
-          "cluster_count": 1
-        }
-      ],
-      "trump_entries": [],
-      "contract_entries": [],
-      "lobbying_entries": [],
-      "dark_pool_entries": []
-    },
-    {
-      "ticker": "LITE",
-      "tier": 4,
-      "tier_label": "CONGRESSIONAL BUY",
-      "datasets": 1,
-      "quiver_score": 22,
-      "is_cluster": false,
-      "is_vip": false,
-      "is_aschenbrenner": false,
-      "has_trump_signal": false,
-      "signals": [
-        "Congressional buy: Gilbert Cisneros $1,001 (filed 2026-11-10, 28d ago)"
-      ],
-      "congress_entries": [
-        {
-          "ticker": "LITE",
-          "politician": "Gilbert Cisneros",
-          "chamber": "Representatives",
-          "party": "D",
-          "amount": "1001.0",
-          "amount_float": 1001.0,
-          "traded": "2026-10-20",
-          "filed": "2026-11-10",
-          "days_old": 28,
-          "is_vip": false,
-          "is_aschenbrenner": false,
-          "excess_return": -26.640588936853803,
-          "is_cluster": false,
-          "cluster_count": 1
-        }
-      ],
-      "trump_entries": [],
-      "contract_entries": [],
-      "lobbying_entries": [],
-      "dark_pool_entries": []
-    },
-    {
-      "ticker": "CMS",
-      "tier": 4,
-      "tier_label": "CONGRESSIONAL BUY",
-      "datasets": 1,
-      "quiver_score": 22,
-      "is_cluster": false,
-      "is_vip": false,
-      "is_aschenbrenner": false,
-      "has_trump_signal": false,
-      "signals": [
-        "Congressional buy: Gilbert Cisneros $1,001 (filed 2026-11-10, 28d ago)"
-      ],
-      "congress_entries": [
-        {
-          "ticker": "CMS",
-          "politician": "Gilbert Cisneros",
-          "chamber": "Representatives",
-          "party": "D",
-          "amount": "1001.0",
-          "amount_float": 1001.0,
-          "traded": "2026-10-20",
-          "filed": "2026-11-10",
-          "days_old": 28,
-          "is_vip": false,
-          "is_aschenbrenner": false,
-          "excess_return": 10.962580152184305,
-          "is_cluster": false,
-          "cluster_count": 1
-        }
-      ],
-      "trump_entries": [],
-      "contract_entries": [],
-      "lobbying_entries": [],
-      "dark_pool_entries": []
-    },
-    {
-      "ticker": "FOXA",
-      "tier": 4,
-      "tier_label": "CONGRESSIONAL BUY",
-      "datasets": 1,
-      "quiver_score": 22,
-      "is_cluster": false,
-      "is_vip": false,
-      "is_aschenbrenner": false,
-      "has_trump_signal": false,
-      "signals": [
-        "Congressional buy: Gilbert Cisneros $1,001 (filed 2026-11-10, 28d ago)"
-      ],
-      "congress_entries": [
-        {
-          "ticker": "FOXA",
-          "politician": "Gilbert Cisneros",
-          "chamber": "Representatives",
-          "party": "D",
-          "amount": "1001.0",
-          "amount_float": 1001.0,
-          "traded": "2026-10-20",
-          "filed": "2026-11-10",
-          "days_old": 28,
-          "is_vip": false,
-          "is_aschenbrenner": false,
-          "excess_return": 10.391611551748888,
-          "is_cluster": false,
-          "cluster_count": 1
-        }
-      ],
-      "trump_entries": [],
-      "contract_entries": [],
-      "lobbying_entries": [],
-      "dark_pool_entries": []
-    },
-    {
-      "ticker": "WFC",
-      "tier": 4,
-      "tier_label": "CONGRESSIONAL BUY",
-      "datasets": 1,
-      "quiver_score": 22,
-      "is_cluster": false,
-      "is_vip": false,
-      "is_aschenbrenner": false,
-      "has_trump_signal": false,
-      "signals": [
-        "Congressional buy: Gilbert Cisneros $1,001 (filed 2026-11-10, 28d ago)"
-      ],
-      "congress_entries": [
-        {
-          "ticker": "WFC",
-          "politician": "Gilbert Cisneros",
-          "chamber": "Representatives",
-          "party": "D",
-          "amount": "1001.0",
-          "amount_float": 1001.0,
-          "traded": "2026-10-20",
-          "filed": "2026-11-10",
-          "days_old": 28,
-          "is_vip": false,
-          "is_aschenbrenner": false,
-          "excess_return": 3.353626295548133,
-          "is_cluster": false,
-          "cluster_count": 1
-        }
-      ],
-      "trump_entries": [],
-      "contract_entries": [],
-      "lobbying_entries": [],
-      "dark_pool_entries": []
-    },
-    {
-      "ticker": "CMCSA",
-      "tier": 4,
-      "tier_label": "CONGRESSIONAL BUY",
-      "datasets": 1,
-      "quiver_score": 22,
-      "is_cluster": false,
-      "is_vip": false,
-      "is_aschenbrenner": false,
-      "has_trump_signal": false,
-      "signals": [
-        "Congressional buy: Gilbert Cisneros $1,001 (filed 2026-11-10, 28d ago)"
-      ],
-      "congress_entries": [
-        {
-          "ticker": "CMCSA",
-          "politician": "Gilbert Cisneros",
-          "chamber": "Representatives",
-          "party": "D",
-          "amount": "1001.0",
-          "amount_float": 1001.0,
-          "traded": "2026-10-20",
-          "filed": "2026-11-10",
-          "days_old": 28,
-          "is_vip": false,
-          "is_aschenbrenner": false,
-          "excess_return": 18.734868433707618,
-          "is_cluster": false,
-          "cluster_count": 1
-        }
-      ],
-      "trump_entries": [],
-      "contract_entries": [],
-      "lobbying_entries": [],
-      "dark_pool_entries": []
-    },
-    {
-      "ticker": "MRNA",
-      "tier": 4,
-      "tier_label": "CONGRESSIONAL BUY",
-      "datasets": 1,
-      "quiver_score": 22,
-      "is_cluster": false,
-      "is_vip": false,
-      "is_aschenbrenner": false,
-      "has_trump_signal": false,
-      "signals": [
-        "Congressional buy: Gilbert Cisneros $1,001 (filed 2026-11-10, 28d ago)"
-      ],
-      "congress_entries": [
-        {
-          "ticker": "MRNA",
-          "politician": "Gilbert Cisneros",
-          "chamber": "Representatives",
-          "party": "D",
-          "amount": "1001.0",
-          "amount_float": 1001.0,
-          "traded": "2026-10-20",
-          "filed": "2026-11-10",
-          "days_old": 28,
-          "is_vip": false,
-          "is_aschenbrenner": false,
-          "excess_return": 12.949949242015327,
-          "is_cluster": false,
-          "cluster_count": 1
-        }
-      ],
-      "trump_entries": [],
-      "contract_entries": [],
-      "lobbying_entries": [],
-      "dark_pool_entries": []
-    },
-    {
-      "ticker": "EIX",
-      "tier": 4,
-      "tier_label": "CONGRESSIONAL BUY",
-      "datasets": 1,
-      "quiver_score": 22,
-      "is_cluster": false,
-      "is_vip": false,
-      "is_aschenbrenner": false,
-      "has_trump_signal": false,
-      "signals": [
-        "Congressional buy: Gilbert Cisneros $1,001 (filed 2026-11-10, 28d ago)"
-      ],
-      "congress_entries": [
-        {
-          "ticker": "EIX",
-          "politician": "Gilbert Cisneros",
-          "chamber": "Representatives",
-          "party": "D",
-          "amount": "1001.0",
-          "amount_float": 1001.0,
-          "traded": "2026-10-20",
-          "filed": "2026-11-10",
-          "days_old": 28,
-          "is_vip": false,
-          "is_aschenbrenner": false,
-          "excess_return": 19.214452943586803,
-          "is_cluster": false,
-          "cluster_count": 1
-        }
-      ],
-      "trump_entries": [],
-      "contract_entries": [],
-      "lobbying_entries": [],
-      "dark_pool_entries": []
-    },
-    {
-      "ticker": "CF",
-      "tier": 4,
-      "tier_label": "CONGRESSIONAL BUY",
-      "datasets": 1,
-      "quiver_score": 22,
-      "is_cluster": false,
-      "is_vip": false,
-      "is_aschenbrenner": false,
-      "has_trump_signal": false,
-      "signals": [
-        "Congressional buy: Gilbert Cisneros $1,001 (filed 2026-11-10, 28d ago)"
-      ],
-      "congress_entries": [
-        {
-          "ticker": "CF",
-          "politician": "Gilbert Cisneros",
-          "chamber": "Representatives",
-          "party": "D",
-          "amount": "1001.0",
-          "amount_float": 1001.0,
-          "traded": "2026-10-20",
-          "filed": "2026-11-10",
-          "days_old": 28,
-          "is_vip": false,
-          "is_aschenbrenner": false,
-          "excess_return": 6.0683537628505935,
-          "is_cluster": false,
-          "cluster_count": 1
-        }
-      ],
-      "trump_entries": [],
-      "contract_entries": [],
-      "lobbying_entries": [],
-      "dark_pool_entries": []
-    },
-    {
-      "ticker": "LNT",
-      "tier": 4,
-      "tier_label": "CONGRESSIONAL BUY",
-      "datasets": 1,
-      "quiver_score": 22,
-      "is_cluster": false,
-      "is_vip": false,
-      "is_aschenbrenner": false,
-      "has_trump_signal": false,
-      "signals": [
-        "Congressional buy: Gilbert Cisneros $1,001 (filed 2026-11-10, 28d ago)"
-      ],
-      "congress_entries": [
-        {
-          "ticker": "LNT",
-          "politician": "Gilbert Cisneros",
-          "chamber": "Representatives",
-          "party": "D",
-          "amount": "1001.0",
-          "amount_float": 1001.0,
-          "traded": "2026-10-20",
-          "filed": "2026-11-10",
-          "days_old": 28,
-          "is_vip": false,
-          "is_aschenbrenner": false,
-          "excess_return": 13.536368213729745,
+          "excess_return": 2.256102960710806,
           "is_cluster": false,
           "cluster_count": 1
         }
@@ -3249,7 +2997,7 @@
       "is_aschenbrenner": false,
       "has_trump_signal": false,
       "signals": [
-        "Congressional buy: Gilbert Cisneros $1,001 (filed 2026-11-10, 28d ago)"
+        "Congressional buy: Gilbert Cisneros $1,001 (filed 2026-11-10, 29d ago)"
       ],
       "congress_entries": [
         {
@@ -3261,10 +3009,10 @@
           "amount_float": 1001.0,
           "traded": "2026-10-20",
           "filed": "2026-11-10",
-          "days_old": 28,
+          "days_old": 29,
           "is_vip": false,
           "is_aschenbrenner": false,
-          "excess_return": -4.057129502650845,
+          "excess_return": -2.3699635959770458,
           "is_cluster": false,
           "cluster_count": 1
         }
@@ -3275,7 +3023,7 @@
       "dark_pool_entries": []
     },
     {
-      "ticker": "FIS",
+      "ticker": "EIX",
       "tier": 4,
       "tier_label": "CONGRESSIONAL BUY",
       "datasets": 1,
@@ -3285,11 +3033,11 @@
       "is_aschenbrenner": false,
       "has_trump_signal": false,
       "signals": [
-        "Congressional buy: Gilbert Cisneros $1,001 (filed 2026-11-10, 28d ago)"
+        "Congressional buy: Gilbert Cisneros $1,001 (filed 2026-11-10, 29d ago)"
       ],
       "congress_entries": [
         {
-          "ticker": "FIS",
+          "ticker": "EIX",
           "politician": "Gilbert Cisneros",
           "chamber": "Representatives",
           "party": "D",
@@ -3297,10 +3045,46 @@
           "amount_float": 1001.0,
           "traded": "2026-10-20",
           "filed": "2026-11-10",
-          "days_old": 28,
+          "days_old": 29,
           "is_vip": false,
           "is_aschenbrenner": false,
-          "excess_return": -23.02164060634616,
+          "excess_return": 18.03076149599188,
+          "is_cluster": false,
+          "cluster_count": 1
+        }
+      ],
+      "trump_entries": [],
+      "contract_entries": [],
+      "lobbying_entries": [],
+      "dark_pool_entries": []
+    },
+    {
+      "ticker": "MRNA",
+      "tier": 4,
+      "tier_label": "CONGRESSIONAL BUY",
+      "datasets": 1,
+      "quiver_score": 22,
+      "is_cluster": false,
+      "is_vip": false,
+      "is_aschenbrenner": false,
+      "has_trump_signal": false,
+      "signals": [
+        "Congressional buy: Gilbert Cisneros $1,001 (filed 2026-11-10, 29d ago)"
+      ],
+      "congress_entries": [
+        {
+          "ticker": "MRNA",
+          "politician": "Gilbert Cisneros",
+          "chamber": "Representatives",
+          "party": "D",
+          "amount": "1001.0",
+          "amount_float": 1001.0,
+          "traded": "2026-10-20",
+          "filed": "2026-11-10",
+          "days_old": 29,
+          "is_vip": false,
+          "is_aschenbrenner": false,
+          "excess_return": 11.82053779524819,
           "is_cluster": false,
           "cluster_count": 1
         }
@@ -3321,7 +3105,7 @@
       "is_aschenbrenner": false,
       "has_trump_signal": false,
       "signals": [
-        "Congressional buy: Gilbert Cisneros $1,001 (filed 2026-11-10, 28d ago)"
+        "Congressional buy: Gilbert Cisneros $1,001 (filed 2026-11-10, 29d ago)"
       ],
       "congress_entries": [
         {
@@ -3333,10 +3117,298 @@
           "amount_float": 1001.0,
           "traded": "2026-10-20",
           "filed": "2026-11-10",
-          "days_old": 28,
+          "days_old": 29,
           "is_vip": false,
           "is_aschenbrenner": false,
-          "excess_return": 9.895385904612077,
+          "excess_return": 15.441802425659317,
+          "is_cluster": false,
+          "cluster_count": 1
+        }
+      ],
+      "trump_entries": [],
+      "contract_entries": [],
+      "lobbying_entries": [],
+      "dark_pool_entries": []
+    },
+    {
+      "ticker": "FOXA",
+      "tier": 4,
+      "tier_label": "CONGRESSIONAL BUY",
+      "datasets": 1,
+      "quiver_score": 22,
+      "is_cluster": false,
+      "is_vip": false,
+      "is_aschenbrenner": false,
+      "has_trump_signal": false,
+      "signals": [
+        "Congressional buy: Gilbert Cisneros $1,001 (filed 2026-11-10, 29d ago)"
+      ],
+      "congress_entries": [
+        {
+          "ticker": "FOXA",
+          "politician": "Gilbert Cisneros",
+          "chamber": "Representatives",
+          "party": "D",
+          "amount": "1001.0",
+          "amount_float": 1001.0,
+          "traded": "2026-10-20",
+          "filed": "2026-11-10",
+          "days_old": 29,
+          "is_vip": false,
+          "is_aschenbrenner": false,
+          "excess_return": 11.804399057344849,
+          "is_cluster": false,
+          "cluster_count": 1
+        }
+      ],
+      "trump_entries": [],
+      "contract_entries": [],
+      "lobbying_entries": [],
+      "dark_pool_entries": []
+    },
+    {
+      "ticker": "LITE",
+      "tier": 4,
+      "tier_label": "CONGRESSIONAL BUY",
+      "datasets": 1,
+      "quiver_score": 22,
+      "is_cluster": false,
+      "is_vip": false,
+      "is_aschenbrenner": false,
+      "has_trump_signal": false,
+      "signals": [
+        "Congressional buy: Gilbert Cisneros $1,001 (filed 2026-11-10, 29d ago)"
+      ],
+      "congress_entries": [
+        {
+          "ticker": "LITE",
+          "politician": "Gilbert Cisneros",
+          "chamber": "Representatives",
+          "party": "D",
+          "amount": "1001.0",
+          "amount_float": 1001.0,
+          "traded": "2026-10-20",
+          "filed": "2026-11-10",
+          "days_old": 29,
+          "is_vip": false,
+          "is_aschenbrenner": false,
+          "excess_return": -26.464237516869098,
+          "is_cluster": false,
+          "cluster_count": 1
+        }
+      ],
+      "trump_entries": [],
+      "contract_entries": [],
+      "lobbying_entries": [],
+      "dark_pool_entries": []
+    },
+    {
+      "ticker": "CF",
+      "tier": 4,
+      "tier_label": "CONGRESSIONAL BUY",
+      "datasets": 1,
+      "quiver_score": 22,
+      "is_cluster": false,
+      "is_vip": false,
+      "is_aschenbrenner": false,
+      "has_trump_signal": false,
+      "signals": [
+        "Congressional buy: Gilbert Cisneros $1,001 (filed 2026-11-10, 29d ago)"
+      ],
+      "congress_entries": [
+        {
+          "ticker": "CF",
+          "politician": "Gilbert Cisneros",
+          "chamber": "Representatives",
+          "party": "D",
+          "amount": "1001.0",
+          "amount_float": 1001.0,
+          "traded": "2026-10-20",
+          "filed": "2026-11-10",
+          "days_old": 29,
+          "is_vip": false,
+          "is_aschenbrenner": false,
+          "excess_return": 4.644726800465919,
+          "is_cluster": false,
+          "cluster_count": 1
+        }
+      ],
+      "trump_entries": [],
+      "contract_entries": [],
+      "lobbying_entries": [],
+      "dark_pool_entries": []
+    },
+    {
+      "ticker": "LNT",
+      "tier": 4,
+      "tier_label": "CONGRESSIONAL BUY",
+      "datasets": 1,
+      "quiver_score": 22,
+      "is_cluster": false,
+      "is_vip": false,
+      "is_aschenbrenner": false,
+      "has_trump_signal": false,
+      "signals": [
+        "Congressional buy: Gilbert Cisneros $1,001 (filed 2026-11-10, 29d ago)"
+      ],
+      "congress_entries": [
+        {
+          "ticker": "LNT",
+          "politician": "Gilbert Cisneros",
+          "chamber": "Representatives",
+          "party": "D",
+          "amount": "1001.0",
+          "amount_float": 1001.0,
+          "traded": "2026-10-20",
+          "filed": "2026-11-10",
+          "days_old": 29,
+          "is_vip": false,
+          "is_aschenbrenner": false,
+          "excess_return": 11.941517041468472,
+          "is_cluster": false,
+          "cluster_count": 1
+        }
+      ],
+      "trump_entries": [],
+      "contract_entries": [],
+      "lobbying_entries": [],
+      "dark_pool_entries": []
+    },
+    {
+      "ticker": "CMS",
+      "tier": 4,
+      "tier_label": "CONGRESSIONAL BUY",
+      "datasets": 1,
+      "quiver_score": 22,
+      "is_cluster": false,
+      "is_vip": false,
+      "is_aschenbrenner": false,
+      "has_trump_signal": false,
+      "signals": [
+        "Congressional buy: Gilbert Cisneros $1,001 (filed 2026-11-10, 29d ago)"
+      ],
+      "congress_entries": [
+        {
+          "ticker": "CMS",
+          "politician": "Gilbert Cisneros",
+          "chamber": "Representatives",
+          "party": "D",
+          "amount": "1001.0",
+          "amount_float": 1001.0,
+          "traded": "2026-10-20",
+          "filed": "2026-11-10",
+          "days_old": 29,
+          "is_vip": false,
+          "is_aschenbrenner": false,
+          "excess_return": 9.136448253050029,
+          "is_cluster": false,
+          "cluster_count": 1
+        }
+      ],
+      "trump_entries": [],
+      "contract_entries": [],
+      "lobbying_entries": [],
+      "dark_pool_entries": []
+    },
+    {
+      "ticker": "WFC",
+      "tier": 4,
+      "tier_label": "CONGRESSIONAL BUY",
+      "datasets": 1,
+      "quiver_score": 22,
+      "is_cluster": false,
+      "is_vip": false,
+      "is_aschenbrenner": false,
+      "has_trump_signal": false,
+      "signals": [
+        "Congressional buy: Gilbert Cisneros $1,001 (filed 2026-11-10, 29d ago)"
+      ],
+      "congress_entries": [
+        {
+          "ticker": "WFC",
+          "politician": "Gilbert Cisneros",
+          "chamber": "Representatives",
+          "party": "D",
+          "amount": "1001.0",
+          "amount_float": 1001.0,
+          "traded": "2026-10-20",
+          "filed": "2026-11-10",
+          "days_old": 29,
+          "is_vip": false,
+          "is_aschenbrenner": false,
+          "excess_return": 2.3831476501472633,
+          "is_cluster": false,
+          "cluster_count": 1
+        }
+      ],
+      "trump_entries": [],
+      "contract_entries": [],
+      "lobbying_entries": [],
+      "dark_pool_entries": []
+    },
+    {
+      "ticker": "CMCSA",
+      "tier": 4,
+      "tier_label": "CONGRESSIONAL BUY",
+      "datasets": 1,
+      "quiver_score": 22,
+      "is_cluster": false,
+      "is_vip": false,
+      "is_aschenbrenner": false,
+      "has_trump_signal": false,
+      "signals": [
+        "Congressional buy: Gilbert Cisneros $1,001 (filed 2026-11-10, 29d ago)"
+      ],
+      "congress_entries": [
+        {
+          "ticker": "CMCSA",
+          "politician": "Gilbert Cisneros",
+          "chamber": "Representatives",
+          "party": "D",
+          "amount": "1001.0",
+          "amount_float": 1001.0,
+          "traded": "2026-10-20",
+          "filed": "2026-11-10",
+          "days_old": 29,
+          "is_vip": false,
+          "is_aschenbrenner": false,
+          "excess_return": 27.927219659165797,
+          "is_cluster": false,
+          "cluster_count": 1
+        }
+      ],
+      "trump_entries": [],
+      "contract_entries": [],
+      "lobbying_entries": [],
+      "dark_pool_entries": []
+    },
+    {
+      "ticker": "FIS",
+      "tier": 4,
+      "tier_label": "CONGRESSIONAL BUY",
+      "datasets": 1,
+      "quiver_score": 22,
+      "is_cluster": false,
+      "is_vip": false,
+      "is_aschenbrenner": false,
+      "has_trump_signal": false,
+      "signals": [
+        "Congressional buy: Gilbert Cisneros $1,001 (filed 2026-11-10, 29d ago)"
+      ],
+      "congress_entries": [
+        {
+          "ticker": "FIS",
+          "politician": "Gilbert Cisneros",
+          "chamber": "Representatives",
+          "party": "D",
+          "amount": "1001.0",
+          "amount_float": 1001.0,
+          "traded": "2026-10-20",
+          "filed": "2026-11-10",
+          "days_old": 29,
+          "is_vip": false,
+          "is_aschenbrenner": false,
+          "excess_return": -25.064218327867433,
           "is_cluster": false,
           "cluster_count": 1
         }
@@ -3357,7 +3429,7 @@
       "is_aschenbrenner": false,
       "has_trump_signal": false,
       "signals": [
-        "Congressional buy: Gilbert Cisneros $1,001 (filed 2026-11-10, 28d ago)"
+        "Congressional buy: Gilbert Cisneros $1,001 (filed 2026-11-10, 29d ago)"
       ],
       "congress_entries": [
         {
@@ -3369,10 +3441,10 @@
           "amount_float": 1001.0,
           "traded": "2026-10-16",
           "filed": "2026-11-10",
-          "days_old": 28,
+          "days_old": 29,
           "is_vip": false,
           "is_aschenbrenner": false,
-          "excess_return": 18.903533579587442,
+          "excess_return": 18.287347143646304,
           "is_cluster": false,
           "cluster_count": 1
         }
@@ -3393,7 +3465,7 @@
       "is_aschenbrenner": false,
       "has_trump_signal": false,
       "signals": [
-        "Congressional buy: Gilbert Cisneros $50,001 (filed 2026-11-10, 28d ago)"
+        "Congressional buy: Gilbert Cisneros $50,001 (filed 2026-11-10, 29d ago)"
       ],
       "congress_entries": [
         {
@@ -3405,10 +3477,10 @@
           "amount_float": 50001.0,
           "traded": "2026-10-15",
           "filed": "2026-11-10",
-          "days_old": 28,
+          "days_old": 29,
           "is_vip": false,
           "is_aschenbrenner": false,
-          "excess_return": 40.00036715403278,
+          "excess_return": 40.75411570936147,
           "is_cluster": false,
           "cluster_count": 1
         }
@@ -3429,7 +3501,7 @@
       "is_aschenbrenner": false,
       "has_trump_signal": false,
       "signals": [
-        "Congressional buy: Gilbert Cisneros $1,001 (filed 2026-11-10, 28d ago)"
+        "Congressional buy: Gilbert Cisneros $1,001 (filed 2026-11-10, 29d ago)"
       ],
       "congress_entries": [
         {
@@ -3441,46 +3513,10 @@
           "amount_float": 1001.0,
           "traded": "2026-10-14",
           "filed": "2026-11-10",
-          "days_old": 28,
+          "days_old": 29,
           "is_vip": false,
           "is_aschenbrenner": false,
-          "excess_return": 18.663445496159788,
-          "is_cluster": false,
-          "cluster_count": 1
-        }
-      ],
-      "trump_entries": [],
-      "contract_entries": [],
-      "lobbying_entries": [],
-      "dark_pool_entries": []
-    },
-    {
-      "ticker": "ON",
-      "tier": 4,
-      "tier_label": "CONGRESSIONAL BUY",
-      "datasets": 1,
-      "quiver_score": 22,
-      "is_cluster": false,
-      "is_vip": false,
-      "is_aschenbrenner": false,
-      "has_trump_signal": false,
-      "signals": [
-        "Congressional buy: Gilbert Cisneros $1,001 (filed 2026-11-10, 28d ago)"
-      ],
-      "congress_entries": [
-        {
-          "ticker": "ON",
-          "politician": "Gilbert Cisneros",
-          "chamber": "Representatives",
-          "party": "D",
-          "amount": "1001.0",
-          "amount_float": 1001.0,
-          "traded": "2026-10-14",
-          "filed": "2026-11-10",
-          "days_old": 28,
-          "is_vip": false,
-          "is_aschenbrenner": false,
-          "excess_return": -6.544755879912505,
+          "excess_return": 16.183088370855504,
           "is_cluster": false,
           "cluster_count": 1
         }
@@ -3501,7 +3537,7 @@
       "is_aschenbrenner": false,
       "has_trump_signal": false,
       "signals": [
-        "Congressional buy: Gilbert Cisneros $1,001 (filed 2026-11-10, 28d ago)"
+        "Congressional buy: Gilbert Cisneros $1,001 (filed 2026-11-10, 29d ago)"
       ],
       "congress_entries": [
         {
@@ -3513,10 +3549,10 @@
           "amount_float": 1001.0,
           "traded": "2026-10-14",
           "filed": "2026-11-10",
-          "days_old": 28,
+          "days_old": 29,
           "is_vip": false,
           "is_aschenbrenner": false,
-          "excess_return": 54.524774228388175,
+          "excess_return": 54.60819044427278,
           "is_cluster": false,
           "cluster_count": 1
         }
@@ -3537,7 +3573,7 @@
       "is_aschenbrenner": false,
       "has_trump_signal": false,
       "signals": [
-        "Congressional buy: Gilbert Cisneros $1,001 (filed 2026-11-10, 28d ago)"
+        "Congressional buy: Gilbert Cisneros $1,001 (filed 2026-11-10, 29d ago)"
       ],
       "congress_entries": [
         {
@@ -3549,10 +3585,10 @@
           "amount_float": 1001.0,
           "traded": "2026-10-14",
           "filed": "2026-11-10",
-          "days_old": 28,
+          "days_old": 29,
           "is_vip": false,
           "is_aschenbrenner": false,
-          "excess_return": 18.85069401214901,
+          "excess_return": 15.0934892485834,
           "is_cluster": false,
           "cluster_count": 1
         }
@@ -3563,7 +3599,7 @@
       "dark_pool_entries": []
     },
     {
-      "ticker": "BNS",
+      "ticker": "ON",
       "tier": 4,
       "tier_label": "CONGRESSIONAL BUY",
       "datasets": 1,
@@ -3573,22 +3609,22 @@
       "is_aschenbrenner": false,
       "has_trump_signal": false,
       "signals": [
-        "Congressional buy: Gilbert Cisneros $1,001 (filed 2026-11-10, 28d ago)"
+        "Congressional buy: Gilbert Cisneros $1,001 (filed 2026-11-10, 29d ago)"
       ],
       "congress_entries": [
         {
-          "ticker": "BNS",
+          "ticker": "ON",
           "politician": "Gilbert Cisneros",
           "chamber": "Representatives",
           "party": "D",
           "amount": "1001.0",
           "amount_float": 1001.0,
-          "traded": "2026-10-09",
+          "traded": "2026-10-14",
           "filed": "2026-11-10",
-          "days_old": 28,
+          "days_old": 29,
           "is_vip": false,
           "is_aschenbrenner": false,
-          "excess_return": 1.1576557757259334,
+          "excess_return": -9.312014501444413,
           "is_cluster": false,
           "cluster_count": 1
         }
@@ -3609,7 +3645,7 @@
       "is_aschenbrenner": false,
       "has_trump_signal": false,
       "signals": [
-        "Congressional buy: Gilbert Cisneros $1,001 (filed 2026-11-10, 28d ago)"
+        "Congressional buy: Gilbert Cisneros $1,001 (filed 2026-11-10, 29d ago)"
       ],
       "congress_entries": [
         {
@@ -3621,10 +3657,46 @@
           "amount_float": 1001.0,
           "traded": "2026-10-09",
           "filed": "2026-11-10",
-          "days_old": 28,
+          "days_old": 29,
           "is_vip": false,
           "is_aschenbrenner": false,
-          "excess_return": -2.1071106054676614,
+          "excess_return": -1.1307054933176053,
+          "is_cluster": false,
+          "cluster_count": 1
+        }
+      ],
+      "trump_entries": [],
+      "contract_entries": [],
+      "lobbying_entries": [],
+      "dark_pool_entries": []
+    },
+    {
+      "ticker": "BNS",
+      "tier": 4,
+      "tier_label": "CONGRESSIONAL BUY",
+      "datasets": 1,
+      "quiver_score": 22,
+      "is_cluster": false,
+      "is_vip": false,
+      "is_aschenbrenner": false,
+      "has_trump_signal": false,
+      "signals": [
+        "Congressional buy: Gilbert Cisneros $1,001 (filed 2026-11-10, 29d ago)"
+      ],
+      "congress_entries": [
+        {
+          "ticker": "BNS",
+          "politician": "Gilbert Cisneros",
+          "chamber": "Representatives",
+          "party": "D",
+          "amount": "1001.0",
+          "amount_float": 1001.0,
+          "traded": "2026-10-09",
+          "filed": "2026-11-10",
+          "days_old": 29,
+          "is_vip": false,
+          "is_aschenbrenner": false,
+          "excess_return": 1.4520855635529317,
           "is_cluster": false,
           "cluster_count": 1
         }
@@ -3645,7 +3717,7 @@
       "is_aschenbrenner": false,
       "has_trump_signal": false,
       "signals": [
-        "Congressional buy: Gilbert Cisneros $1,001 (filed 2026-11-10, 28d ago)"
+        "Congressional buy: Gilbert Cisneros $1,001 (filed 2026-11-10, 29d ago)"
       ],
       "congress_entries": [
         {
@@ -3657,10 +3729,10 @@
           "amount_float": 1001.0,
           "traded": "2026-10-08",
           "filed": "2026-11-10",
-          "days_old": 28,
+          "days_old": 29,
           "is_vip": false,
           "is_aschenbrenner": false,
-          "excess_return": -30.909793042097913,
+          "excess_return": -30.714153101659385,
           "is_cluster": false,
           "cluster_count": 1
         }
@@ -3777,14 +3849,14 @@
     }
   ],
   "summary": {
-    "total_tickers_flagged": 52,
+    "total_tickers_flagged": 53,
     "top_signals": 0,
     "double_signals": 0,
     "clusters": 2,
     "vip_buys": 0,
     "trump_signals": 0,
     "exit_signals": 0,
-    "congressional_buys": 54,
+    "congressional_buys": 55,
     "trump_trades": 0,
     "contracts": 1,
     "lobbying": 3,
