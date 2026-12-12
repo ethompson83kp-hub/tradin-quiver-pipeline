@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-11",
-  "generated_at": "2026-12-11T11:48:03.821137+00:00",
+  "generated": "2026-12-12",
+  "generated_at": "2026-12-12T11:59:21.532356+00:00",
   "open_positions_watched": [],
   "exit_signals": [],
   "top_signals": [],
@@ -17,8 +17,8 @@
       "is_aschenbrenner": false,
       "has_trump_signal": false,
       "signals": [
-        "Congressional buy: Maria Elvira Salazar $1,001 (filed 2026-12-08, 3d ago)",
-        "Congressional buy: Maria Elvira Salazar $1,001 (filed 2026-12-08, 3d ago)"
+        "Congressional buy: Maria Elvira Salazar $1,001 (filed 2026-12-08, 4d ago)",
+        "Congressional buy: Maria Elvira Salazar $1,001 (filed 2026-12-08, 4d ago)"
       ],
       "congress_entries": [
         {
@@ -30,10 +30,10 @@
           "amount_float": 1001.0,
           "traded": "2026-11-30",
           "filed": "2026-12-08",
-          "days_old": 3,
+          "days_old": 4,
           "is_vip": false,
           "is_aschenbrenner": false,
-          "excess_return": 4.315604928547767,
+          "excess_return": 12.13186000403562,
           "is_cluster": true,
           "cluster_count": 2
         },
@@ -46,63 +46,10 @@
           "amount_float": 1001.0,
           "traded": "2026-11-05",
           "filed": "2026-12-08",
-          "days_old": 3,
+          "days_old": 4,
           "is_vip": false,
           "is_aschenbrenner": false,
-          "excess_return": 9.313270462926134,
-          "is_cluster": true,
-          "cluster_count": 2
-        }
-      ],
-      "trump_entries": [],
-      "contract_entries": [],
-      "lobbying_entries": [],
-      "dark_pool_entries": []
-    },
-    {
-      "ticker": "NVDA",
-      "tier": 3,
-      "tier_label": "CONGRESSIONAL CLUSTER",
-      "datasets": 1,
-      "quiver_score": 30,
-      "is_cluster": true,
-      "is_vip": false,
-      "is_aschenbrenner": false,
-      "has_trump_signal": false,
-      "signals": [
-        "Congressional buy: Maria Elvira Salazar $1,001 (filed 2026-12-08, 3d ago)",
-        "Congressional buy: Maria Elvira Salazar $1,001 (filed 2026-12-08, 3d ago)"
-      ],
-      "congress_entries": [
-        {
-          "ticker": "NVDA",
-          "politician": "Maria Elvira Salazar",
-          "chamber": "Representatives",
-          "party": "R",
-          "amount": "1001.0",
-          "amount_float": 1001.0,
-          "traded": "2026-11-30",
-          "filed": "2026-12-08",
-          "days_old": 3,
-          "is_vip": false,
-          "is_aschenbrenner": false,
-          "excess_return": -12.551693442615186,
-          "is_cluster": true,
-          "cluster_count": 2
-        },
-        {
-          "ticker": "NVDA",
-          "politician": "Maria Elvira Salazar",
-          "chamber": "Representatives",
-          "party": "R",
-          "amount": "1001.0",
-          "amount_float": 1001.0,
-          "traded": "2026-11-10",
-          "filed": "2026-12-08",
-          "days_old": 3,
-          "is_vip": false,
-          "is_aschenbrenner": false,
-          "excess_return": -18.499787569143066,
+          "excess_return": 17.384382721515987,
           "is_cluster": true,
           "cluster_count": 2
         }
@@ -123,8 +70,8 @@
       "is_aschenbrenner": false,
       "has_trump_signal": false,
       "signals": [
-        "Congressional buy: John J Mr Mcguire Iii $1,001 (filed 2026-12-08, 3d ago)",
-        "Congressional buy: Maria Elvira Salazar $1,001 (filed 2026-12-08, 3d ago)"
+        "Congressional buy: John J Mr Mcguire Iii $1,001 (filed 2026-12-08, 4d ago)",
+        "Congressional buy: Maria Elvira Salazar $1,001 (filed 2026-12-08, 4d ago)"
       ],
       "congress_entries": [
         {
@@ -136,10 +83,10 @@
           "amount_float": 1001.0,
           "traded": "2026-11-20",
           "filed": "2026-12-08",
-          "days_old": 3,
+          "days_old": 4,
           "is_vip": false,
           "is_aschenbrenner": false,
-          "excess_return": -0.7461842923447652,
+          "excess_return": 0.22850879698561322,
           "is_cluster": true,
           "cluster_count": 2
         },
@@ -152,10 +99,10 @@
           "amount_float": 1001.0,
           "traded": "2026-11-05",
           "filed": "2026-12-08",
-          "days_old": 3,
+          "days_old": 4,
           "is_vip": false,
           "is_aschenbrenner": false,
-          "excess_return": -0.12675968932739257,
+          "excess_return": 0.7842212006232856,
           "is_cluster": true,
           "cluster_count": 2
         }
@@ -168,6 +115,42 @@
   ],
   "vip_congressional": [
     {
+      "ticker": "JPM",
+      "tier": 4,
+      "tier_label": "CONGRESSIONAL BUY",
+      "datasets": 1,
+      "quiver_score": 25,
+      "is_cluster": false,
+      "is_vip": false,
+      "is_aschenbrenner": false,
+      "has_trump_signal": false,
+      "signals": [
+        "Congressional buy: David J. Taylor $1,001 (filed 2026-12-10, 2d ago)"
+      ],
+      "congress_entries": [
+        {
+          "ticker": "JPM",
+          "politician": "David J. Taylor",
+          "chamber": "Representatives",
+          "party": "R",
+          "amount": "1001.0",
+          "amount_float": 1001.0,
+          "traded": "2026-12-09",
+          "filed": "2026-12-10",
+          "days_old": 2,
+          "is_vip": false,
+          "is_aschenbrenner": false,
+          "excess_return": -0.4810645629498995,
+          "is_cluster": false,
+          "cluster_count": 1
+        }
+      ],
+      "trump_entries": [],
+      "contract_entries": [],
+      "lobbying_entries": [],
+      "dark_pool_entries": []
+    },
+    {
       "ticker": "BEP",
       "tier": 4,
       "tier_label": "CONGRESSIONAL BUY",
@@ -178,7 +161,7 @@
       "is_aschenbrenner": false,
       "has_trump_signal": false,
       "signals": [
-        "Congressional buy: Maria Elvira Salazar $1,001 (filed 2026-12-08, 3d ago)"
+        "Congressional buy: Maria Elvira Salazar $1,001 (filed 2026-12-08, 4d ago)"
       ],
       "congress_entries": [
         {
@@ -190,10 +173,114 @@
           "amount_float": 1001.0,
           "traded": "2026-11-30",
           "filed": "2026-12-08",
-          "days_old": 3,
+          "days_old": 4,
           "is_vip": false,
           "is_aschenbrenner": false,
-          "excess_return": 4.8547776461279994,
+          "excess_return": 5.635815542478859,
+          "is_cluster": false,
+          "cluster_count": 1
+        }
+      ],
+      "trump_entries": [],
+      "contract_entries": [],
+      "lobbying_entries": [],
+      "dark_pool_entries": []
+    },
+    {
+      "ticker": "NVDA",
+      "tier": 4,
+      "tier_label": "CONGRESSIONAL BUY",
+      "datasets": 1,
+      "quiver_score": 25,
+      "is_cluster": false,
+      "is_vip": false,
+      "is_aschenbrenner": false,
+      "has_trump_signal": false,
+      "signals": [
+        "Congressional buy: Maria Elvira Salazar $1,001 (filed 2026-12-08, 4d ago)",
+        "Congressional buy: Maria Elvira Salazar $1,001 (filed 2026-12-08, 4d ago)",
+        "Congressional buy: Rand Paul $1,001 (filed 2026-11-25, 17d ago)",
+        "Congressional buy: Rand Paul $1,001 (filed 2026-11-25, 17d ago)",
+        "Congressional buy: Rand Paul $1,001 (filed 2026-11-25, 17d ago)"
+      ],
+      "congress_entries": [
+        {
+          "ticker": "NVDA",
+          "politician": "Maria Elvira Salazar",
+          "chamber": "Representatives",
+          "party": "R",
+          "amount": "1001.0",
+          "amount_float": 1001.0,
+          "traded": "2026-11-30",
+          "filed": "2026-12-08",
+          "days_old": 4,
+          "is_vip": false,
+          "is_aschenbrenner": false,
+          "excess_return": -12.773274346805213,
+          "is_cluster": false,
+          "cluster_count": 1
+        },
+        {
+          "ticker": "NVDA",
+          "politician": "Maria Elvira Salazar",
+          "chamber": "Representatives",
+          "party": "R",
+          "amount": "1001.0",
+          "amount_float": 1001.0,
+          "traded": "2026-11-10",
+          "filed": "2026-12-08",
+          "days_old": 4,
+          "is_vip": false,
+          "is_aschenbrenner": false,
+          "excess_return": -18.532822360014706,
+          "is_cluster": false,
+          "cluster_count": 1
+        },
+        {
+          "ticker": "NVDA",
+          "politician": "Rand Paul",
+          "chamber": "Senate",
+          "party": "R",
+          "amount": "1001.0",
+          "amount_float": 1001.0,
+          "traded": "2026-11-09",
+          "filed": "2026-11-25",
+          "days_old": 17,
+          "is_vip": false,
+          "is_aschenbrenner": false,
+          "excess_return": -22.343964164648547,
+          "is_cluster": false,
+          "cluster_count": 1
+        },
+        {
+          "ticker": "NVDA",
+          "politician": "Rand Paul",
+          "chamber": "Senate",
+          "party": "R",
+          "amount": "1001.0",
+          "amount_float": 1001.0,
+          "traded": "2026-11-07",
+          "filed": "2026-11-25",
+          "days_old": 17,
+          "is_vip": false,
+          "is_aschenbrenner": false,
+          "excess_return": -22.343964164648547,
+          "is_cluster": false,
+          "cluster_count": 1
+        },
+        {
+          "ticker": "NVDA",
+          "politician": "Rand Paul",
+          "chamber": "Senate",
+          "party": "R",
+          "amount": "1001.0",
+          "amount_float": 1001.0,
+          "traded": "2026-11-05",
+          "filed": "2026-11-25",
+          "days_old": 17,
+          "is_vip": false,
+          "is_aschenbrenner": false,
+          "excess_return": -25.98474289597981,
           "is_cluster": false,
           "cluster_count": 1
         }
@@ -214,9 +301,9 @@
       "is_aschenbrenner": false,
       "has_trump_signal": false,
       "signals": [
-        "Congressional buy: John J Mr Mcguire Iii $1,001 (filed 2026-12-08, 3d ago)",
-        "Congressional buy: Maria Elvira Salazar $1,001 (filed 2026-12-08, 3d ago)",
-        "Congressional buy: Michael Rulli $1,001 (filed 2026-11-18, 23d ago)"
+        "Congressional buy: John J Mr Mcguire Iii $1,001 (filed 2026-12-08, 4d ago)",
+        "Congressional buy: Maria Elvira Salazar $1,001 (filed 2026-12-08, 4d ago)",
+        "Congressional buy: Michael Rulli $1,001 (filed 2026-11-18, 24d ago)"
       ],
       "congress_entries": [
         {
@@ -228,10 +315,10 @@
           "amount_float": 1001.0,
           "traded": "2026-11-20",
           "filed": "2026-12-08",
-          "days_old": 3,
+          "days_old": 4,
           "is_vip": false,
           "is_aschenbrenner": false,
-          "excess_return": -9.911089551736929,
+          "excess_return": -11.23524677088215,
           "is_cluster": false,
           "cluster_count": 1
         },
@@ -244,10 +331,10 @@
           "amount_float": 1001.0,
           "traded": "2026-11-05",
           "filed": "2026-12-08",
-          "days_old": 3,
+          "days_old": 4,
           "is_vip": false,
           "is_aschenbrenner": false,
-          "excess_return": -13.024723973843667,
+          "excess_return": -14.12703276946006,
           "is_cluster": false,
           "cluster_count": 1
         },
@@ -260,63 +347,10 @@
           "amount_float": 1001.0,
           "traded": "2026-11-04",
           "filed": "2026-11-18",
-          "days_old": 23,
+          "days_old": 24,
           "is_vip": false,
           "is_aschenbrenner": false,
-          "excess_return": -11.774414487342636,
-          "is_cluster": false,
-          "cluster_count": 1
-        }
-      ],
-      "trump_entries": [],
-      "contract_entries": [],
-      "lobbying_entries": [],
-      "dark_pool_entries": []
-    },
-    {
-      "ticker": "AVGO",
-      "tier": 4,
-      "tier_label": "CONGRESSIONAL BUY",
-      "datasets": 1,
-      "quiver_score": 25,
-      "is_cluster": false,
-      "is_vip": false,
-      "is_aschenbrenner": false,
-      "has_trump_signal": false,
-      "signals": [
-        "Congressional buy: John J Mr Mcguire Iii $1,001 (filed 2026-12-08, 3d ago)",
-        "Congressional buy: David J. Taylor $1,001 (filed 2026-11-12, 29d ago)"
-      ],
-      "congress_entries": [
-        {
-          "ticker": "AVGO",
-          "politician": "John J Mr Mcguire Iii",
-          "chamber": "Representatives",
-          "party": "R",
-          "amount": "1001.0",
-          "amount_float": 1001.0,
-          "traded": "2026-11-12",
-          "filed": "2026-12-08",
-          "days_old": 3,
-          "is_vip": false,
-          "is_aschenbrenner": false,
-          "excess_return": -4.742819088863726,
-          "is_cluster": false,
-          "cluster_count": 1
-        },
-        {
-          "ticker": "AVGO",
-          "politician": "David J. Taylor",
-          "chamber": "Representatives",
-          "party": "R",
-          "amount": "1001.0",
-          "amount_float": 1001.0,
-          "traded": "2026-11-05",
-          "filed": "2026-11-12",
-          "days_old": 29,
-          "is_vip": false,
-          "is_aschenbrenner": false,
-          "excess_return": 14.784821894707635,
+          "excess_return": -12.855622728020146,
           "is_cluster": false,
           "cluster_count": 1
         }
@@ -337,7 +371,7 @@
       "is_aschenbrenner": false,
       "has_trump_signal": false,
       "signals": [
-        "Congressional buy: John J Mr Mcguire Iii $1,001 (filed 2026-12-08, 3d ago)"
+        "Congressional buy: John J Mr Mcguire Iii $1,001 (filed 2026-12-08, 4d ago)"
       ],
       "congress_entries": [
         {
@@ -349,10 +383,63 @@
           "amount_float": 1001.0,
           "traded": "2026-11-12",
           "filed": "2026-12-08",
-          "days_old": 3,
+          "days_old": 4,
           "is_vip": false,
           "is_aschenbrenner": false,
-          "excess_return": -2.3506137255003603,
+          "excess_return": 1.6133383229481408,
+          "is_cluster": false,
+          "cluster_count": 1
+        }
+      ],
+      "trump_entries": [],
+      "contract_entries": [],
+      "lobbying_entries": [],
+      "dark_pool_entries": []
+    },
+    {
+      "ticker": "AVGO",
+      "tier": 4,
+      "tier_label": "CONGRESSIONAL BUY",
+      "datasets": 1,
+      "quiver_score": 25,
+      "is_cluster": false,
+      "is_vip": false,
+      "is_aschenbrenner": false,
+      "has_trump_signal": false,
+      "signals": [
+        "Congressional buy: John J Mr Mcguire Iii $1,001 (filed 2026-12-08, 4d ago)",
+        "Congressional buy: David J. Taylor $1,001 (filed 2026-11-12, 30d ago)"
+      ],
+      "congress_entries": [
+        {
+          "ticker": "AVGO",
+          "politician": "John J Mr Mcguire Iii",
+          "chamber": "Representatives",
+          "party": "R",
+          "amount": "1001.0",
+          "amount_float": 1001.0,
+          "traded": "2026-11-12",
+          "filed": "2026-12-08",
+          "days_old": 4,
+          "is_vip": false,
+          "is_aschenbrenner": false,
+          "excess_return": 3.113176087058026,
+          "is_cluster": false,
+          "cluster_count": 1
+        },
+        {
+          "ticker": "AVGO",
+          "politician": "David J. Taylor",
+          "chamber": "Representatives",
+          "party": "R",
+          "amount": "1001.0",
+          "amount_float": 1001.0,
+          "traded": "2026-11-05",
+          "filed": "2026-11-12",
+          "days_old": 30,
+          "is_vip": false,
+          "is_aschenbrenner": false,
+          "excess_return": 24.120155406776842,
           "is_cluster": false,
           "cluster_count": 1
         }
@@ -373,8 +460,8 @@
       "is_aschenbrenner": false,
       "has_trump_signal": false,
       "signals": [
-        "Congressional buy: Maria Elvira Salazar $1,001 (filed 2026-12-08, 3d ago)",
-        "Congressional buy: Harriet Hageman $1,001 (filed 2026-11-23, 18d ago)"
+        "Congressional buy: Maria Elvira Salazar $1,001 (filed 2026-12-08, 4d ago)",
+        "Congressional buy: Harriet Hageman $1,001 (filed 2026-11-23, 19d ago)"
       ],
       "congress_entries": [
         {
@@ -386,10 +473,10 @@
           "amount_float": 1001.0,
           "traded": "2026-11-11",
           "filed": "2026-12-08",
-          "days_old": 3,
+          "days_old": 4,
           "is_vip": false,
           "is_aschenbrenner": false,
-          "excess_return": -5.129049109325741,
+          "excess_return": -4.664518124475521,
           "is_cluster": false,
           "cluster_count": 1
         },
@@ -402,63 +489,10 @@
           "amount_float": 1001.0,
           "traded": "2026-09-16",
           "filed": "2026-11-23",
-          "days_old": 18,
+          "days_old": 19,
           "is_vip": false,
           "is_aschenbrenner": false,
-          "excess_return": -29.678555421615318,
-          "is_cluster": false,
-          "cluster_count": 1
-        }
-      ],
-      "trump_entries": [],
-      "contract_entries": [],
-      "lobbying_entries": [],
-      "dark_pool_entries": []
-    },
-    {
-      "ticker": "AAPL",
-      "tier": 4,
-      "tier_label": "CONGRESSIONAL BUY",
-      "datasets": 1,
-      "quiver_score": 25,
-      "is_cluster": false,
-      "is_vip": false,
-      "is_aschenbrenner": false,
-      "has_trump_signal": false,
-      "signals": [
-        "Congressional buy: Maria Elvira Salazar $1,001 (filed 2026-12-08, 3d ago)",
-        "Congressional buy: Ed Case $1,001 (filed 2026-11-21, 20d ago)"
-      ],
-      "congress_entries": [
-        {
-          "ticker": "AAPL",
-          "politician": "Maria Elvira Salazar",
-          "chamber": "Representatives",
-          "party": "R",
-          "amount": "1001.0",
-          "amount_float": 1001.0,
-          "traded": "2026-11-05",
-          "filed": "2026-12-08",
-          "days_old": 3,
-          "is_vip": false,
-          "is_aschenbrenner": false,
-          "excess_return": 2.404956897639627,
-          "is_cluster": false,
-          "cluster_count": 1
-        },
-        {
-          "ticker": "AAPL",
-          "politician": "Ed Case",
-          "chamber": "Representatives",
-          "party": "D",
-          "amount": "1001.0",
-          "amount_float": 1001.0,
-          "traded": "2026-11-16",
-          "filed": "2026-11-21",
-          "days_old": 20,
-          "is_vip": false,
-          "is_aschenbrenner": false,
-          "excess_return": 0.8528986559993992,
+          "excess_return": -28.73270127147468,
           "is_cluster": false,
           "cluster_count": 1
         }
@@ -479,7 +513,7 @@
       "is_aschenbrenner": false,
       "has_trump_signal": false,
       "signals": [
-        "Congressional buy: Maria Elvira Salazar $1,001 (filed 2026-12-08, 3d ago)"
+        "Congressional buy: Maria Elvira Salazar $1,001 (filed 2026-12-08, 4d ago)"
       ],
       "congress_entries": [
         {
@@ -491,10 +525,10 @@
           "amount_float": 1001.0,
           "traded": "2026-11-05",
           "filed": "2026-12-08",
-          "days_old": 3,
+          "days_old": 4,
           "is_vip": false,
           "is_aschenbrenner": false,
-          "excess_return": -5.410328242166757,
+          "excess_return": -2.5866332240750265,
           "is_cluster": false,
           "cluster_count": 1
         }
@@ -505,7 +539,7 @@
       "dark_pool_entries": []
     },
     {
-      "ticker": "MMM",
+      "ticker": "AAPL",
       "tier": 4,
       "tier_label": "CONGRESSIONAL BUY",
       "datasets": 1,
@@ -515,11 +549,12 @@
       "is_aschenbrenner": false,
       "has_trump_signal": false,
       "signals": [
-        "Congressional buy: Maria Elvira Salazar $1,001 (filed 2026-12-08, 3d ago)"
+        "Congressional buy: Maria Elvira Salazar $1,001 (filed 2026-12-08, 4d ago)",
+        "Congressional buy: Ed Case $1,001 (filed 2026-11-21, 21d ago)"
       ],
       "congress_entries": [
         {
-          "ticker": "MMM",
+          "ticker": "AAPL",
           "politician": "Maria Elvira Salazar",
           "chamber": "Representatives",
           "party": "R",
@@ -527,10 +562,26 @@
           "amount_float": 1001.0,
           "traded": "2026-11-05",
           "filed": "2026-12-08",
-          "days_old": 3,
+          "days_old": 4,
           "is_vip": false,
           "is_aschenbrenner": false,
-          "excess_return": 1.6402828976923465,
+          "excess_return": 2.1856276206394183,
+          "is_cluster": false,
+          "cluster_count": 1
+        },
+        {
+          "ticker": "AAPL",
+          "politician": "Ed Case",
+          "chamber": "Representatives",
+          "party": "D",
+          "amount": "1001.0",
+          "amount_float": 1001.0,
+          "traded": "2026-11-16",
+          "filed": "2026-11-21",
+          "days_old": 21,
+          "is_vip": false,
+          "is_aschenbrenner": false,
+          "excess_return": 0.6737641875713987,
           "is_cluster": false,
           "cluster_count": 1
         }
@@ -551,7 +602,7 @@
       "is_aschenbrenner": false,
       "has_trump_signal": false,
       "signals": [
-        "Congressional buy: Maria Elvira Salazar $1,001 (filed 2026-12-08, 3d ago)"
+        "Congressional buy: Maria Elvira Salazar $1,001 (filed 2026-12-08, 4d ago)"
       ],
       "congress_entries": [
         {
@@ -563,10 +614,46 @@
           "amount_float": 1001.0,
           "traded": "2026-11-05",
           "filed": "2026-12-08",
-          "days_old": 3,
+          "days_old": 4,
           "is_vip": false,
           "is_aschenbrenner": false,
-          "excess_return": -0.10523639660399331,
+          "excess_return": 1.9994779798732651,
+          "is_cluster": false,
+          "cluster_count": 1
+        }
+      ],
+      "trump_entries": [],
+      "contract_entries": [],
+      "lobbying_entries": [],
+      "dark_pool_entries": []
+    },
+    {
+      "ticker": "MMM",
+      "tier": 4,
+      "tier_label": "CONGRESSIONAL BUY",
+      "datasets": 1,
+      "quiver_score": 25,
+      "is_cluster": false,
+      "is_vip": false,
+      "is_aschenbrenner": false,
+      "has_trump_signal": false,
+      "signals": [
+        "Congressional buy: Maria Elvira Salazar $1,001 (filed 2026-12-08, 4d ago)"
+      ],
+      "congress_entries": [
+        {
+          "ticker": "MMM",
+          "politician": "Maria Elvira Salazar",
+          "chamber": "Representatives",
+          "party": "R",
+          "amount": "1001.0",
+          "amount_float": 1001.0,
+          "traded": "2026-11-05",
+          "filed": "2026-12-08",
+          "days_old": 4,
+          "is_vip": false,
+          "is_aschenbrenner": false,
+          "excess_return": 3.1397551249610722,
           "is_cluster": false,
           "cluster_count": 1
         }
@@ -587,7 +674,7 @@
       "is_aschenbrenner": false,
       "has_trump_signal": false,
       "signals": [
-        "Congressional buy: Maria Elvira Salazar $1,001 (filed 2026-12-08, 3d ago)"
+        "Congressional buy: Maria Elvira Salazar $1,001 (filed 2026-12-08, 4d ago)"
       ],
       "congress_entries": [
         {
@@ -599,10 +686,10 @@
           "amount_float": 1001.0,
           "traded": "2026-11-05",
           "filed": "2026-12-08",
-          "days_old": 3,
+          "days_old": 4,
           "is_vip": false,
           "is_aschenbrenner": false,
-          "excess_return": -3.060709868173266,
+          "excess_return": -3.1047574623215364,
           "is_cluster": false,
           "cluster_count": 1
         }
@@ -623,7 +710,7 @@
       "is_aschenbrenner": false,
       "has_trump_signal": false,
       "signals": [
-        "Congressional buy: Carol Devine Miller $15,001 (filed 2026-12-07, 4d ago)"
+        "Congressional buy: Carol Devine Miller $15,001 (filed 2026-12-07, 5d ago)"
       ],
       "congress_entries": [
         {
@@ -635,10 +722,10 @@
           "amount_float": 15001.0,
           "traded": "2026-11-02",
           "filed": "2026-12-07",
-          "days_old": 4,
+          "days_old": 5,
           "is_vip": false,
           "is_aschenbrenner": false,
-          "excess_return": 2.2524656730625385,
+          "excess_return": 2.9883821405943736,
           "is_cluster": false,
           "cluster_count": 1
         }
@@ -659,7 +746,7 @@
       "is_aschenbrenner": false,
       "has_trump_signal": false,
       "signals": [
-        "Congressional buy: Lloyd Doggett $1,001 (filed 2026-12-04, 7d ago)"
+        "Congressional buy: Lloyd Doggett $1,001 (filed 2026-12-04, 8d ago)"
       ],
       "congress_entries": [
         {
@@ -671,10 +758,10 @@
           "amount_float": 1001.0,
           "traded": "2026-11-16",
           "filed": "2026-12-04",
-          "days_old": 7,
+          "days_old": 8,
           "is_vip": false,
           "is_aschenbrenner": false,
-          "excess_return": 3.806484667922746,
+          "excess_return": 4.702212002459993,
           "is_cluster": false,
           "cluster_count": 1
         }
@@ -695,7 +782,7 @@
       "is_aschenbrenner": false,
       "has_trump_signal": false,
       "signals": [
-        "Congressional buy: Harriet Hageman $1,001 (filed 2026-12-03, 8d ago)"
+        "Congressional buy: Harriet Hageman $1,001 (filed 2026-12-03, 9d ago)"
       ],
       "congress_entries": [
         {
@@ -707,10 +794,10 @@
           "amount_float": 1001.0,
           "traded": "2026-11-17",
           "filed": "2026-12-03",
-          "days_old": 8,
+          "days_old": 9,
           "is_vip": false,
           "is_aschenbrenner": false,
-          "excess_return": -0.3911914981735076,
+          "excess_return": 0.8035095883169863,
           "is_cluster": false,
           "cluster_count": 1
         }
@@ -731,7 +818,7 @@
       "is_aschenbrenner": false,
       "has_trump_signal": false,
       "signals": [
-        "Congressional buy: Harriet Hageman $1,001 (filed 2026-12-03, 8d ago)"
+        "Congressional buy: Harriet Hageman $15,001 (filed 2026-12-03, 9d ago)"
       ],
       "congress_entries": [
         {
@@ -739,14 +826,14 @@
           "politician": "Harriet Hageman",
           "chamber": "Representatives",
           "party": "R",
-          "amount": "1001.0",
-          "amount_float": 1001.0,
+          "amount": "15001.0",
+          "amount_float": 15001.0,
           "traded": "2026-11-09",
           "filed": "2026-12-03",
-          "days_old": 8,
+          "days_old": 9,
           "is_vip": false,
           "is_aschenbrenner": false,
-          "excess_return": -1.4754478745245043,
+          "excess_return": 0.7035022439869199,
           "is_cluster": false,
           "cluster_count": 1
         }
@@ -767,8 +854,8 @@
       "is_aschenbrenner": false,
       "has_trump_signal": false,
       "signals": [
-        "Congressional buy: David J. Taylor $1,001 (filed 2026-11-29, 12d ago)",
-        "Congressional buy: David J. Taylor $1,001 (filed 2026-11-12, 29d ago)"
+        "Congressional buy: David J. Taylor $1,001 (filed 2026-11-29, 13d ago)",
+        "Congressional buy: David J. Taylor $1,001 (filed 2026-11-12, 30d ago)"
       ],
       "congress_entries": [
         {
@@ -780,10 +867,10 @@
           "amount_float": 1001.0,
           "traded": "2026-11-24",
           "filed": "2026-11-29",
-          "days_old": 12,
+          "days_old": 13,
           "is_vip": false,
           "is_aschenbrenner": false,
-          "excess_return": -5.1045196189288875,
+          "excess_return": -5.28352222396672,
           "is_cluster": false,
           "cluster_count": 1
         },
@@ -796,10 +883,10 @@
           "amount_float": 1001.0,
           "traded": "2026-11-05",
           "filed": "2026-11-12",
-          "days_old": 29,
+          "days_old": 30,
           "is_vip": false,
           "is_aschenbrenner": false,
-          "excess_return": 2.517082221712556,
+          "excess_return": 2.142617928370104,
           "is_cluster": false,
           "cluster_count": 1
         }
@@ -820,7 +907,7 @@
       "is_aschenbrenner": false,
       "has_trump_signal": false,
       "signals": [
-        "Congressional buy: Harriet Hageman $1,001 (filed 2026-11-23, 18d ago)"
+        "Congressional buy: Harriet Hageman $1,001 (filed 2026-11-23, 19d ago)"
       ],
       "congress_entries": [
         {
@@ -832,10 +919,10 @@
           "amount_float": 1001.0,
           "traded": "2026-10-20",
           "filed": "2026-11-23",
-          "days_old": 18,
+          "days_old": 19,
           "is_vip": false,
           "is_aschenbrenner": false,
-          "excess_return": -38.991398560944376,
+          "excess_return": -41.220052946371894,
           "is_cluster": false,
           "cluster_count": 1
         }
@@ -856,7 +943,7 @@
       "is_aschenbrenner": false,
       "has_trump_signal": false,
       "signals": [
-        "Congressional buy: Harriet Hageman $1,001 (filed 2026-11-23, 18d ago)"
+        "Congressional buy: Harriet Hageman $1,001 (filed 2026-11-23, 19d ago)"
       ],
       "congress_entries": [
         {
@@ -868,10 +955,10 @@
           "amount_float": 1001.0,
           "traded": "2026-10-14",
           "filed": "2026-11-23",
-          "days_old": 18,
+          "days_old": 19,
           "is_vip": false,
           "is_aschenbrenner": false,
-          "excess_return": 3.670474602730331,
+          "excess_return": 6.629732439188116,
           "is_cluster": false,
           "cluster_count": 1
         }
@@ -892,7 +979,7 @@
       "is_aschenbrenner": false,
       "has_trump_signal": false,
       "signals": [
-        "Congressional buy: Harriet Hageman $1,001 (filed 2026-11-23, 18d ago)"
+        "Congressional buy: Harriet Hageman $1,001 (filed 2026-11-23, 19d ago)"
       ],
       "congress_entries": [
         {
@@ -904,10 +991,10 @@
           "amount_float": 1001.0,
           "traded": "2026-09-16",
           "filed": "2026-11-23",
-          "days_old": 18,
+          "days_old": 19,
           "is_vip": false,
           "is_aschenbrenner": false,
-          "excess_return": 18.356839320954823,
+          "excess_return": 30.563573894695924,
           "is_cluster": false,
           "cluster_count": 1
         }
@@ -928,7 +1015,7 @@
       "is_aschenbrenner": false,
       "has_trump_signal": false,
       "signals": [
-        "Congressional buy: Harriet Hageman $1,001 (filed 2026-11-23, 18d ago)"
+        "Congressional buy: Harriet Hageman $1,001 (filed 2026-11-23, 19d ago)"
       ],
       "congress_entries": [
         {
@@ -940,10 +1027,10 @@
           "amount_float": 1001.0,
           "traded": "2026-09-16",
           "filed": "2026-11-23",
-          "days_old": 18,
+          "days_old": 19,
           "is_vip": false,
           "is_aschenbrenner": false,
-          "excess_return": 9.727859088184957,
+          "excess_return": 11.794882318946959,
           "is_cluster": false,
           "cluster_count": 1
         }
@@ -964,7 +1051,7 @@
       "is_aschenbrenner": false,
       "has_trump_signal": false,
       "signals": [
-        "Congressional buy: Harriet Hageman $1,001 (filed 2026-11-23, 18d ago)"
+        "Congressional buy: Harriet Hageman $1,001 (filed 2026-11-23, 19d ago)"
       ],
       "congress_entries": [
         {
@@ -976,46 +1063,10 @@
           "amount_float": 1001.0,
           "traded": "2026-09-08",
           "filed": "2026-11-23",
-          "days_old": 18,
+          "days_old": 19,
           "is_vip": false,
           "is_aschenbrenner": false,
-          "excess_return": 3.8450902056711866,
-          "is_cluster": false,
-          "cluster_count": 1
-        }
-      ],
-      "trump_entries": [],
-      "contract_entries": [],
-      "lobbying_entries": [],
-      "dark_pool_entries": []
-    },
-    {
-      "ticker": "HYBB",
-      "tier": 4,
-      "tier_label": "CONGRESSIONAL BUY",
-      "datasets": 1,
-      "quiver_score": 22,
-      "is_cluster": false,
-      "is_vip": false,
-      "is_aschenbrenner": false,
-      "has_trump_signal": false,
-      "signals": [
-        "Congressional buy: John Boozman $1,001 (filed 2026-11-17, 24d ago)"
-      ],
-      "congress_entries": [
-        {
-          "ticker": "HYBB",
-          "politician": "John Boozman",
-          "chamber": "Senate",
-          "party": "R",
-          "amount": "1001.0",
-          "amount_float": 1001.0,
-          "traded": "2026-10-21",
-          "filed": "2026-11-17",
-          "days_old": 24,
-          "is_vip": false,
-          "is_aschenbrenner": false,
-          "excess_return": 5.985670614177348,
+          "excess_return": 6.556906866846651,
           "is_cluster": false,
           "cluster_count": 1
         }
@@ -1036,7 +1087,7 @@
       "is_aschenbrenner": false,
       "has_trump_signal": false,
       "signals": [
-        "Congressional buy: John Boozman $1,001 (filed 2026-11-17, 24d ago)"
+        "Congressional buy: John Boozman $1,001 (filed 2026-11-17, 25d ago)"
       ],
       "congress_entries": [
         {
@@ -1048,10 +1099,46 @@
           "amount_float": 1001.0,
           "traded": "2026-10-21",
           "filed": "2026-11-17",
-          "days_old": 24,
+          "days_old": 25,
           "is_vip": false,
           "is_aschenbrenner": false,
-          "excess_return": 7.70305148945241,
+          "excess_return": 10.067643006337384,
+          "is_cluster": false,
+          "cluster_count": 1
+        }
+      ],
+      "trump_entries": [],
+      "contract_entries": [],
+      "lobbying_entries": [],
+      "dark_pool_entries": []
+    },
+    {
+      "ticker": "HYBB",
+      "tier": 4,
+      "tier_label": "CONGRESSIONAL BUY",
+      "datasets": 1,
+      "quiver_score": 22,
+      "is_cluster": false,
+      "is_vip": false,
+      "is_aschenbrenner": false,
+      "has_trump_signal": false,
+      "signals": [
+        "Congressional buy: John Boozman $1,001 (filed 2026-11-17, 25d ago)"
+      ],
+      "congress_entries": [
+        {
+          "ticker": "HYBB",
+          "politician": "John Boozman",
+          "chamber": "Senate",
+          "party": "R",
+          "amount": "1001.0",
+          "amount_float": 1001.0,
+          "traded": "2026-10-21",
+          "filed": "2026-11-17",
+          "days_old": 25,
+          "is_vip": false,
+          "is_aschenbrenner": false,
+          "excess_return": 8.12165301934707,
           "is_cluster": false,
           "cluster_count": 1
         }
@@ -1072,7 +1159,7 @@
       "is_aschenbrenner": false,
       "has_trump_signal": false,
       "signals": [
-        "Congressional buy: Byron Donalds $1,001 (filed 2026-11-16, 25d ago)"
+        "Congressional buy: Byron Donalds $1,001 (filed 2026-11-16, 26d ago)"
       ],
       "congress_entries": [
         {
@@ -1084,10 +1171,10 @@
           "amount_float": 1001.0,
           "traded": "2026-10-02",
           "filed": "2026-11-16",
-          "days_old": 25,
+          "days_old": 26,
           "is_vip": false,
           "is_aschenbrenner": false,
-          "excess_return": -5.499756689720182,
+          "excess_return": -4.30708366323449,
           "is_cluster": false,
           "cluster_count": 1
         }
@@ -1108,7 +1195,7 @@
       "is_aschenbrenner": false,
       "has_trump_signal": false,
       "signals": [
-        "Congressional buy: Jonathan Jackson $1,001 (filed 2026-11-13, 28d ago)"
+        "Congressional buy: Jonathan Jackson $1,001 (filed 2026-11-13, 29d ago)"
       ],
       "congress_entries": [
         {
@@ -1120,10 +1207,10 @@
           "amount_float": 1001.0,
           "traded": "2026-10-22",
           "filed": "2026-11-13",
-          "days_old": 28,
+          "days_old": 29,
           "is_vip": false,
           "is_aschenbrenner": false,
-          "excess_return": -23.439075682187653,
+          "excess_return": -28.17817941409914,
           "is_cluster": false,
           "cluster_count": 1
         }
@@ -1144,7 +1231,7 @@
       "is_aschenbrenner": false,
       "has_trump_signal": false,
       "signals": [
-        "Congressional buy: Jonathan Jackson $1,001 (filed 2026-11-13, 28d ago)"
+        "Congressional buy: Jonathan Jackson $1,001 (filed 2026-11-13, 29d ago)"
       ],
       "congress_entries": [
         {
@@ -1156,118 +1243,10 @@
           "amount_float": 1001.0,
           "traded": "2026-10-12",
           "filed": "2026-11-13",
-          "days_old": 28,
-          "is_vip": false,
-          "is_aschenbrenner": false,
-          "excess_return": 15.647541131772089,
-          "is_cluster": false,
-          "cluster_count": 1
-        }
-      ],
-      "trump_entries": [],
-      "contract_entries": [],
-      "lobbying_entries": [],
-      "dark_pool_entries": []
-    },
-    {
-      "ticker": "ETN",
-      "tier": 4,
-      "tier_label": "CONGRESSIONAL BUY",
-      "datasets": 1,
-      "quiver_score": 22,
-      "is_cluster": false,
-      "is_vip": false,
-      "is_aschenbrenner": false,
-      "has_trump_signal": false,
-      "signals": [
-        "Congressional buy: David J. Taylor $1,001 (filed 2026-11-12, 29d ago)"
-      ],
-      "congress_entries": [
-        {
-          "ticker": "ETN",
-          "politician": "David J. Taylor",
-          "chamber": "Representatives",
-          "party": "R",
-          "amount": "1001.0",
-          "amount_float": 1001.0,
-          "traded": "2026-11-03",
-          "filed": "2026-11-12",
           "days_old": 29,
           "is_vip": false,
           "is_aschenbrenner": false,
-          "excess_return": -11.769494647526152,
-          "is_cluster": false,
-          "cluster_count": 1
-        }
-      ],
-      "trump_entries": [],
-      "contract_entries": [],
-      "lobbying_entries": [],
-      "dark_pool_entries": []
-    },
-    {
-      "ticker": "IBP",
-      "tier": 4,
-      "tier_label": "CONGRESSIONAL BUY",
-      "datasets": 1,
-      "quiver_score": 22,
-      "is_cluster": false,
-      "is_vip": false,
-      "is_aschenbrenner": false,
-      "has_trump_signal": false,
-      "signals": [
-        "Congressional buy: David J. Taylor $1,001 (filed 2026-11-12, 29d ago)"
-      ],
-      "congress_entries": [
-        {
-          "ticker": "IBP",
-          "politician": "David J. Taylor",
-          "chamber": "Representatives",
-          "party": "R",
-          "amount": "1001.0",
-          "amount_float": 1001.0,
-          "traded": "2026-11-03",
-          "filed": "2026-11-12",
-          "days_old": 29,
-          "is_vip": false,
-          "is_aschenbrenner": false,
-          "excess_return": 14.437461944053556,
-          "is_cluster": false,
-          "cluster_count": 1
-        }
-      ],
-      "trump_entries": [],
-      "contract_entries": [],
-      "lobbying_entries": [],
-      "dark_pool_entries": []
-    },
-    {
-      "ticker": "T",
-      "tier": 4,
-      "tier_label": "CONGRESSIONAL BUY",
-      "datasets": 1,
-      "quiver_score": 22,
-      "is_cluster": false,
-      "is_vip": false,
-      "is_aschenbrenner": false,
-      "has_trump_signal": false,
-      "signals": [
-        "Congressional buy: David J. Taylor $1,001 (filed 2026-11-12, 29d ago)"
-      ],
-      "congress_entries": [
-        {
-          "ticker": "T",
-          "politician": "David J. Taylor",
-          "chamber": "Representatives",
-          "party": "R",
-          "amount": "1001.0",
-          "amount_float": 1001.0,
-          "traded": "2026-11-03",
-          "filed": "2026-11-12",
-          "days_old": 29,
-          "is_vip": false,
-          "is_aschenbrenner": false,
-          "excess_return": 8.057658614354926,
+          "excess_return": 18.44332897355789,
           "is_cluster": false,
           "cluster_count": 1
         }
@@ -1288,7 +1267,7 @@
       "is_aschenbrenner": false,
       "has_trump_signal": false,
       "signals": [
-        "Congressional buy: David J. Taylor $1,001 (filed 2026-11-12, 29d ago)"
+        "Congressional buy: David J. Taylor $1,001 (filed 2026-11-12, 30d ago)"
       ],
       "congress_entries": [
         {
@@ -1300,10 +1279,10 @@
           "amount_float": 1001.0,
           "traded": "2026-11-03",
           "filed": "2026-11-12",
-          "days_old": 29,
+          "days_old": 30,
           "is_vip": false,
           "is_aschenbrenner": false,
-          "excess_return": 4.04229540367109,
+          "excess_return": 2.511881832360187,
           "is_cluster": false,
           "cluster_count": 1
         }
@@ -1314,7 +1293,7 @@
       "dark_pool_entries": []
     },
     {
-      "ticker": "KO",
+      "ticker": "IBP",
       "tier": 4,
       "tier_label": "CONGRESSIONAL BUY",
       "datasets": 1,
@@ -1324,22 +1303,94 @@
       "is_aschenbrenner": false,
       "has_trump_signal": false,
       "signals": [
-        "Congressional buy: Lloyd Doggett $1,001 (filed 2026-11-11, 30d ago)"
+        "Congressional buy: David J. Taylor $1,001 (filed 2026-11-12, 30d ago)"
       ],
       "congress_entries": [
         {
-          "ticker": "KO",
-          "politician": "Lloyd Doggett",
+          "ticker": "IBP",
+          "politician": "David J. Taylor",
           "chamber": "Representatives",
-          "party": "D",
+          "party": "R",
           "amount": "1001.0",
           "amount_float": 1001.0,
-          "traded": "2026-10-01",
-          "filed": "2026-11-11",
+          "traded": "2026-11-03",
+          "filed": "2026-11-12",
           "days_old": 30,
           "is_vip": false,
           "is_aschenbrenner": false,
-          "excess_return": 15.591885308629166,
+          "excess_return": 14.115155609165232,
+          "is_cluster": false,
+          "cluster_count": 1
+        }
+      ],
+      "trump_entries": [],
+      "contract_entries": [],
+      "lobbying_entries": [],
+      "dark_pool_entries": []
+    },
+    {
+      "ticker": "ETN",
+      "tier": 4,
+      "tier_label": "CONGRESSIONAL BUY",
+      "datasets": 1,
+      "quiver_score": 22,
+      "is_cluster": false,
+      "is_vip": false,
+      "is_aschenbrenner": false,
+      "has_trump_signal": false,
+      "signals": [
+        "Congressional buy: David J. Taylor $1,001 (filed 2026-11-12, 30d ago)"
+      ],
+      "congress_entries": [
+        {
+          "ticker": "ETN",
+          "politician": "David J. Taylor",
+          "chamber": "Representatives",
+          "party": "R",
+          "amount": "1001.0",
+          "amount_float": 1001.0,
+          "traded": "2026-11-03",
+          "filed": "2026-11-12",
+          "days_old": 30,
+          "is_vip": false,
+          "is_aschenbrenner": false,
+          "excess_return": -11.706053860386415,
+          "is_cluster": false,
+          "cluster_count": 1
+        }
+      ],
+      "trump_entries": [],
+      "contract_entries": [],
+      "lobbying_entries": [],
+      "dark_pool_entries": []
+    },
+    {
+      "ticker": "T",
+      "tier": 4,
+      "tier_label": "CONGRESSIONAL BUY",
+      "datasets": 1,
+      "quiver_score": 22,
+      "is_cluster": false,
+      "is_vip": false,
+      "is_aschenbrenner": false,
+      "has_trump_signal": false,
+      "signals": [
+        "Congressional buy: David J. Taylor $1,001 (filed 2026-11-12, 30d ago)"
+      ],
+      "congress_entries": [
+        {
+          "ticker": "T",
+          "politician": "David J. Taylor",
+          "chamber": "Representatives",
+          "party": "R",
+          "amount": "1001.0",
+          "amount_float": 1001.0,
+          "traded": "2026-11-03",
+          "filed": "2026-11-12",
+          "days_old": 30,
+          "is_vip": false,
+          "is_aschenbrenner": false,
+          "excess_return": 11.833904482808514,
           "is_cluster": false,
           "cluster_count": 1
         }
@@ -1362,8 +1413,8 @@
       "is_aschenbrenner": false,
       "has_trump_signal": false,
       "signals": [
-        "Congressional buy: Maria Elvira Salazar $1,001 (filed 2026-12-08, 3d ago)",
-        "Congressional buy: Maria Elvira Salazar $1,001 (filed 2026-12-08, 3d ago)"
+        "Congressional buy: Maria Elvira Salazar $1,001 (filed 2026-12-08, 4d ago)",
+        "Congressional buy: Maria Elvira Salazar $1,001 (filed 2026-12-08, 4d ago)"
       ],
       "congress_entries": [
         {
@@ -1375,10 +1426,10 @@
           "amount_float": 1001.0,
           "traded": "2026-11-30",
           "filed": "2026-12-08",
-          "days_old": 3,
+          "days_old": 4,
           "is_vip": false,
           "is_aschenbrenner": false,
-          "excess_return": 4.315604928547767,
+          "excess_return": 12.13186000403562,
           "is_cluster": true,
           "cluster_count": 2
         },
@@ -1391,63 +1442,10 @@
           "amount_float": 1001.0,
           "traded": "2026-11-05",
           "filed": "2026-12-08",
-          "days_old": 3,
+          "days_old": 4,
           "is_vip": false,
           "is_aschenbrenner": false,
-          "excess_return": 9.313270462926134,
-          "is_cluster": true,
-          "cluster_count": 2
-        }
-      ],
-      "trump_entries": [],
-      "contract_entries": [],
-      "lobbying_entries": [],
-      "dark_pool_entries": []
-    },
-    {
-      "ticker": "NVDA",
-      "tier": 3,
-      "tier_label": "CONGRESSIONAL CLUSTER",
-      "datasets": 1,
-      "quiver_score": 30,
-      "is_cluster": true,
-      "is_vip": false,
-      "is_aschenbrenner": false,
-      "has_trump_signal": false,
-      "signals": [
-        "Congressional buy: Maria Elvira Salazar $1,001 (filed 2026-12-08, 3d ago)",
-        "Congressional buy: Maria Elvira Salazar $1,001 (filed 2026-12-08, 3d ago)"
-      ],
-      "congress_entries": [
-        {
-          "ticker": "NVDA",
-          "politician": "Maria Elvira Salazar",
-          "chamber": "Representatives",
-          "party": "R",
-          "amount": "1001.0",
-          "amount_float": 1001.0,
-          "traded": "2026-11-30",
-          "filed": "2026-12-08",
-          "days_old": 3,
-          "is_vip": false,
-          "is_aschenbrenner": false,
-          "excess_return": -12.551693442615186,
-          "is_cluster": true,
-          "cluster_count": 2
-        },
-        {
-          "ticker": "NVDA",
-          "politician": "Maria Elvira Salazar",
-          "chamber": "Representatives",
-          "party": "R",
-          "amount": "1001.0",
-          "amount_float": 1001.0,
-          "traded": "2026-11-10",
-          "filed": "2026-12-08",
-          "days_old": 3,
-          "is_vip": false,
-          "is_aschenbrenner": false,
-          "excess_return": -18.499787569143066,
+          "excess_return": 17.384382721515987,
           "is_cluster": true,
           "cluster_count": 2
         }
@@ -1468,8 +1466,8 @@
       "is_aschenbrenner": false,
       "has_trump_signal": false,
       "signals": [
-        "Congressional buy: John J Mr Mcguire Iii $1,001 (filed 2026-12-08, 3d ago)",
-        "Congressional buy: Maria Elvira Salazar $1,001 (filed 2026-12-08, 3d ago)"
+        "Congressional buy: John J Mr Mcguire Iii $1,001 (filed 2026-12-08, 4d ago)",
+        "Congressional buy: Maria Elvira Salazar $1,001 (filed 2026-12-08, 4d ago)"
       ],
       "congress_entries": [
         {
@@ -1481,10 +1479,10 @@
           "amount_float": 1001.0,
           "traded": "2026-11-20",
           "filed": "2026-12-08",
-          "days_old": 3,
+          "days_old": 4,
           "is_vip": false,
           "is_aschenbrenner": false,
-          "excess_return": -0.7461842923447652,
+          "excess_return": 0.22850879698561322,
           "is_cluster": true,
           "cluster_count": 2
         },
@@ -1497,12 +1495,48 @@
           "amount_float": 1001.0,
           "traded": "2026-11-05",
           "filed": "2026-12-08",
-          "days_old": 3,
+          "days_old": 4,
           "is_vip": false,
           "is_aschenbrenner": false,
-          "excess_return": -0.12675968932739257,
+          "excess_return": 0.7842212006232856,
           "is_cluster": true,
           "cluster_count": 2
+        }
+      ],
+      "trump_entries": [],
+      "contract_entries": [],
+      "lobbying_entries": [],
+      "dark_pool_entries": []
+    },
+    {
+      "ticker": "JPM",
+      "tier": 4,
+      "tier_label": "CONGRESSIONAL BUY",
+      "datasets": 1,
+      "quiver_score": 25,
+      "is_cluster": false,
+      "is_vip": false,
+      "is_aschenbrenner": false,
+      "has_trump_signal": false,
+      "signals": [
+        "Congressional buy: David J. Taylor $1,001 (filed 2026-12-10, 2d ago)"
+      ],
+      "congress_entries": [
+        {
+          "ticker": "JPM",
+          "politician": "David J. Taylor",
+          "chamber": "Representatives",
+          "party": "R",
+          "amount": "1001.0",
+          "amount_float": 1001.0,
+          "traded": "2026-12-09",
+          "filed": "2026-12-10",
+          "days_old": 2,
+          "is_vip": false,
+          "is_aschenbrenner": false,
+          "excess_return": -0.4810645629498995,
+          "is_cluster": false,
+          "cluster_count": 1
         }
       ],
       "trump_entries": [],
@@ -1521,7 +1555,7 @@
       "is_aschenbrenner": false,
       "has_trump_signal": false,
       "signals": [
-        "Congressional buy: Maria Elvira Salazar $1,001 (filed 2026-12-08, 3d ago)"
+        "Congressional buy: Maria Elvira Salazar $1,001 (filed 2026-12-08, 4d ago)"
       ],
       "congress_entries": [
         {
@@ -1533,10 +1567,114 @@
           "amount_float": 1001.0,
           "traded": "2026-11-30",
           "filed": "2026-12-08",
-          "days_old": 3,
+          "days_old": 4,
           "is_vip": false,
           "is_aschenbrenner": false,
-          "excess_return": 4.8547776461279994,
+          "excess_return": 5.635815542478859,
+          "is_cluster": false,
+          "cluster_count": 1
+        }
+      ],
+      "trump_entries": [],
+      "contract_entries": [],
+      "lobbying_entries": [],
+      "dark_pool_entries": []
+    },
+    {
+      "ticker": "NVDA",
+      "tier": 4,
+      "tier_label": "CONGRESSIONAL BUY",
+      "datasets": 1,
+      "quiver_score": 25,
+      "is_cluster": false,
+      "is_vip": false,
+      "is_aschenbrenner": false,
+      "has_trump_signal": false,
+      "signals": [
+        "Congressional buy: Maria Elvira Salazar $1,001 (filed 2026-12-08, 4d ago)",
+        "Congressional buy: Maria Elvira Salazar $1,001 (filed 2026-12-08, 4d ago)",
+        "Congressional buy: Rand Paul $1,001 (filed 2026-11-25, 17d ago)",
+        "Congressional buy: Rand Paul $1,001 (filed 2026-11-25, 17d ago)",
+        "Congressional buy: Rand Paul $1,001 (filed 2026-11-25, 17d ago)"
+      ],
+      "congress_entries": [
+        {
+          "ticker": "NVDA",
+          "politician": "Maria Elvira Salazar",
+          "chamber": "Representatives",
+          "party": "R",
+          "amount": "1001.0",
+          "amount_float": 1001.0,
+          "traded": "2026-11-30",
+          "filed": "2026-12-08",
+          "days_old": 4,
+          "is_vip": false,
+          "is_aschenbrenner": false,
+          "excess_return": -12.773274346805213,
+          "is_cluster": false,
+          "cluster_count": 1
+        },
+        {
+          "ticker": "NVDA",
+          "politician": "Maria Elvira Salazar",
+          "chamber": "Representatives",
+          "party": "R",
+          "amount": "1001.0",
+          "amount_float": 1001.0,
+          "traded": "2026-11-10",
+          "filed": "2026-12-08",
+          "days_old": 4,
+          "is_vip": false,
+          "is_aschenbrenner": false,
+          "excess_return": -18.532822360014706,
+          "is_cluster": false,
+          "cluster_count": 1
+        },
+        {
+          "ticker": "NVDA",
+          "politician": "Rand Paul",
+          "chamber": "Senate",
+          "party": "R",
+          "amount": "1001.0",
+          "amount_float": 1001.0,
+          "traded": "2026-11-09",
+          "filed": "2026-11-25",
+          "days_old": 17,
+          "is_vip": false,
+          "is_aschenbrenner": false,
+          "excess_return": -22.343964164648547,
+          "is_cluster": false,
+          "cluster_count": 1
+        },
+        {
+          "ticker": "NVDA",
+          "politician": "Rand Paul",
+          "chamber": "Senate",
+          "party": "R",
+          "amount": "1001.0",
+          "amount_float": 1001.0,
+          "traded": "2026-11-07",
+          "filed": "2026-11-25",
+          "days_old": 17,
+          "is_vip": false,
+          "is_aschenbrenner": false,
+          "excess_return": -22.343964164648547,
+          "is_cluster": false,
+          "cluster_count": 1
+        },
+        {
+          "ticker": "NVDA",
+          "politician": "Rand Paul",
+          "chamber": "Senate",
+          "party": "R",
+          "amount": "1001.0",
+          "amount_float": 1001.0,
+          "traded": "2026-11-05",
+          "filed": "2026-11-25",
+          "days_old": 17,
+          "is_vip": false,
+          "is_aschenbrenner": false,
+          "excess_return": -25.98474289597981,
           "is_cluster": false,
           "cluster_count": 1
         }
@@ -1557,9 +1695,9 @@
       "is_aschenbrenner": false,
       "has_trump_signal": false,
       "signals": [
-        "Congressional buy: John J Mr Mcguire Iii $1,001 (filed 2026-12-08, 3d ago)",
-        "Congressional buy: Maria Elvira Salazar $1,001 (filed 2026-12-08, 3d ago)",
-        "Congressional buy: Michael Rulli $1,001 (filed 2026-11-18, 23d ago)"
+        "Congressional buy: John J Mr Mcguire Iii $1,001 (filed 2026-12-08, 4d ago)",
+        "Congressional buy: Maria Elvira Salazar $1,001 (filed 2026-12-08, 4d ago)",
+        "Congressional buy: Michael Rulli $1,001 (filed 2026-11-18, 24d ago)"
       ],
       "congress_entries": [
         {
@@ -1571,10 +1709,10 @@
           "amount_float": 1001.0,
           "traded": "2026-11-20",
           "filed": "2026-12-08",
-          "days_old": 3,
+          "days_old": 4,
           "is_vip": false,
           "is_aschenbrenner": false,
-          "excess_return": -9.911089551736929,
+          "excess_return": -11.23524677088215,
           "is_cluster": false,
           "cluster_count": 1
         },
@@ -1587,10 +1725,10 @@
           "amount_float": 1001.0,
           "traded": "2026-11-05",
           "filed": "2026-12-08",
-          "days_old": 3,
+          "days_old": 4,
           "is_vip": false,
           "is_aschenbrenner": false,
-          "excess_return": -13.024723973843667,
+          "excess_return": -14.12703276946006,
           "is_cluster": false,
           "cluster_count": 1
         },
@@ -1603,63 +1741,10 @@
           "amount_float": 1001.0,
           "traded": "2026-11-04",
           "filed": "2026-11-18",
-          "days_old": 23,
+          "days_old": 24,
           "is_vip": false,
           "is_aschenbrenner": false,
-          "excess_return": -11.774414487342636,
-          "is_cluster": false,
-          "cluster_count": 1
-        }
-      ],
-      "trump_entries": [],
-      "contract_entries": [],
-      "lobbying_entries": [],
-      "dark_pool_entries": []
-    },
-    {
-      "ticker": "AVGO",
-      "tier": 4,
-      "tier_label": "CONGRESSIONAL BUY",
-      "datasets": 1,
-      "quiver_score": 25,
-      "is_cluster": false,
-      "is_vip": false,
-      "is_aschenbrenner": false,
-      "has_trump_signal": false,
-      "signals": [
-        "Congressional buy: John J Mr Mcguire Iii $1,001 (filed 2026-12-08, 3d ago)",
-        "Congressional buy: David J. Taylor $1,001 (filed 2026-11-12, 29d ago)"
-      ],
-      "congress_entries": [
-        {
-          "ticker": "AVGO",
-          "politician": "John J Mr Mcguire Iii",
-          "chamber": "Representatives",
-          "party": "R",
-          "amount": "1001.0",
-          "amount_float": 1001.0,
-          "traded": "2026-11-12",
-          "filed": "2026-12-08",
-          "days_old": 3,
-          "is_vip": false,
-          "is_aschenbrenner": false,
-          "excess_return": -4.742819088863726,
-          "is_cluster": false,
-          "cluster_count": 1
-        },
-        {
-          "ticker": "AVGO",
-          "politician": "David J. Taylor",
-          "chamber": "Representatives",
-          "party": "R",
-          "amount": "1001.0",
-          "amount_float": 1001.0,
-          "traded": "2026-11-05",
-          "filed": "2026-11-12",
-          "days_old": 29,
-          "is_vip": false,
-          "is_aschenbrenner": false,
-          "excess_return": 14.784821894707635,
+          "excess_return": -12.855622728020146,
           "is_cluster": false,
           "cluster_count": 1
         }
@@ -1680,7 +1765,7 @@
       "is_aschenbrenner": false,
       "has_trump_signal": false,
       "signals": [
-        "Congressional buy: John J Mr Mcguire Iii $1,001 (filed 2026-12-08, 3d ago)"
+        "Congressional buy: John J Mr Mcguire Iii $1,001 (filed 2026-12-08, 4d ago)"
       ],
       "congress_entries": [
         {
@@ -1692,10 +1777,63 @@
           "amount_float": 1001.0,
           "traded": "2026-11-12",
           "filed": "2026-12-08",
-          "days_old": 3,
+          "days_old": 4,
           "is_vip": false,
           "is_aschenbrenner": false,
-          "excess_return": -2.3506137255003603,
+          "excess_return": 1.6133383229481408,
+          "is_cluster": false,
+          "cluster_count": 1
+        }
+      ],
+      "trump_entries": [],
+      "contract_entries": [],
+      "lobbying_entries": [],
+      "dark_pool_entries": []
+    },
+    {
+      "ticker": "AVGO",
+      "tier": 4,
+      "tier_label": "CONGRESSIONAL BUY",
+      "datasets": 1,
+      "quiver_score": 25,
+      "is_cluster": false,
+      "is_vip": false,
+      "is_aschenbrenner": false,
+      "has_trump_signal": false,
+      "signals": [
+        "Congressional buy: John J Mr Mcguire Iii $1,001 (filed 2026-12-08, 4d ago)",
+        "Congressional buy: David J. Taylor $1,001 (filed 2026-11-12, 30d ago)"
+      ],
+      "congress_entries": [
+        {
+          "ticker": "AVGO",
+          "politician": "John J Mr Mcguire Iii",
+          "chamber": "Representatives",
+          "party": "R",
+          "amount": "1001.0",
+          "amount_float": 1001.0,
+          "traded": "2026-11-12",
+          "filed": "2026-12-08",
+          "days_old": 4,
+          "is_vip": false,
+          "is_aschenbrenner": false,
+          "excess_return": 3.113176087058026,
+          "is_cluster": false,
+          "cluster_count": 1
+        },
+        {
+          "ticker": "AVGO",
+          "politician": "David J. Taylor",
+          "chamber": "Representatives",
+          "party": "R",
+          "amount": "1001.0",
+          "amount_float": 1001.0,
+          "traded": "2026-11-05",
+          "filed": "2026-11-12",
+          "days_old": 30,
+          "is_vip": false,
+          "is_aschenbrenner": false,
+          "excess_return": 24.120155406776842,
           "is_cluster": false,
           "cluster_count": 1
         }
@@ -1716,8 +1854,8 @@
       "is_aschenbrenner": false,
       "has_trump_signal": false,
       "signals": [
-        "Congressional buy: Maria Elvira Salazar $1,001 (filed 2026-12-08, 3d ago)",
-        "Congressional buy: Harriet Hageman $1,001 (filed 2026-11-23, 18d ago)"
+        "Congressional buy: Maria Elvira Salazar $1,001 (filed 2026-12-08, 4d ago)",
+        "Congressional buy: Harriet Hageman $1,001 (filed 2026-11-23, 19d ago)"
       ],
       "congress_entries": [
         {
@@ -1729,10 +1867,10 @@
           "amount_float": 1001.0,
           "traded": "2026-11-11",
           "filed": "2026-12-08",
-          "days_old": 3,
+          "days_old": 4,
           "is_vip": false,
           "is_aschenbrenner": false,
-          "excess_return": -5.129049109325741,
+          "excess_return": -4.664518124475521,
           "is_cluster": false,
           "cluster_count": 1
         },
@@ -1745,63 +1883,10 @@
           "amount_float": 1001.0,
           "traded": "2026-09-16",
           "filed": "2026-11-23",
-          "days_old": 18,
+          "days_old": 19,
           "is_vip": false,
           "is_aschenbrenner": false,
-          "excess_return": -29.678555421615318,
-          "is_cluster": false,
-          "cluster_count": 1
-        }
-      ],
-      "trump_entries": [],
-      "contract_entries": [],
-      "lobbying_entries": [],
-      "dark_pool_entries": []
-    },
-    {
-      "ticker": "AAPL",
-      "tier": 4,
-      "tier_label": "CONGRESSIONAL BUY",
-      "datasets": 1,
-      "quiver_score": 25,
-      "is_cluster": false,
-      "is_vip": false,
-      "is_aschenbrenner": false,
-      "has_trump_signal": false,
-      "signals": [
-        "Congressional buy: Maria Elvira Salazar $1,001 (filed 2026-12-08, 3d ago)",
-        "Congressional buy: Ed Case $1,001 (filed 2026-11-21, 20d ago)"
-      ],
-      "congress_entries": [
-        {
-          "ticker": "AAPL",
-          "politician": "Maria Elvira Salazar",
-          "chamber": "Representatives",
-          "party": "R",
-          "amount": "1001.0",
-          "amount_float": 1001.0,
-          "traded": "2026-11-05",
-          "filed": "2026-12-08",
-          "days_old": 3,
-          "is_vip": false,
-          "is_aschenbrenner": false,
-          "excess_return": 2.404956897639627,
-          "is_cluster": false,
-          "cluster_count": 1
-        },
-        {
-          "ticker": "AAPL",
-          "politician": "Ed Case",
-          "chamber": "Representatives",
-          "party": "D",
-          "amount": "1001.0",
-          "amount_float": 1001.0,
-          "traded": "2026-11-16",
-          "filed": "2026-11-21",
-          "days_old": 20,
-          "is_vip": false,
-          "is_aschenbrenner": false,
-          "excess_return": 0.8528986559993992,
+          "excess_return": -28.73270127147468,
           "is_cluster": false,
           "cluster_count": 1
         }
@@ -1822,7 +1907,7 @@
       "is_aschenbrenner": false,
       "has_trump_signal": false,
       "signals": [
-        "Congressional buy: Maria Elvira Salazar $1,001 (filed 2026-12-08, 3d ago)"
+        "Congressional buy: Maria Elvira Salazar $1,001 (filed 2026-12-08, 4d ago)"
       ],
       "congress_entries": [
         {
@@ -1834,10 +1919,10 @@
           "amount_float": 1001.0,
           "traded": "2026-11-05",
           "filed": "2026-12-08",
-          "days_old": 3,
+          "days_old": 4,
           "is_vip": false,
           "is_aschenbrenner": false,
-          "excess_return": -5.410328242166757,
+          "excess_return": -2.5866332240750265,
           "is_cluster": false,
           "cluster_count": 1
         }
@@ -1848,7 +1933,7 @@
       "dark_pool_entries": []
     },
     {
-      "ticker": "MMM",
+      "ticker": "AAPL",
       "tier": 4,
       "tier_label": "CONGRESSIONAL BUY",
       "datasets": 1,
@@ -1858,11 +1943,12 @@
       "is_aschenbrenner": false,
       "has_trump_signal": false,
       "signals": [
-        "Congressional buy: Maria Elvira Salazar $1,001 (filed 2026-12-08, 3d ago)"
+        "Congressional buy: Maria Elvira Salazar $1,001 (filed 2026-12-08, 4d ago)",
+        "Congressional buy: Ed Case $1,001 (filed 2026-11-21, 21d ago)"
       ],
       "congress_entries": [
         {
-          "ticker": "MMM",
+          "ticker": "AAPL",
           "politician": "Maria Elvira Salazar",
           "chamber": "Representatives",
           "party": "R",
@@ -1870,10 +1956,26 @@
           "amount_float": 1001.0,
           "traded": "2026-11-05",
           "filed": "2026-12-08",
-          "days_old": 3,
+          "days_old": 4,
           "is_vip": false,
           "is_aschenbrenner": false,
-          "excess_return": 1.6402828976923465,
+          "excess_return": 2.1856276206394183,
+          "is_cluster": false,
+          "cluster_count": 1
+        },
+        {
+          "ticker": "AAPL",
+          "politician": "Ed Case",
+          "chamber": "Representatives",
+          "party": "D",
+          "amount": "1001.0",
+          "amount_float": 1001.0,
+          "traded": "2026-11-16",
+          "filed": "2026-11-21",
+          "days_old": 21,
+          "is_vip": false,
+          "is_aschenbrenner": false,
+          "excess_return": 0.6737641875713987,
           "is_cluster": false,
           "cluster_count": 1
         }
@@ -1894,7 +1996,7 @@
       "is_aschenbrenner": false,
       "has_trump_signal": false,
       "signals": [
-        "Congressional buy: Maria Elvira Salazar $1,001 (filed 2026-12-08, 3d ago)"
+        "Congressional buy: Maria Elvira Salazar $1,001 (filed 2026-12-08, 4d ago)"
       ],
       "congress_entries": [
         {
@@ -1906,10 +2008,46 @@
           "amount_float": 1001.0,
           "traded": "2026-11-05",
           "filed": "2026-12-08",
-          "days_old": 3,
+          "days_old": 4,
           "is_vip": false,
           "is_aschenbrenner": false,
-          "excess_return": -0.10523639660399331,
+          "excess_return": 1.9994779798732651,
+          "is_cluster": false,
+          "cluster_count": 1
+        }
+      ],
+      "trump_entries": [],
+      "contract_entries": [],
+      "lobbying_entries": [],
+      "dark_pool_entries": []
+    },
+    {
+      "ticker": "MMM",
+      "tier": 4,
+      "tier_label": "CONGRESSIONAL BUY",
+      "datasets": 1,
+      "quiver_score": 25,
+      "is_cluster": false,
+      "is_vip": false,
+      "is_aschenbrenner": false,
+      "has_trump_signal": false,
+      "signals": [
+        "Congressional buy: Maria Elvira Salazar $1,001 (filed 2026-12-08, 4d ago)"
+      ],
+      "congress_entries": [
+        {
+          "ticker": "MMM",
+          "politician": "Maria Elvira Salazar",
+          "chamber": "Representatives",
+          "party": "R",
+          "amount": "1001.0",
+          "amount_float": 1001.0,
+          "traded": "2026-11-05",
+          "filed": "2026-12-08",
+          "days_old": 4,
+          "is_vip": false,
+          "is_aschenbrenner": false,
+          "excess_return": 3.1397551249610722,
           "is_cluster": false,
           "cluster_count": 1
         }
@@ -1930,7 +2068,7 @@
       "is_aschenbrenner": false,
       "has_trump_signal": false,
       "signals": [
-        "Congressional buy: Maria Elvira Salazar $1,001 (filed 2026-12-08, 3d ago)"
+        "Congressional buy: Maria Elvira Salazar $1,001 (filed 2026-12-08, 4d ago)"
       ],
       "congress_entries": [
         {
@@ -1942,10 +2080,10 @@
           "amount_float": 1001.0,
           "traded": "2026-11-05",
           "filed": "2026-12-08",
-          "days_old": 3,
+          "days_old": 4,
           "is_vip": false,
           "is_aschenbrenner": false,
-          "excess_return": -3.060709868173266,
+          "excess_return": -3.1047574623215364,
           "is_cluster": false,
           "cluster_count": 1
         }
@@ -1966,7 +2104,7 @@
       "is_aschenbrenner": false,
       "has_trump_signal": false,
       "signals": [
-        "Congressional buy: Carol Devine Miller $15,001 (filed 2026-12-07, 4d ago)"
+        "Congressional buy: Carol Devine Miller $15,001 (filed 2026-12-07, 5d ago)"
       ],
       "congress_entries": [
         {
@@ -1978,10 +2116,10 @@
           "amount_float": 15001.0,
           "traded": "2026-11-02",
           "filed": "2026-12-07",
-          "days_old": 4,
+          "days_old": 5,
           "is_vip": false,
           "is_aschenbrenner": false,
-          "excess_return": 2.2524656730625385,
+          "excess_return": 2.9883821405943736,
           "is_cluster": false,
           "cluster_count": 1
         }
@@ -2002,7 +2140,7 @@
       "is_aschenbrenner": false,
       "has_trump_signal": false,
       "signals": [
-        "Congressional buy: Lloyd Doggett $1,001 (filed 2026-12-04, 7d ago)"
+        "Congressional buy: Lloyd Doggett $1,001 (filed 2026-12-04, 8d ago)"
       ],
       "congress_entries": [
         {
@@ -2014,10 +2152,10 @@
           "amount_float": 1001.0,
           "traded": "2026-11-16",
           "filed": "2026-12-04",
-          "days_old": 7,
+          "days_old": 8,
           "is_vip": false,
           "is_aschenbrenner": false,
-          "excess_return": 3.806484667922746,
+          "excess_return": 4.702212002459993,
           "is_cluster": false,
           "cluster_count": 1
         }
@@ -2038,7 +2176,7 @@
       "is_aschenbrenner": false,
       "has_trump_signal": false,
       "signals": [
-        "Congressional buy: Harriet Hageman $1,001 (filed 2026-12-03, 8d ago)"
+        "Congressional buy: Harriet Hageman $1,001 (filed 2026-12-03, 9d ago)"
       ],
       "congress_entries": [
         {
@@ -2050,10 +2188,10 @@
           "amount_float": 1001.0,
           "traded": "2026-11-17",
           "filed": "2026-12-03",
-          "days_old": 8,
+          "days_old": 9,
           "is_vip": false,
           "is_aschenbrenner": false,
-          "excess_return": -0.3911914981735076,
+          "excess_return": 0.8035095883169863,
           "is_cluster": false,
           "cluster_count": 1
         }
@@ -2074,7 +2212,7 @@
       "is_aschenbrenner": false,
       "has_trump_signal": false,
       "signals": [
-        "Congressional buy: Harriet Hageman $1,001 (filed 2026-12-03, 8d ago)"
+        "Congressional buy: Harriet Hageman $15,001 (filed 2026-12-03, 9d ago)"
       ],
       "congress_entries": [
         {
@@ -2082,14 +2220,14 @@
           "politician": "Harriet Hageman",
           "chamber": "Representatives",
           "party": "R",
-          "amount": "1001.0",
-          "amount_float": 1001.0,
+          "amount": "15001.0",
+          "amount_float": 15001.0,
           "traded": "2026-11-09",
           "filed": "2026-12-03",
-          "days_old": 8,
+          "days_old": 9,
           "is_vip": false,
           "is_aschenbrenner": false,
-          "excess_return": -1.4754478745245043,
+          "excess_return": 0.7035022439869199,
           "is_cluster": false,
           "cluster_count": 1
         }
@@ -2110,8 +2248,8 @@
       "is_aschenbrenner": false,
       "has_trump_signal": false,
       "signals": [
-        "Congressional buy: David J. Taylor $1,001 (filed 2026-11-29, 12d ago)",
-        "Congressional buy: David J. Taylor $1,001 (filed 2026-11-12, 29d ago)"
+        "Congressional buy: David J. Taylor $1,001 (filed 2026-11-29, 13d ago)",
+        "Congressional buy: David J. Taylor $1,001 (filed 2026-11-12, 30d ago)"
       ],
       "congress_entries": [
         {
@@ -2123,10 +2261,10 @@
           "amount_float": 1001.0,
           "traded": "2026-11-24",
           "filed": "2026-11-29",
-          "days_old": 12,
+          "days_old": 13,
           "is_vip": false,
           "is_aschenbrenner": false,
-          "excess_return": -5.1045196189288875,
+          "excess_return": -5.28352222396672,
           "is_cluster": false,
           "cluster_count": 1
         },
@@ -2139,10 +2277,10 @@
           "amount_float": 1001.0,
           "traded": "2026-11-05",
           "filed": "2026-11-12",
-          "days_old": 29,
+          "days_old": 30,
           "is_vip": false,
           "is_aschenbrenner": false,
-          "excess_return": 2.517082221712556,
+          "excess_return": 2.142617928370104,
           "is_cluster": false,
           "cluster_count": 1
         }
@@ -2163,7 +2301,7 @@
       "is_aschenbrenner": false,
       "has_trump_signal": false,
       "signals": [
-        "Congressional buy: Harriet Hageman $1,001 (filed 2026-11-23, 18d ago)"
+        "Congressional buy: Harriet Hageman $1,001 (filed 2026-11-23, 19d ago)"
       ],
       "congress_entries": [
         {
@@ -2175,10 +2313,10 @@
           "amount_float": 1001.0,
           "traded": "2026-10-20",
           "filed": "2026-11-23",
-          "days_old": 18,
+          "days_old": 19,
           "is_vip": false,
           "is_aschenbrenner": false,
-          "excess_return": -38.991398560944376,
+          "excess_return": -41.220052946371894,
           "is_cluster": false,
           "cluster_count": 1
         }
@@ -2199,7 +2337,7 @@
       "is_aschenbrenner": false,
       "has_trump_signal": false,
       "signals": [
-        "Congressional buy: Harriet Hageman $1,001 (filed 2026-11-23, 18d ago)"
+        "Congressional buy: Harriet Hageman $1,001 (filed 2026-11-23, 19d ago)"
       ],
       "congress_entries": [
         {
@@ -2211,10 +2349,10 @@
           "amount_float": 1001.0,
           "traded": "2026-10-14",
           "filed": "2026-11-23",
-          "days_old": 18,
+          "days_old": 19,
           "is_vip": false,
           "is_aschenbrenner": false,
-          "excess_return": 3.670474602730331,
+          "excess_return": 6.629732439188116,
           "is_cluster": false,
           "cluster_count": 1
         }
@@ -2235,7 +2373,7 @@
       "is_aschenbrenner": false,
       "has_trump_signal": false,
       "signals": [
-        "Congressional buy: Harriet Hageman $1,001 (filed 2026-11-23, 18d ago)"
+        "Congressional buy: Harriet Hageman $1,001 (filed 2026-11-23, 19d ago)"
       ],
       "congress_entries": [
         {
@@ -2247,10 +2385,10 @@
           "amount_float": 1001.0,
           "traded": "2026-09-16",
           "filed": "2026-11-23",
-          "days_old": 18,
+          "days_old": 19,
           "is_vip": false,
           "is_aschenbrenner": false,
-          "excess_return": 18.356839320954823,
+          "excess_return": 30.563573894695924,
           "is_cluster": false,
           "cluster_count": 1
         }
@@ -2271,7 +2409,7 @@
       "is_aschenbrenner": false,
       "has_trump_signal": false,
       "signals": [
-        "Congressional buy: Harriet Hageman $1,001 (filed 2026-11-23, 18d ago)"
+        "Congressional buy: Harriet Hageman $1,001 (filed 2026-11-23, 19d ago)"
       ],
       "congress_entries": [
         {
@@ -2283,10 +2421,10 @@
           "amount_float": 1001.0,
           "traded": "2026-09-16",
           "filed": "2026-11-23",
-          "days_old": 18,
+          "days_old": 19,
           "is_vip": false,
           "is_aschenbrenner": false,
-          "excess_return": 9.727859088184957,
+          "excess_return": 11.794882318946959,
           "is_cluster": false,
           "cluster_count": 1
         }
@@ -2307,7 +2445,7 @@
       "is_aschenbrenner": false,
       "has_trump_signal": false,
       "signals": [
-        "Congressional buy: Harriet Hageman $1,001 (filed 2026-11-23, 18d ago)"
+        "Congressional buy: Harriet Hageman $1,001 (filed 2026-11-23, 19d ago)"
       ],
       "congress_entries": [
         {
@@ -2319,46 +2457,10 @@
           "amount_float": 1001.0,
           "traded": "2026-09-08",
           "filed": "2026-11-23",
-          "days_old": 18,
+          "days_old": 19,
           "is_vip": false,
           "is_aschenbrenner": false,
-          "excess_return": 3.8450902056711866,
-          "is_cluster": false,
-          "cluster_count": 1
-        }
-      ],
-      "trump_entries": [],
-      "contract_entries": [],
-      "lobbying_entries": [],
-      "dark_pool_entries": []
-    },
-    {
-      "ticker": "HYBB",
-      "tier": 4,
-      "tier_label": "CONGRESSIONAL BUY",
-      "datasets": 1,
-      "quiver_score": 22,
-      "is_cluster": false,
-      "is_vip": false,
-      "is_aschenbrenner": false,
-      "has_trump_signal": false,
-      "signals": [
-        "Congressional buy: John Boozman $1,001 (filed 2026-11-17, 24d ago)"
-      ],
-      "congress_entries": [
-        {
-          "ticker": "HYBB",
-          "politician": "John Boozman",
-          "chamber": "Senate",
-          "party": "R",
-          "amount": "1001.0",
-          "amount_float": 1001.0,
-          "traded": "2026-10-21",
-          "filed": "2026-11-17",
-          "days_old": 24,
-          "is_vip": false,
-          "is_aschenbrenner": false,
-          "excess_return": 5.985670614177348,
+          "excess_return": 6.556906866846651,
           "is_cluster": false,
           "cluster_count": 1
         }
@@ -2379,7 +2481,7 @@
       "is_aschenbrenner": false,
       "has_trump_signal": false,
       "signals": [
-        "Congressional buy: John Boozman $1,001 (filed 2026-11-17, 24d ago)"
+        "Congressional buy: John Boozman $1,001 (filed 2026-11-17, 25d ago)"
       ],
       "congress_entries": [
         {
@@ -2391,10 +2493,46 @@
           "amount_float": 1001.0,
           "traded": "2026-10-21",
           "filed": "2026-11-17",
-          "days_old": 24,
+          "days_old": 25,
           "is_vip": false,
           "is_aschenbrenner": false,
-          "excess_return": 7.70305148945241,
+          "excess_return": 10.067643006337384,
+          "is_cluster": false,
+          "cluster_count": 1
+        }
+      ],
+      "trump_entries": [],
+      "contract_entries": [],
+      "lobbying_entries": [],
+      "dark_pool_entries": []
+    },
+    {
+      "ticker": "HYBB",
+      "tier": 4,
+      "tier_label": "CONGRESSIONAL BUY",
+      "datasets": 1,
+      "quiver_score": 22,
+      "is_cluster": false,
+      "is_vip": false,
+      "is_aschenbrenner": false,
+      "has_trump_signal": false,
+      "signals": [
+        "Congressional buy: John Boozman $1,001 (filed 2026-11-17, 25d ago)"
+      ],
+      "congress_entries": [
+        {
+          "ticker": "HYBB",
+          "politician": "John Boozman",
+          "chamber": "Senate",
+          "party": "R",
+          "amount": "1001.0",
+          "amount_float": 1001.0,
+          "traded": "2026-10-21",
+          "filed": "2026-11-17",
+          "days_old": 25,
+          "is_vip": false,
+          "is_aschenbrenner": false,
+          "excess_return": 8.12165301934707,
           "is_cluster": false,
           "cluster_count": 1
         }
@@ -2415,7 +2553,7 @@
       "is_aschenbrenner": false,
       "has_trump_signal": false,
       "signals": [
-        "Congressional buy: Byron Donalds $1,001 (filed 2026-11-16, 25d ago)"
+        "Congressional buy: Byron Donalds $1,001 (filed 2026-11-16, 26d ago)"
       ],
       "congress_entries": [
         {
@@ -2427,10 +2565,10 @@
           "amount_float": 1001.0,
           "traded": "2026-10-02",
           "filed": "2026-11-16",
-          "days_old": 25,
+          "days_old": 26,
           "is_vip": false,
           "is_aschenbrenner": false,
-          "excess_return": -5.499756689720182,
+          "excess_return": -4.30708366323449,
           "is_cluster": false,
           "cluster_count": 1
         }
@@ -2451,7 +2589,7 @@
       "is_aschenbrenner": false,
       "has_trump_signal": false,
       "signals": [
-        "Congressional buy: Jonathan Jackson $1,001 (filed 2026-11-13, 28d ago)"
+        "Congressional buy: Jonathan Jackson $1,001 (filed 2026-11-13, 29d ago)"
       ],
       "congress_entries": [
         {
@@ -2463,10 +2601,10 @@
           "amount_float": 1001.0,
           "traded": "2026-10-22",
           "filed": "2026-11-13",
-          "days_old": 28,
+          "days_old": 29,
           "is_vip": false,
           "is_aschenbrenner": false,
-          "excess_return": -23.439075682187653,
+          "excess_return": -28.17817941409914,
           "is_cluster": false,
           "cluster_count": 1
         }
@@ -2487,7 +2625,7 @@
       "is_aschenbrenner": false,
       "has_trump_signal": false,
       "signals": [
-        "Congressional buy: Jonathan Jackson $1,001 (filed 2026-11-13, 28d ago)"
+        "Congressional buy: Jonathan Jackson $1,001 (filed 2026-11-13, 29d ago)"
       ],
       "congress_entries": [
         {
@@ -2499,118 +2637,10 @@
           "amount_float": 1001.0,
           "traded": "2026-10-12",
           "filed": "2026-11-13",
-          "days_old": 28,
-          "is_vip": false,
-          "is_aschenbrenner": false,
-          "excess_return": 15.647541131772089,
-          "is_cluster": false,
-          "cluster_count": 1
-        }
-      ],
-      "trump_entries": [],
-      "contract_entries": [],
-      "lobbying_entries": [],
-      "dark_pool_entries": []
-    },
-    {
-      "ticker": "ETN",
-      "tier": 4,
-      "tier_label": "CONGRESSIONAL BUY",
-      "datasets": 1,
-      "quiver_score": 22,
-      "is_cluster": false,
-      "is_vip": false,
-      "is_aschenbrenner": false,
-      "has_trump_signal": false,
-      "signals": [
-        "Congressional buy: David J. Taylor $1,001 (filed 2026-11-12, 29d ago)"
-      ],
-      "congress_entries": [
-        {
-          "ticker": "ETN",
-          "politician": "David J. Taylor",
-          "chamber": "Representatives",
-          "party": "R",
-          "amount": "1001.0",
-          "amount_float": 1001.0,
-          "traded": "2026-11-03",
-          "filed": "2026-11-12",
           "days_old": 29,
           "is_vip": false,
           "is_aschenbrenner": false,
-          "excess_return": -11.769494647526152,
-          "is_cluster": false,
-          "cluster_count": 1
-        }
-      ],
-      "trump_entries": [],
-      "contract_entries": [],
-      "lobbying_entries": [],
-      "dark_pool_entries": []
-    },
-    {
-      "ticker": "IBP",
-      "tier": 4,
-      "tier_label": "CONGRESSIONAL BUY",
-      "datasets": 1,
-      "quiver_score": 22,
-      "is_cluster": false,
-      "is_vip": false,
-      "is_aschenbrenner": false,
-      "has_trump_signal": false,
-      "signals": [
-        "Congressional buy: David J. Taylor $1,001 (filed 2026-11-12, 29d ago)"
-      ],
-      "congress_entries": [
-        {
-          "ticker": "IBP",
-          "politician": "David J. Taylor",
-          "chamber": "Representatives",
-          "party": "R",
-          "amount": "1001.0",
-          "amount_float": 1001.0,
-          "traded": "2026-11-03",
-          "filed": "2026-11-12",
-          "days_old": 29,
-          "is_vip": false,
-          "is_aschenbrenner": false,
-          "excess_return": 14.437461944053556,
-          "is_cluster": false,
-          "cluster_count": 1
-        }
-      ],
-      "trump_entries": [],
-      "contract_entries": [],
-      "lobbying_entries": [],
-      "dark_pool_entries": []
-    },
-    {
-      "ticker": "T",
-      "tier": 4,
-      "tier_label": "CONGRESSIONAL BUY",
-      "datasets": 1,
-      "quiver_score": 22,
-      "is_cluster": false,
-      "is_vip": false,
-      "is_aschenbrenner": false,
-      "has_trump_signal": false,
-      "signals": [
-        "Congressional buy: David J. Taylor $1,001 (filed 2026-11-12, 29d ago)"
-      ],
-      "congress_entries": [
-        {
-          "ticker": "T",
-          "politician": "David J. Taylor",
-          "chamber": "Representatives",
-          "party": "R",
-          "amount": "1001.0",
-          "amount_float": 1001.0,
-          "traded": "2026-11-03",
-          "filed": "2026-11-12",
-          "days_old": 29,
-          "is_vip": false,
-          "is_aschenbrenner": false,
-          "excess_return": 8.057658614354926,
+          "excess_return": 18.44332897355789,
           "is_cluster": false,
           "cluster_count": 1
         }
@@ -2631,7 +2661,7 @@
       "is_aschenbrenner": false,
       "has_trump_signal": false,
       "signals": [
-        "Congressional buy: David J. Taylor $1,001 (filed 2026-11-12, 29d ago)"
+        "Congressional buy: David J. Taylor $1,001 (filed 2026-11-12, 30d ago)"
       ],
       "congress_entries": [
         {
@@ -2643,10 +2673,10 @@
           "amount_float": 1001.0,
           "traded": "2026-11-03",
           "filed": "2026-11-12",
-          "days_old": 29,
+          "days_old": 30,
           "is_vip": false,
           "is_aschenbrenner": false,
-          "excess_return": 4.04229540367109,
+          "excess_return": 2.511881832360187,
           "is_cluster": false,
           "cluster_count": 1
         }
@@ -2657,7 +2687,7 @@
       "dark_pool_entries": []
     },
     {
-      "ticker": "KO",
+      "ticker": "IBP",
       "tier": 4,
       "tier_label": "CONGRESSIONAL BUY",
       "datasets": 1,
@@ -2667,22 +2697,94 @@
       "is_aschenbrenner": false,
       "has_trump_signal": false,
       "signals": [
-        "Congressional buy: Lloyd Doggett $1,001 (filed 2026-11-11, 30d ago)"
+        "Congressional buy: David J. Taylor $1,001 (filed 2026-11-12, 30d ago)"
       ],
       "congress_entries": [
         {
-          "ticker": "KO",
-          "politician": "Lloyd Doggett",
+          "ticker": "IBP",
+          "politician": "David J. Taylor",
           "chamber": "Representatives",
-          "party": "D",
+          "party": "R",
           "amount": "1001.0",
           "amount_float": 1001.0,
-          "traded": "2026-10-01",
-          "filed": "2026-11-11",
+          "traded": "2026-11-03",
+          "filed": "2026-11-12",
           "days_old": 30,
           "is_vip": false,
           "is_aschenbrenner": false,
-          "excess_return": 15.591885308629166,
+          "excess_return": 14.115155609165232,
+          "is_cluster": false,
+          "cluster_count": 1
+        }
+      ],
+      "trump_entries": [],
+      "contract_entries": [],
+      "lobbying_entries": [],
+      "dark_pool_entries": []
+    },
+    {
+      "ticker": "ETN",
+      "tier": 4,
+      "tier_label": "CONGRESSIONAL BUY",
+      "datasets": 1,
+      "quiver_score": 22,
+      "is_cluster": false,
+      "is_vip": false,
+      "is_aschenbrenner": false,
+      "has_trump_signal": false,
+      "signals": [
+        "Congressional buy: David J. Taylor $1,001 (filed 2026-11-12, 30d ago)"
+      ],
+      "congress_entries": [
+        {
+          "ticker": "ETN",
+          "politician": "David J. Taylor",
+          "chamber": "Representatives",
+          "party": "R",
+          "amount": "1001.0",
+          "amount_float": 1001.0,
+          "traded": "2026-11-03",
+          "filed": "2026-11-12",
+          "days_old": 30,
+          "is_vip": false,
+          "is_aschenbrenner": false,
+          "excess_return": -11.706053860386415,
+          "is_cluster": false,
+          "cluster_count": 1
+        }
+      ],
+      "trump_entries": [],
+      "contract_entries": [],
+      "lobbying_entries": [],
+      "dark_pool_entries": []
+    },
+    {
+      "ticker": "T",
+      "tier": 4,
+      "tier_label": "CONGRESSIONAL BUY",
+      "datasets": 1,
+      "quiver_score": 22,
+      "is_cluster": false,
+      "is_vip": false,
+      "is_aschenbrenner": false,
+      "has_trump_signal": false,
+      "signals": [
+        "Congressional buy: David J. Taylor $1,001 (filed 2026-11-12, 30d ago)"
+      ],
+      "congress_entries": [
+        {
+          "ticker": "T",
+          "politician": "David J. Taylor",
+          "chamber": "Representatives",
+          "party": "R",
+          "amount": "1001.0",
+          "amount_float": 1001.0,
+          "traded": "2026-11-03",
+          "filed": "2026-11-12",
+          "days_old": 30,
+          "is_vip": false,
+          "is_aschenbrenner": false,
+          "excess_return": 11.833904482808514,
           "is_cluster": false,
           "cluster_count": 1
         }
@@ -2802,11 +2904,11 @@
     "total_tickers_flagged": 37,
     "top_signals": 0,
     "double_signals": 0,
-    "clusters": 3,
+    "clusters": 2,
     "vip_buys": 0,
     "trump_signals": 0,
     "exit_signals": 0,
-    "congressional_buys": 42,
+    "congressional_buys": 45,
     "trump_trades": 0,
     "contracts": 1,
     "lobbying": 3,
